@@ -1,24 +1,24 @@
 {
-  "version": "2026.11.22.16",
-  "page": "pages/2026.11.22.16.html",
-  "sha256": "0fa7982f2f0b40d062e36b705bc19c663a4f92bc7007a3ae3d91f0e679281ce4",
+  "version": "2026.11.29.1",
+  "page": "pages/2026.11.29.1.html",
+  "sha256": "08e4a702e780940ac2bd2d64479bba27632d73c696e7edba79a2d05b2b9cd1f7",
   "notes": [
-    "Add to AnyItem now has everything an item has (count, expiry, price, tags, notes, warranty, documents), with where it goes at the bottom.",
-    "Modules and categories stand out more from the background, in every look.",
-    "The restock list on a sheet matches the modules' colour.",
-    "Money: pick the time frame from one menu, now with Last 7 days and Custom dates. The chart sits in the middle of the page.",
-    "Dropdowns, dates, suggestions and \"are you sure\" questions all use AnyItem's own windows.",
-    "If Google asks you to sign in or prove you're not a robot, picture and product searches switch to Bing.",
-    "Need a photo? in Buy from searches pictures right in the app.",
-    "Manuals and documents takes one line until you press + Add manual/document.",
-    "In Edit, tapping or dragging a module's name picks or moves it instead of renaming it.",
-    "Modules no longer have the In group menu at the bottom.",
-    "Notes open big only from the expand button.",
-    "The barcode scanner shows the camera the right way round, and switching between Barcode and Photo keeps the camera on.",
-    "After scanning, closing Find where to buy it takes you back to your choices.",
-    "The sheets page keeps its own zoom, and opening the sidebar no longer squeezes a module's toolbar."
+    "Modules are now called boxes",
+    "The tool bar sits at the bottom of the window, with Add in the middle. Opening a box adds its tools",
+    "Alerts: add a reminder to any item, sheet, group, box or category, and have it repeat",
+    "Items can go right in a box, no category needed",
+    "Make your own statuses, or rename Stocked, Low and Out, in Settings › Statuses",
+    "Automatic changes: every few days, take some away or change an item's status",
+    "An item's details fold up neatly under Item fields, and its photo and barcode buttons under Photo & barcode",
+    "Remove any of an item's photos with the × on its corner, and swipe through them full size",
+    "Click under an item's name to edit its description",
+    "Units follow the count: 1 box, 2 boxes",
+    "A group's name and count now sit on the group itself",
+    "Right-click anywhere and choose Search to search right where you are",
+    "Scanning one item is quicker: the photo isn't cropped automatically",
+    "Lots of smaller fixes to selecting, dragging, sorting and the welcome"
   ],
-  "sig": "aCw5k9q00ydeWTn7AK92vfGUab+AyVfrfnuZbcwlH+6hK2NeKO1/DlhB7+RkGZEYEkfq7hKtF1K9tMl+CzTXBg==",
+  "sig": "bcHzm3ZO+8fNGzeDlAll8MP+Nr9Ogvn8LEDxKPhLuomIADqzODfgNCTjz86NFJZf4x1oAbNCnlYi07M5aI9rAg==",
   "channel": "release",
-  "published": "2026-11-21T11:15:30.378Z"
+  "published": "2026-11-29T06:52:45.473Z"
 }

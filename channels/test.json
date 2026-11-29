@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.12",
-  "page": "pages/2026.11.29.12.html",
-  "sha256": "ade49a49b60d72856b48c6378427343a3a0f74fab1502089f0e95760d1f0d06a",
+  "version": "2026.11.29.14",
+  "page": "pages/2026.11.29.14.html",
+  "sha256": "49fc2de6aff06017b7dfe89c241c6bf0ead4a4a19190b84d0ff354e0cb6bb982",
   "notes": [
-    "The numbers panel lines up with the restock list"
+    "Check marks are drawn to match the app instead of using an emoji"
   ],
-  "sig": "OfKEtp0AB2fFXGk1jkMFUBqloj0RFCZm3ml3va+8oQ166nrFjf9PLHRxd3xPku4dj8fxsOjRIWLQDl/WX4uaDw==",
+  "sig": "wWtPpoOKV1980wClE+jwSoNt48HjRjJ2A3xMogz8JRDHqGzX4xQARfiBE0lg2077PDLHvoEv4GPjLMMEz7TADw==",
   "channel": "test",
-  "published": "2026-11-29T10:48:30.730Z"
+  "published": "2026-11-29T12:37:20.264Z"
 }

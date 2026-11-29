@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.6",
-  "page": "pages/2026.11.29.6.html",
-  "sha256": "52cfd3ae96a84c0ceb15a4f5579ff93ace07dd6ead4af68d4522e226b954de7b",
+  "version": "2026.11.29.7",
+  "page": "pages/2026.11.29.7.html",
+  "sha256": "27035cafe773d67c32f89b3984a3ceb216ac7cdd4f124a7a037a6d653c6e0f98",
   "notes": [
-    "Sheets and groups can have a banner picture beside their name"
+    "Beside a sheet's or group's name: how many boxes and items, what it's all worth, and what to restock"
   ],
-  "sig": "gsl92hzPsW0KRkEsIVC8MW5LVFZ3XH3P3Gn7813tP6+CpvW8H7IpxtEBmEjA5pnoxzaO5sPMyJvBd6+IhmRJBg==",
+  "sig": "z1+gAjzR3WA4vmNSOQ+LKsst2eTyCEWfSkdY0Nsak/2XX80o2hJluokUfB7nJgK7G4IVc78WxPYq/EaXwhijAQ==",
   "channel": "test",
-  "published": "2026-11-29T08:15:52.225Z"
+  "published": "2026-11-29T08:51:08.156Z"
 }

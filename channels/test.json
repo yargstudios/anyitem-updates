@@ -1,13 +1,11 @@
 {
-  "version": "2026.11.28.5",
-  "page": "pages/2026.11.28.5.html",
-  "sha256": "89ed1068e7d40c5b5f65b950744ae6d87205cc1baeb93750b39b4d1e48e1e427",
+  "version": "2026.11.29.1",
+  "page": "pages/2026.11.29.1.html",
+  "sha256": "08e4a702e780940ac2bd2d64479bba27632d73c696e7edba79a2d05b2b9cd1f7",
   "notes": [
-    "Units follow the count: 1 box, 2 boxes",
-    "Categories keep their size when you select",
-    "Search shows below the select bar while selecting"
+    "A group's name and count now sit on the group itself"
   ],
-  "sig": "gRFg0NcbP4MVD2CbRq6LVjRcxbPjhSk6bkW8Kre34e+/GJZfsxoGZGnGUJMaovzJmNQmz7wjOzy7WvoG63LkDg==",
+  "sig": "s8IlMwNw9f6fgkQxV8kDRgYJQncxraQI3XSwuKFFI3w3sw7vOTjnLPMMyYmoiPLyMRH4vvSFq1E3U12eCM+RCw==",
   "channel": "test",
-  "published": "2026-11-29T05:05:46.841Z"
+  "published": "2026-11-29T05:16:57.495Z"
 }

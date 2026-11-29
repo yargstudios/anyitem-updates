@@ -1,24 +1,16 @@
 {
-  "version": "2026.11.29.1",
-  "page": "pages/2026.11.29.1.html",
-  "sha256": "08e4a702e780940ac2bd2d64479bba27632d73c696e7edba79a2d05b2b9cd1f7",
+  "version": "2026.11.29.9",
+  "page": "pages/2026.11.29.9.html",
+  "sha256": "9edaab99de12db1f43003e35062b6869d46a04d9ccc392b848f31102f8d217d5",
   "notes": [
-    "Modules are now called boxes",
-    "The tool bar sits at the bottom of the window, with Add in the middle. Opening a box adds its tools",
-    "Alerts: add a reminder to any item, sheet, group, box or category, and have it repeat",
-    "Items can go right in a box, no category needed",
-    "Make your own statuses, or rename Stocked, Low and Out, in Settings › Statuses",
-    "Automatic changes: every few days, take some away or change an item's status",
-    "An item's details fold up neatly under Item fields, and its photo and barcode buttons under Photo & barcode",
-    "Remove any of an item's photos with the × on its corner, and swipe through them full size",
-    "Click under an item's name to edit its description",
-    "Units follow the count: 1 box, 2 boxes",
-    "A group's name and count now sit on the group itself",
-    "Right-click anywhere and choose Search to search right where you are",
-    "Scanning one item is quicker: the photo isn't cropped automatically",
-    "Lots of smaller fixes to selecting, dragging, sorting and the welcome"
+    "Beside a sheet's or group's name: how many boxes and items, what it's all worth, and what to restock",
+    "Automatic changes can run every few minutes, hours, days, weeks, months or years, on the days you pick, at the time you choose",
+    "While selecting, the menus open downward from the bar at the top, so you can see all of them",
+    "Search closes with its ×, Esc, the magnifier, or a click anywhere else",
+    "Edit no longer shows an empty dark button next to Done",
+    "Resizing the window no longer shows an error message"
   ],
-  "sig": "bcHzm3ZO+8fNGzeDlAll8MP+Nr9Ogvn8LEDxKPhLuomIADqzODfgNCTjz86NFJZf4x1oAbNCnlYi07M5aI9rAg==",
+  "sig": "rqtyPHGPEdnd5hpCzrCwWJmUNGX2LufPpxL63dz4CiJd7hMl1njhQLhe9Lnzapm3rH2JdcVi3O0DM+yUu0e1DA==",
   "channel": "release",
-  "published": "2026-11-29T06:52:45.473Z"
+  "published": "2026-11-29T09:35:40.067Z"
 }

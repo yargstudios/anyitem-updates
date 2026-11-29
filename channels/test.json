@@ -1,12 +1,11 @@
 {
-  "version": "2026.11.29.8",
-  "page": "pages/2026.11.29.8.html",
-  "sha256": "005b9ca4519b67a43e8773929c2e2af20830c86ce0c3a636dff9eb2ac17205c0",
+  "version": "2026.11.29.9",
+  "page": "pages/2026.11.29.9.html",
+  "sha256": "9edaab99de12db1f43003e35062b6869d46a04d9ccc392b848f31102f8d217d5",
   "notes": [
-    "The numbers beside a sheet's name stay at the top when you make the window smaller",
-    "Resizing the window no longer shows an error message"
+    "The numbers beside a sheet's name fit on any window size, and big totals are shortened"
   ],
-  "sig": "ChvqUN4cTRfIMRJUVKhtIphEyNNmLnrkcOoiUlT2yEclElX0W3Doyp8E7apJc+KSdiIveTvb/1Ze6dfOzhz1BQ==",
+  "sig": "yEgTA+7iCBcE//utDaD5tmmUhpoaSLEsQ2uRllSbM71mr36r3e9aCgWUbchvUaxtXgQj/qPRKY3mwdv8kwzIBA==",
   "channel": "test",
-  "published": "2026-11-29T09:06:55.635Z"
+  "published": "2026-11-29T09:24:11.217Z"
 }

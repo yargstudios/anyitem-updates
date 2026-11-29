@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.14",
-  "page": "pages/2026.11.29.14.html",
-  "sha256": "49fc2de6aff06017b7dfe89c241c6bf0ead4a4a19190b84d0ff354e0cb6bb982",
+  "version": "2026.11.29.15",
+  "page": "pages/2026.11.29.15.html",
+  "sha256": "47c892590832160a9b965d479648cf3fcc2bf951767157a70994e1a0ad9320c6",
   "notes": [
-    "Check marks are drawn to match the app instead of using an emoji"
+    "Documents: pick Warranties, Receipts, Manuals or Other from one dropdown"
   ],
-  "sig": "wWtPpoOKV1980wClE+jwSoNt48HjRjJ2A3xMogz8JRDHqGzX4xQARfiBE0lg2077PDLHvoEv4GPjLMMEz7TADw==",
+  "sig": "T9UpkFnt3Zrt1x7EU14hz+/9UduI54w39DSIzVMzmL9EeCtW45MYToVLQx9ueFov2Bt1b18bHU2y7CFuPGXfBg==",
   "channel": "test",
-  "published": "2026-11-29T12:37:20.264Z"
+  "published": "2026-11-29T19:56:14.207Z"
 }

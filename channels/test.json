@@ -1,11 +1,12 @@
 {
-  "version": "2026.11.29.7",
-  "page": "pages/2026.11.29.7.html",
-  "sha256": "27035cafe773d67c32f89b3984a3ceb216ac7cdd4f124a7a037a6d653c6e0f98",
+  "version": "2026.11.29.8",
+  "page": "pages/2026.11.29.8.html",
+  "sha256": "005b9ca4519b67a43e8773929c2e2af20830c86ce0c3a636dff9eb2ac17205c0",
   "notes": [
-    "Beside a sheet's or group's name: how many boxes and items, what it's all worth, and what to restock"
+    "The numbers beside a sheet's name stay at the top when you make the window smaller",
+    "Resizing the window no longer shows an error message"
   ],
-  "sig": "z1+gAjzR3WA4vmNSOQ+LKsst2eTyCEWfSkdY0Nsak/2XX80o2hJluokUfB7nJgK7G4IVc78WxPYq/EaXwhijAQ==",
+  "sig": "ChvqUN4cTRfIMRJUVKhtIphEyNNmLnrkcOoiUlT2yEclElX0W3Doyp8E7apJc+KSdiIveTvb/1Ze6dfOzhz1BQ==",
   "channel": "test",
-  "published": "2026-11-29T08:51:08.156Z"
+  "published": "2026-11-29T09:06:55.635Z"
 }

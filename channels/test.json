@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.28.3",
-  "page": "pages/2026.11.28.3.html",
-  "sha256": "ba0f9793307af3d33c494b37bcf6aa605579a61b9bd7a5db9a948cfeee8232ce",
+  "version": "2026.11.28.4",
+  "page": "pages/2026.11.28.4.html",
+  "sha256": "4b5439c5ab9a9d0877028eed81df2251e714b5d4b2a24cb4106a5ec757497254",
   "notes": [
-    "Remove any of an item's photos with the × on its corner"
+    "Switching from Edit to Select stops the shaking, so you can pick things right away"
   ],
-  "sig": "KLxk8avs2KkknJTxjhQXxY8E5vYDGCw7EUkgctqeoGrDQqz+uObXSW/KBwY1SNXFwyOwQMXqy/wKmEgKFBvcCw==",
+  "sig": "bF+glVqhij/p7YaSkc6uceLx2SOATA/mkjpjHPavYEBeDkfaCNqhHhn6zFgYNfLzUy8m5oE48lNmWLkhLNx/Dg==",
   "channel": "test",
-  "published": "2026-11-29T00:18:59.700Z"
+  "published": "2026-11-29T00:30:33.833Z"
 }

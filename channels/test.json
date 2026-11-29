@@ -1,11 +1,13 @@
 {
-  "version": "2026.11.28.4",
-  "page": "pages/2026.11.28.4.html",
-  "sha256": "4b5439c5ab9a9d0877028eed81df2251e714b5d4b2a24cb4106a5ec757497254",
+  "version": "2026.11.28.5",
+  "page": "pages/2026.11.28.5.html",
+  "sha256": "89ed1068e7d40c5b5f65b950744ae6d87205cc1baeb93750b39b4d1e48e1e427",
   "notes": [
-    "Switching from Edit to Select stops the shaking, so you can pick things right away"
+    "Units follow the count: 1 box, 2 boxes",
+    "Categories keep their size when you select",
+    "Search shows below the select bar while selecting"
   ],
-  "sig": "bF+glVqhij/p7YaSkc6uceLx2SOATA/mkjpjHPavYEBeDkfaCNqhHhn6zFgYNfLzUy8m5oE48lNmWLkhLNx/Dg==",
+  "sig": "gRFg0NcbP4MVD2CbRq6LVjRcxbPjhSk6bkW8Kre34e+/GJZfsxoGZGnGUJMaovzJmNQmz7wjOzy7WvoG63LkDg==",
   "channel": "test",
-  "published": "2026-11-29T00:30:33.833Z"
+  "published": "2026-11-29T05:05:46.841Z"
 }

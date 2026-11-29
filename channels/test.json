@@ -1,11 +1,12 @@
 {
-  "version": "2026.11.29.4",
-  "page": "pages/2026.11.29.4.html",
-  "sha256": "d0911b3bfca6bb3b39ac1de868d48e9780c2ec5300a76063608c1d9713086119",
+  "version": "2026.11.29.5",
+  "page": "pages/2026.11.29.5.html",
+  "sha256": "9f244dc61b7b96badd7632096dd004ca4bd5ef5ae63dd8c77d19110024fbdc1e",
   "notes": [
-    "While selecting, the menus open downward from the bar at the top, so you can see all of them"
+    "Edit no longer shows an empty dark button next to Done",
+    "Search closes with its ×, Esc, the magnifier, or a click anywhere else"
   ],
-  "sig": "64rOpQQJvuyqdmcnB4RJYeppjWIVtbcNsOSS9jHzvwlY/9roOEfUshXtNFbzVxmiGdkgzeifRSjCstn0vwk6CQ==",
+  "sig": "Rtp4munm9hOs4I1nKtwk7fXtR5hIE/Ieu+DnGCv/fP3KJqBebEQ4vhXl22movGYYXiHdtrKL1TOtYq7VO9+nBg==",
   "channel": "test",
-  "published": "2026-11-29T07:17:51.709Z"
+  "published": "2026-11-29T07:47:28.620Z"
 }

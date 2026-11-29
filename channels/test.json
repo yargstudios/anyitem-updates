@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.11",
-  "page": "pages/2026.11.29.11.html",
-  "sha256": "1056778eaa9e4d98bd9a3309ea1faf169153797eac5325a7faf7b6ea1582f60f",
+  "version": "2026.11.29.12",
+  "page": "pages/2026.11.29.12.html",
+  "sha256": "ade49a49b60d72856b48c6378427343a3a0f74fab1502089f0e95760d1f0d06a",
   "notes": [
-    "The numbers panel matches the look of the boxes"
+    "The numbers panel lines up with the restock list"
   ],
-  "sig": "H2sv1yjMoEzDzkeHId01vMwCKv8AuFZd42s0aKWcO9idspjg+0ezFLYEKUUZYM0l1WHMXCxQlwy6j+sgBXEOAQ==",
+  "sig": "OfKEtp0AB2fFXGk1jkMFUBqloj0RFCZm3ml3va+8oQ166nrFjf9PLHRxd3xPku4dj8fxsOjRIWLQDl/WX4uaDw==",
   "channel": "test",
-  "published": "2026-11-29T10:24:14.299Z"
+  "published": "2026-11-29T10:48:30.730Z"
 }

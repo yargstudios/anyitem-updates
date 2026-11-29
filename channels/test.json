@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.9",
-  "page": "pages/2026.11.29.9.html",
-  "sha256": "9edaab99de12db1f43003e35062b6869d46a04d9ccc392b848f31102f8d217d5",
+  "version": "2026.11.29.10",
+  "page": "pages/2026.11.29.10.html",
+  "sha256": "5fad91348a29389303939c551595f635903804552cdd8c5cb720fbe9e634a766",
   "notes": [
-    "The numbers beside a sheet's name fit on any window size, and big totals are shortened"
+    "The numbers beside a sheet's name sit together in one panel"
   ],
-  "sig": "yEgTA+7iCBcE//utDaD5tmmUhpoaSLEsQ2uRllSbM71mr36r3e9aCgWUbchvUaxtXgQj/qPRKY3mwdv8kwzIBA==",
+  "sig": "8HegG+cS9R5pfH+KMjcAGNCs8Z78FjmmDTuAOqoIgfaZ2TupPGolDV+8EP3tjoDKuSCnJPUfzcSP34lkstEODQ==",
   "channel": "test",
-  "published": "2026-11-29T09:24:11.217Z"
+  "published": "2026-11-29T10:07:21.654Z"
 }

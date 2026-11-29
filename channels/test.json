@@ -1,12 +1,15 @@
 {
-  "version": "2026.11.28.1",
-  "page": "pages/2026.11.28.1.html",
-  "sha256": "be0b9356e477ee1c80ed356907bb000293c45c29c5d3e18ab37d05df3ce09849",
+  "version": "2026.11.28.2",
+  "page": "pages/2026.11.28.2.html",
+  "sha256": "eb5628291ff36f7f6816921b9488bfe097b46da61096de588f57d26401b35c1a",
   "notes": [
-    "The tool bar now sits at the bottom of the window, with Add in the middle",
-    "Opening a box adds its tools to the bar"
+    "Search opens at the top middle of the window",
+    "The zoom button now zooms in as well as out",
+    "The tool bar is solid and easier to see",
+    "Leaving an item keeps the box's tools on the bar",
+    "Selecting shows its actions at the top, with Done in the middle of the bar"
   ],
-  "sig": "AZuQtI8mYthdJz3Huzvr392OduEk5/GqNt3cKfncoLOJzWLx4rewl87kRPAcuTBVGDzMNc4IuX9gev9t8GC7BA==",
+  "sig": "6kQe08oSb+Gbr3/aUqkc9OFlsdl2TW91R+34F8RS/o+cI+kEubFWGfqL+aKNdYxRDURkE4qzBnB1FMASVrkXDw==",
   "channel": "test",
-  "published": "2026-11-28T23:45:37.897Z"
+  "published": "2026-11-29T00:11:17.319Z"
 }

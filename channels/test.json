@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.10",
-  "page": "pages/2026.11.29.10.html",
-  "sha256": "5fad91348a29389303939c551595f635903804552cdd8c5cb720fbe9e634a766",
+  "version": "2026.11.29.11",
+  "page": "pages/2026.11.29.11.html",
+  "sha256": "1056778eaa9e4d98bd9a3309ea1faf169153797eac5325a7faf7b6ea1582f60f",
   "notes": [
-    "The numbers beside a sheet's name sit together in one panel"
+    "The numbers panel matches the look of the boxes"
   ],
-  "sig": "8HegG+cS9R5pfH+KMjcAGNCs8Z78FjmmDTuAOqoIgfaZ2TupPGolDV+8EP3tjoDKuSCnJPUfzcSP34lkstEODQ==",
+  "sig": "H2sv1yjMoEzDzkeHId01vMwCKv8AuFZd42s0aKWcO9idspjg+0ezFLYEKUUZYM0l1WHMXCxQlwy6j+sgBXEOAQ==",
   "channel": "test",
-  "published": "2026-11-29T10:07:21.654Z"
+  "published": "2026-11-29T10:24:14.299Z"
 }

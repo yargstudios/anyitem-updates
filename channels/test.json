@@ -1,11 +1,13 @@
 {
-  "version": "2026.11.29.1",
-  "page": "pages/2026.11.29.1.html",
-  "sha256": "08e4a702e780940ac2bd2d64479bba27632d73c696e7edba79a2d05b2b9cd1f7",
+  "version": "2026.11.29.3",
+  "page": "pages/2026.11.29.3.html",
+  "sha256": "7779757145fbb6154abb46aebbb7de1a10b4be440a5ab55372ee6adfe84cf766",
   "notes": [
-    "A group's name and count now sit on the group itself"
+    "Automatic changes can run every few minutes, hours, days, weeks, months or years",
+    "Weekly changes can run on the days you pick",
+    "Choose exactly when an automatic change runs next, down to the minute"
   ],
-  "sig": "s8IlMwNw9f6fgkQxV8kDRgYJQncxraQI3XSwuKFFI3w3sw7vOTjnLPMMyYmoiPLyMRH4vvSFq1E3U12eCM+RCw==",
+  "sig": "7dOd+5GPqZs3EuQWb/60HXx0KGgX3JyqQavcQMAsQVLbxwGc9FNegaBrkzAAdrHLI6jXwdpQg6o1jRrF6PXtAA==",
   "channel": "test",
-  "published": "2026-11-29T05:16:57.495Z"
+  "published": "2026-11-29T07:06:59.347Z"
 }

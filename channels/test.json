@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.29.16",
-  "page": "pages/2026.11.29.16.html",
-  "sha256": "7a4aa7c23b5deda4b6e9336e32c443d05e20a9f747fe6f30f931561dc28e64fd",
+  "version": "2026.11.30.1",
+  "page": "pages/2026.11.30.1.html",
+  "sha256": "7076a7b4a2df5fb2824d0b7d0b625977f9a1650083986a0dbce4ea43ff5fa7f6",
   "notes": [
-    "Groups are the same size and color as boxes"
+    "The check on the cart button fits neatly in its bubble"
   ],
-  "sig": "+2DhQDw2LBj0C1VB5HG3TGlLyf/aKonQX6l+y7Iel2jsEqgXDKfXTvq8vUSkp0F79yxl2footxrlm+U7CNjMDw==",
+  "sig": "73h+aMt9NdDg3ZSabb9JyzgbMTTfceImG0jVvGuhlK1NX/qlfSSB88B1DkgRCcyIYqgMetUOmuTqr+91EIu0DA==",
   "channel": "test",
-  "published": "2026-11-30T04:39:41.959Z"
+  "published": "2026-11-30T06:15:47.398Z"
 }

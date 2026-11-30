@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.30.3",
-  "page": "pages/2026.11.30.3.html",
-  "sha256": "3b2baf3fc3b1c7f322586ba431baca8ffbd950d0870b7be89810c98190282165",
+  "version": "2026.11.30.4",
+  "page": "pages/2026.11.30.4.html",
+  "sha256": "7ab27d38ea32be49de8cae739c00dce3fe76091bbd5666283a8c2a55ed74ac86",
   "notes": [
-    "Scrolling through a lot of items is much smoother"
+    "Suggestion lists, like an expense's category, always fit on screen"
   ],
-  "sig": "Xln9M+BrSIx0Q/3PqXwlbhTFSo/V3kN7LdjT0UkBBNYmwZZCHpWiZ9y5EVF6M5eKCwBCY/rCj0R59eqpDgbsBw==",
+  "sig": "72/RGR5IGjwb42BHEYCa8LjQqjxuQM0Y9O3xhnAvjX9I0LG+SbXJmcwyWLH8ylR+XkcrSLnnSrAIu9xuF2bWDQ==",
   "channel": "test",
-  "published": "2026-11-30T07:40:19.434Z"
+  "published": "2026-11-30T08:39:08.762Z"
 }

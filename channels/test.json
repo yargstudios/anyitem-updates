@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.01.2",
-  "page": "pages/2026.12.01.2.html",
-  "sha256": "449e82f363f9095b6548ac5d795ee2a8e7de5212eb92519f041101810f65912a",
+  "version": "2026.12.01.3",
+  "page": "pages/2026.12.01.3.html",
+  "sha256": "a6e399545e755f5a3e0af2772e1ba2b4aed062e4192f5bdb51ca532a3566424a",
   "notes": [
-    "The list of sheets no longer shows the restock list"
+    "Inside a box, New category is a button beside the close button"
   ],
-  "sig": "xc6NysezveT4XFmEgKkAzEr7oMMLCHwsO4i8H6kva19kGAujga4Jap4gaFj+AirtrNo9gtJd6mafACGNCi79Aw==",
+  "sig": "csqGkYTWRxDkYWGwx/2MWpOq9rnoOPxrIC2P8dfYdAF8gBkEMuP9g0NBc3TfEGmJ6/pJ2n2xPgJa6XfH0h6XCg==",
   "channel": "test",
-  "published": "2026-12-01T06:43:23.757Z"
+  "published": "2026-12-01T07:57:27.575Z"
 }

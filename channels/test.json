@@ -1,12 +1,11 @@
 {
-  "version": "2026.12.01.5",
-  "page": "pages/2026.12.01.5.html",
-  "sha256": "7e237b5441e0ed549dd99982056ccdf7972d2b33e5533c3c8d9ea651dac33b5b",
+  "version": "2026.12.01.7",
+  "page": "pages/2026.12.01.7.html",
+  "sha256": "930d5c4074347b69adcb3edcae421fe9440b339cf55514da0d4477c96444c306",
   "notes": [
-    "Scanning the same thing again gives it the same name",
-    "Rename a scanned item and the next scan uses your name"
+    "After taking a photo, Crop and Retake are big buttons"
   ],
-  "sig": "ivmMugRFnowV/6E7RPgDZGXXkZztg2N5NRZzLCZ1LfanhKn5TL1FSlsAGz47lKus9/jQwE+6Cuxf5ni6tmvpCQ==",
+  "sig": "oOtSKW2LQIlIg+BbFUtIsRXa2T8ZDK7ze2U1mT9wQNHlqh3nNrCJnqBlmhlGMZzkt8kSISUJm4ASu+LlQoLRBg==",
   "channel": "test",
-  "published": "2026-12-01T08:50:12.958Z"
+  "published": "2026-12-01T09:26:14.907Z"
 }

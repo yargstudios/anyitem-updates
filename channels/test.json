@@ -1,12 +1,11 @@
 {
-  "version": "2026.12.01.9",
-  "page": "pages/2026.12.01.9.html",
-  "sha256": "baab92a419f9b156add3561e443fbbf420396de8d4abfed7460de07760c349a4",
+  "version": "2026.12.01.10",
+  "page": "pages/2026.12.01.10.html",
+  "sha256": "184d7add5ff2b1aae972056c77ed83befe9c83c2faf5abf591f327a801e30281",
   "notes": [
-    "Naming an item from a photo looks at the item itself, so it won't take a name from an unrelated web page",
-    "Pasting a link with text around it now works"
+    "Going to another page while adding an item keeps what you typed, and Inventory brings it back"
   ],
-  "sig": "svUb5BIrCAAFkMEo9yUVxfWUwav+hg+oK56oRp40jDIncLvAUcJ9vngmSzi5lhJh0GF/YELR7cL82C4W/MgGDA==",
+  "sig": "FoxUB7iB7qyVV6OznnurxitMhq2TRJFOk11aw9zxqNS+Kixkx3F8PxTtkzDPmaUH7B9koT3KHdes/fqDn7xAAA==",
   "channel": "test",
-  "published": "2026-12-01T09:52:10.684Z"
+  "published": "2026-12-01T11:30:37.637Z"
 }

@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.01.7",
-  "page": "pages/2026.12.01.7.html",
-  "sha256": "930d5c4074347b69adcb3edcae421fe9440b339cf55514da0d4477c96444c306",
+  "version": "2026.12.01.9",
+  "page": "pages/2026.12.01.9.html",
+  "sha256": "baab92a419f9b156add3561e443fbbf420396de8d4abfed7460de07760c349a4",
   "notes": [
-    "After taking a photo, Crop and Retake are big buttons"
+    "Naming an item from a photo looks at the item itself, so it won't take a name from an unrelated web page",
+    "Pasting a link with text around it now works"
   ],
-  "sig": "oOtSKW2LQIlIg+BbFUtIsRXa2T8ZDK7ze2U1mT9wQNHlqh3nNrCJnqBlmhlGMZzkt8kSISUJm4ASu+LlQoLRBg==",
+  "sig": "svUb5BIrCAAFkMEo9yUVxfWUwav+hg+oK56oRp40jDIncLvAUcJ9vngmSzi5lhJh0GF/YELR7cL82C4W/MgGDA==",
   "channel": "test",
-  "published": "2026-12-01T09:26:14.907Z"
+  "published": "2026-12-01T09:52:10.684Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.01.3",
-  "page": "pages/2026.12.01.3.html",
-  "sha256": "a6e399545e755f5a3e0af2772e1ba2b4aed062e4192f5bdb51ca532a3566424a",
+  "version": "2026.12.01.4",
+  "page": "pages/2026.12.01.4.html",
+  "sha256": "f4b0a7612c479513fdfccf8f32e90897a26981068c445aa1466a4e537132be68",
   "notes": [
-    "Inside a box, New category is a button beside the close button"
+    "Add an item is at the top of each list, so you don't have to scroll down to it"
   ],
-  "sig": "csqGkYTWRxDkYWGwx/2MWpOq9rnoOPxrIC2P8dfYdAF8gBkEMuP9g0NBc3TfEGmJ6/pJ2n2xPgJa6XfH0h6XCg==",
+  "sig": "QwJ9U3OXNLCRc8TeU5qrOj1B6uzd1CbK+sbtOc2w/52n+ZV1l4f6C6OsMYYPMraJ4YVL+oNFacfgfmGPg2WtBA==",
   "channel": "test",
-  "published": "2026-12-01T07:57:27.575Z"
+  "published": "2026-12-01T08:17:11.695Z"
 }

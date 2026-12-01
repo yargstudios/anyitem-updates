@@ -1,11 +1,11 @@
 {
-  "version": "2026.11.30.4",
-  "page": "pages/2026.11.30.4.html",
-  "sha256": "7ab27d38ea32be49de8cae739c00dce3fe76091bbd5666283a8c2a55ed74ac86",
+  "version": "2026.12.01.1",
+  "page": "pages/2026.12.01.1.html",
+  "sha256": "175361162bcfe6bb5ac3cfe4b13f460242637ced6e91e5d385d20c6fd87d4863",
   "notes": [
-    "Suggestion lists, like an expense's category, always fit on screen"
+    "Only your boxes and groups scroll, so the numbers and the restock list stay in view"
   ],
-  "sig": "72/RGR5IGjwb42BHEYCa8LjQqjxuQM0Y9O3xhnAvjX9I0LG+SbXJmcwyWLH8ylR+XkcrSLnnSrAIu9xuF2bWDQ==",
+  "sig": "qQwJOBY1MxuOR7sqkqZOeMdqvH7tlrhlHutCxmHfrSOcEzhj6l0Y+fz7z4iZDMooB3mLy/fGsR5IOto5nnT6Aw==",
   "channel": "test",
-  "published": "2026-11-30T08:39:08.762Z"
+  "published": "2026-12-01T06:27:55.924Z"
 }

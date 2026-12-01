@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.01.1",
-  "page": "pages/2026.12.01.1.html",
-  "sha256": "175361162bcfe6bb5ac3cfe4b13f460242637ced6e91e5d385d20c6fd87d4863",
+  "version": "2026.12.01.2",
+  "page": "pages/2026.12.01.2.html",
+  "sha256": "449e82f363f9095b6548ac5d795ee2a8e7de5212eb92519f041101810f65912a",
   "notes": [
-    "Only your boxes and groups scroll, so the numbers and the restock list stay in view"
+    "The list of sheets no longer shows the restock list"
   ],
-  "sig": "qQwJOBY1MxuOR7sqkqZOeMdqvH7tlrhlHutCxmHfrSOcEzhj6l0Y+fz7z4iZDMooB3mLy/fGsR5IOto5nnT6Aw==",
+  "sig": "xc6NysezveT4XFmEgKkAzEr7oMMLCHwsO4i8H6kva19kGAujga4Jap4gaFj+AirtrNo9gtJd6mafACGNCi79Aw==",
   "channel": "test",
-  "published": "2026-12-01T06:27:55.924Z"
+  "published": "2026-12-01T06:43:23.757Z"
 }

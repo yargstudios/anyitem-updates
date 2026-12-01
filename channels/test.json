@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.01.4",
-  "page": "pages/2026.12.01.4.html",
-  "sha256": "f4b0a7612c479513fdfccf8f32e90897a26981068c445aa1466a4e537132be68",
+  "version": "2026.12.01.5",
+  "page": "pages/2026.12.01.5.html",
+  "sha256": "7e237b5441e0ed549dd99982056ccdf7972d2b33e5533c3c8d9ea651dac33b5b",
   "notes": [
-    "Add an item is at the top of each list, so you don't have to scroll down to it"
+    "Scanning the same thing again gives it the same name",
+    "Rename a scanned item and the next scan uses your name"
   ],
-  "sig": "QwJ9U3OXNLCRc8TeU5qrOj1B6uzd1CbK+sbtOc2w/52n+ZV1l4f6C6OsMYYPMraJ4YVL+oNFacfgfmGPg2WtBA==",
+  "sig": "ivmMugRFnowV/6E7RPgDZGXXkZztg2N5NRZzLCZ1LfanhKn5TL1FSlsAGz47lKus9/jQwE+6Cuxf5ni6tmvpCQ==",
   "channel": "test",
-  "published": "2026-12-01T08:17:11.695Z"
+  "published": "2026-12-01T08:50:12.958Z"
 }

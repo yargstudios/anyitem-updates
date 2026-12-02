@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.3",
-  "page": "pages/2026.12.02.3.html",
-  "sha256": "32cac9160406f7f2cfd9e36cabd02fd51fc2fc32f6c4690c54b2e0d7c217aa67",
+  "version": "2026.12.02.4",
+  "page": "pages/2026.12.02.4.html",
+  "sha256": "a7dae980faa6cb1737e8955ba0354ccdb1c5a61150672dbc1448d01086827a58",
   "notes": [
-    "A status you make on an item can count as Stocked, Low or Out"
+    "Status on an item can be set to None, and statuses you made can be deleted right there"
   ],
-  "sig": "OqeoM5Sh9JXInPx213tGPqQttmI+hyKGpx9d/r6S4AjHB01DlZdzQSqjmDP2pOYdHzndyCWjAdDKuWPJrGvlBw==",
+  "sig": "xDkH2JNHkVC1Zq0xOVfB3Do/jERzuxzTxtfBLWsF4eB09xztiBUzlkdUEe665u1zXqXTrJHMLKpEjbQgRnwWDg==",
   "channel": "test",
-  "published": "2026-12-02T06:37:07.837Z"
+  "published": "2026-12-02T07:12:20.647Z"
 }

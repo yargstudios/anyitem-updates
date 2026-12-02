@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.15",
-  "page": "pages/2026.12.02.15.html",
-  "sha256": "c9411e5b7bdadfd8f2d7bb72272d6f3291be78148e194d2e3f0810478125362f",
+  "version": "2026.12.02.16",
+  "page": "pages/2026.12.02.16.html",
+  "sha256": "12192b48d3541565e25b51d59b846d7fd0f5b85d86a8c3985555d790e1a126fe",
   "notes": [
-    "Updates is now at the end of Settings"
+    "Dragging an item to a new spot in a list is smoother, and scrolls when you hold it near the top or bottom"
   ],
-  "sig": "bsoX4hSNJd/zQjpA8S0SnS++x3epeWaHxkgsuapH6ASir4g+txETSOxGYt9zwtIej6wByS1JRri3dUfcPTb/CQ==",
+  "sig": "Nbyk+W2E1Mj8RsbmkaiRYLqGKKUtg2FzgCDQ18jspiRE65JFwUfRrJMx8ur1yMLCNK5rF9KoQcFZEcHEpPu8Dw==",
   "channel": "test",
-  "published": "2026-12-02T13:08:57.703Z"
+  "published": "2026-12-02T15:07:08.475Z"
 }

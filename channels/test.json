@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.16",
-  "page": "pages/2026.12.02.16.html",
-  "sha256": "12192b48d3541565e25b51d59b846d7fd0f5b85d86a8c3985555d790e1a126fe",
+  "version": "2026.12.02.17",
+  "page": "pages/2026.12.02.17.html",
+  "sha256": "8a7e6e2e7f9b55140d1f7b9cf6af16f854b1390416f68de7912fc3c94256c455",
   "notes": [
-    "Dragging an item to a new spot in a list is smoother, and scrolls when you hold it near the top or bottom"
+    "No more black lines while you drag an item to a new spot"
   ],
-  "sig": "Nbyk+W2E1Mj8RsbmkaiRYLqGKKUtg2FzgCDQ18jspiRE65JFwUfRrJMx8ur1yMLCNK5rF9KoQcFZEcHEpPu8Dw==",
+  "sig": "/zahgBQFH6vZQGJJJlVOTBW/GMZYCVv57nkc/8Seb36GxGP0zh/EMagoQ7MP3ifYIKhrgt/i+Q3+apQszQgkDA==",
   "channel": "test",
-  "published": "2026-12-02T15:07:08.475Z"
+  "published": "2026-12-02T15:15:06.460Z"
 }

@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.02.6",
-  "page": "pages/2026.12.02.6.html",
-  "sha256": "de3f3dc3d0b57cf41d3717f99fab09d8466cbe379ea4e85d2540fbcc13f3d8a3",
+  "version": "2026.12.02.7",
+  "page": "pages/2026.12.02.7.html",
+  "sha256": "ac35707b337501fa2c8a681af65e034f017933d89f85356506dec60876c159b9",
   "notes": [
-    "Closing the search no longer makes the numbers at the top jump"
+    "Moving a box in a long list scrolls smoothly when you hold it near the top or bottom",
+    "Boxes make room much faster while you move one"
   ],
-  "sig": "18dSUIdEuwuFNGw6OFN77kylWkzn4/Huahxe/FFHmEFA8xkIjncJZR9gtsuIbWNGUxRUfOgG2kRSF/sobV5cCw==",
+  "sig": "nxNaDHbVjebzXPWF82iSjYuVbrQ4gFCyKmjBigwPsWN4dwvS8Qpzd8D2WpVUCzgeQJdKQ6Y4uBqOf/GC/S7sAA==",
   "channel": "test",
-  "published": "2026-12-02T07:30:44.942Z"
+  "published": "2026-12-02T08:31:56.187Z"
 }

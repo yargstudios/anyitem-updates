@@ -1,13 +1,11 @@
 {
-  "version": "2026.12.01.12",
-  "page": "pages/2026.12.01.12.html",
-  "sha256": "b14697ade26d804c9ce88e5681404d831eb59e5b1ef312a479675093dcbfd5c7",
+  "version": "2026.12.02.1",
+  "page": "pages/2026.12.02.1.html",
+  "sha256": "917ed2814e08568dc8299c41427a0eab4e257fcb3e8d9b6a400eda4c6903ddac",
   "notes": [
-    "Item fields: Add status gives an item Stocked, Low and Out, and you can make your own there",
-    "New items start without a status",
-    "An X on each item field removes it from that item"
+    "New boxes start with Status off. Turn it on in the box's Fields, and its items follow"
   ],
-  "sig": "65AH8/lvv1dW63O8By82leTR5fTdJqdBkXZFGhyE4ZFwmPKPTsE08+Ua1c/OU0nNFfHEtQxDGG0h2eEBkXCeBA==",
+  "sig": "nvbRpD68oXxliMa5KtW8qZ576yIhdP29s7pKVxYn3Ui0I9vAbVghe0Kn/zDLioqpCOUSVpKb90pNFlPzeDgmDw==",
   "channel": "test",
-  "published": "2026-12-02T05:00:02.913Z"
+  "published": "2026-12-02T05:26:58.053Z"
 }

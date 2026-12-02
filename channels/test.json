@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.13",
-  "page": "pages/2026.12.02.13.html",
-  "sha256": "b922242824c00156b1a5a691f9f4f39d9e8236e57c0824e7ea7ab842f47e3040",
+  "version": "2026.12.02.14",
+  "page": "pages/2026.12.02.14.html",
+  "sha256": "6071c236d48bde304dd4915f17c68713bac7e0a2e8472d5b2977c147b3c36d4d",
   "notes": [
-    "Tidier layout for what new items in a box start with"
+    "Ticking a field in the Fields window keeps your place"
   ],
-  "sig": "+NQF6QBLChibPjA8Jf1AkvfC6wTfct2vxnLfpBHSK6WkNCGwfGYcmH9PyPzLgomii/rB+vWq5vLURNLi1fMjCQ==",
+  "sig": "0zpFmNFfq2N78TcZ4cr2HkVXt1QLaVKvWamhDODy89QNQ0a91veo652JbAPvSq8x9CFbDlBf7N12YSfiYDwKDQ==",
   "channel": "test",
-  "published": "2026-12-02T10:05:57.626Z"
+  "published": "2026-12-02T10:45:41.710Z"
 }

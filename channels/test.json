@@ -1,12 +1,11 @@
 {
-  "version": "2026.12.02.7",
-  "page": "pages/2026.12.02.7.html",
-  "sha256": "ac35707b337501fa2c8a681af65e034f017933d89f85356506dec60876c159b9",
+  "version": "2026.12.02.8",
+  "page": "pages/2026.12.02.8.html",
+  "sha256": "5098245f5135eb9d2f1e49e3af9e211d5e126fb73e63824e976249892ba14edf",
   "notes": [
-    "Moving a box in a long list scrolls smoothly when you hold it near the top or bottom",
-    "Boxes make room much faster while you move one"
+    "Boxes light up right away when the pointer is over them"
   ],
-  "sig": "nxNaDHbVjebzXPWF82iSjYuVbrQ4gFCyKmjBigwPsWN4dwvS8Qpzd8D2WpVUCzgeQJdKQ6Y4uBqOf/GC/S7sAA==",
+  "sig": "4+hS9LojwW6CgRyIw8VBSI0rankJ9eD5a95lD4XamyZ95SxLFbBQMNzj6Wtdo00dBX0TdkePAUQ5XjOX599DCg==",
   "channel": "test",
-  "published": "2026-12-02T08:31:56.187Z"
+  "published": "2026-12-02T09:01:06.236Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.11",
-  "page": "pages/2026.12.02.11.html",
-  "sha256": "371c4268989f97bf550734d40896cdefb9fa58a67f12b79d3508b6dddcd694d4",
+  "version": "2026.12.02.12",
+  "page": "pages/2026.12.02.12.html",
+  "sha256": "a7489e6b464f9a1c82ccec6a4dd2c151803fd608fd928e886185882de8c27c53",
   "notes": [
-    "Sheets stay in place when the pointer is over them"
+    "A box's item fields can be set as the default for new boxes"
   ],
-  "sig": "6VCwtnacb21yFohpeTs8F3TjNX7xl6Hxp18IkC1R4uSvp1eqymES7ljuAfNZffSAxGLlwJ30TM3YZ1kT4XshBA==",
+  "sig": "ic98MaWHmDF/ntOHcTOQvBnfw4ZDRhp1DII5SOqD7h+JLLLxVOhnRYFYrpDNp4rflySGWbFTXqAJTuATcrj3AQ==",
   "channel": "test",
-  "published": "2026-12-02T09:42:31.058Z"
+  "published": "2026-12-02T09:55:57.951Z"
 }

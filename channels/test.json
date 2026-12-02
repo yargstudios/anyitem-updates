@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.5",
-  "page": "pages/2026.12.02.5.html",
-  "sha256": "a3dbb966fa227727ad2bb9f9960da084cabfadae5390f5afd4f4b759ad1bc2ad",
+  "version": "2026.12.02.6",
+  "page": "pages/2026.12.02.6.html",
+  "sha256": "de3f3dc3d0b57cf41d3717f99fab09d8466cbe379ea4e85d2540fbcc13f3d8a3",
   "notes": [
-    "Choosing None for an item's status takes it back to Add status"
+    "Closing the search no longer makes the numbers at the top jump"
   ],
-  "sig": "a8zkucqB4f2nXlMbLo9mDcrHxCG5NjeSmk5MJ5oB4D6f6FRrxNGBvR0oZHH5IcuDnXu9KOgZ8xR7flZOLPy1DQ==",
+  "sig": "18dSUIdEuwuFNGw6OFN77kylWkzn4/Huahxe/FFHmEFA8xkIjncJZR9gtsuIbWNGUxRUfOgG2kRSF/sobV5cCw==",
   "channel": "test",
-  "published": "2026-12-02T07:21:41.307Z"
+  "published": "2026-12-02T07:30:44.942Z"
 }

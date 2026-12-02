@@ -1,16 +1,22 @@
 {
-  "version": "2026.11.29.9",
-  "page": "pages/2026.11.29.9.html",
-  "sha256": "9edaab99de12db1f43003e35062b6869d46a04d9ccc392b848f31102f8d217d5",
+  "version": "2026.12.02.15",
+  "page": "pages/2026.12.02.15.html",
+  "sha256": "c9411e5b7bdadfd8f2d7bb72272d6f3291be78148e194d2e3f0810478125362f",
   "notes": [
-    "Beside a sheet's or group's name: how many boxes and items, what it's all worth, and what to restock",
-    "Automatic changes can run every few minutes, hours, days, weeks, months or years, on the days you pick, at the time you choose",
-    "While selecting, the menus open downward from the bar at the top, so you can see all of them",
-    "Search closes with its ×, Esc, the magnifier, or a click anywhere else",
-    "Edit no longer shows an empty dark button next to Done",
-    "Resizing the window no longer shows an error message"
+    "Naming an item from a photo looks at the item itself, so it won't take a name from an unrelated web page",
+    "Pasting a link with text around it now works",
+    "Going to another page while adding an item keeps what you typed",
+    "Status is now an item field: Add status gives Stocked, Low and Out, or make your own and choose what it counts as",
+    "New boxes start with Status off. Turn it on in the box's Fields",
+    "An X on each item field removes it from that item",
+    "A box's fields can be set as the default for new boxes",
+    "Moving boxes in a long list scrolls smoothly and feels much quicker",
+    "Boxes, items and sheets light up right away under the pointer",
+    "AnyItem has its own slim scroll bars",
+    "Closing the search no longer makes the numbers at the top jump",
+    "Updates is now at the end of Settings"
   ],
-  "sig": "rqtyPHGPEdnd5hpCzrCwWJmUNGX2LufPpxL63dz4CiJd7hMl1njhQLhe9Lnzapm3rH2JdcVi3O0DM+yUu0e1DA==",
+  "sig": "Vy76OLVe3WOhhgMIH3JfiBU9n+GG2zKWMIUaz+F/ydrdGfqV1R381X66ldOa75z5KNF8luPB9EiUQkKuPW36Ag==",
   "channel": "release",
-  "published": "2026-11-29T09:35:40.067Z"
+  "published": "2026-12-02T14:48:20.256Z"
 }

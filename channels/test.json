@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.12",
-  "page": "pages/2026.12.02.12.html",
-  "sha256": "a7489e6b464f9a1c82ccec6a4dd2c151803fd608fd928e886185882de8c27c53",
+  "version": "2026.12.02.13",
+  "page": "pages/2026.12.02.13.html",
+  "sha256": "b922242824c00156b1a5a691f9f4f39d9e8236e57c0824e7ea7ab842f47e3040",
   "notes": [
-    "A box's item fields can be set as the default for new boxes"
+    "Tidier layout for what new items in a box start with"
   ],
-  "sig": "ic98MaWHmDF/ntOHcTOQvBnfw4ZDRhp1DII5SOqD7h+JLLLxVOhnRYFYrpDNp4rflySGWbFTXqAJTuATcrj3AQ==",
+  "sig": "+NQF6QBLChibPjA8Jf1AkvfC6wTfct2vxnLfpBHSK6WkNCGwfGYcmH9PyPzLgomii/rB+vWq5vLURNLi1fMjCQ==",
   "channel": "test",
-  "published": "2026-12-02T09:55:57.951Z"
+  "published": "2026-12-02T10:05:57.626Z"
 }

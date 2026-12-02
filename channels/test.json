@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.9",
-  "page": "pages/2026.12.02.9.html",
-  "sha256": "a22b6e2c9d09ee6b8fabe11aa4d3bcd81af90da84c6708fb7b26bb376ef41503",
+  "version": "2026.12.02.10",
+  "page": "pages/2026.12.02.10.html",
+  "sha256": "3996212df21fd5766aac95dd648a12cda086e03e6f236e48515f4d75c6eb6062",
   "notes": [
-    "Items light up right away when the pointer is over them"
+    "AnyItem has its own scroll bars: slim, they show while you scroll and you can drag them"
   ],
-  "sig": "ibvEBwm3dtEOBLOqCHzAgLRAeoaF8vYujuGXka2ExqQqhcTivaGvKcB3mNod53jlSdxm2wbfXy2A5qZSqAFIBg==",
+  "sig": "icsdbb3QMReTw/CLW6aW5EAsEYvsWRGIsvy2PDmoXqr7VW/o08QezhJn6tkuLbhAyPTgEcmymWzW1WGBoruWCw==",
   "channel": "test",
-  "published": "2026-12-02T09:06:48.047Z"
+  "published": "2026-12-02T09:39:26.730Z"
 }

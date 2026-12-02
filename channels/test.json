@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.10",
-  "page": "pages/2026.12.02.10.html",
-  "sha256": "3996212df21fd5766aac95dd648a12cda086e03e6f236e48515f4d75c6eb6062",
+  "version": "2026.12.02.11",
+  "page": "pages/2026.12.02.11.html",
+  "sha256": "371c4268989f97bf550734d40896cdefb9fa58a67f12b79d3508b6dddcd694d4",
   "notes": [
-    "AnyItem has its own scroll bars: slim, they show while you scroll and you can drag them"
+    "Sheets stay in place when the pointer is over them"
   ],
-  "sig": "icsdbb3QMReTw/CLW6aW5EAsEYvsWRGIsvy2PDmoXqr7VW/o08QezhJn6tkuLbhAyPTgEcmymWzW1WGBoruWCw==",
+  "sig": "6VCwtnacb21yFohpeTs8F3TjNX7xl6Hxp18IkC1R4uSvp1eqymES7ljuAfNZffSAxGLlwJ30TM3YZ1kT4XshBA==",
   "channel": "test",
-  "published": "2026-12-02T09:39:26.730Z"
+  "published": "2026-12-02T09:42:31.058Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.4",
-  "page": "pages/2026.12.02.4.html",
-  "sha256": "a7dae980faa6cb1737e8955ba0354ccdb1c5a61150672dbc1448d01086827a58",
+  "version": "2026.12.02.5",
+  "page": "pages/2026.12.02.5.html",
+  "sha256": "a3dbb966fa227727ad2bb9f9960da084cabfadae5390f5afd4f4b759ad1bc2ad",
   "notes": [
-    "Status on an item can be set to None, and statuses you made can be deleted right there"
+    "Choosing None for an item's status takes it back to Add status"
   ],
-  "sig": "xDkH2JNHkVC1Zq0xOVfB3Do/jERzuxzTxtfBLWsF4eB09xztiBUzlkdUEe665u1zXqXTrJHMLKpEjbQgRnwWDg==",
+  "sig": "a8zkucqB4f2nXlMbLo9mDcrHxCG5NjeSmk5MJ5oB4D6f6FRrxNGBvR0oZHH5IcuDnXu9KOgZ8xR7flZOLPy1DQ==",
   "channel": "test",
-  "published": "2026-12-02T07:12:20.647Z"
+  "published": "2026-12-02T07:21:41.307Z"
 }

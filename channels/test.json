@@ -1,11 +1,13 @@
 {
-  "version": "2026.12.01.10",
-  "page": "pages/2026.12.01.10.html",
-  "sha256": "184d7add5ff2b1aae972056c77ed83befe9c83c2faf5abf591f327a801e30281",
+  "version": "2026.12.01.12",
+  "page": "pages/2026.12.01.12.html",
+  "sha256": "b14697ade26d804c9ce88e5681404d831eb59e5b1ef312a479675093dcbfd5c7",
   "notes": [
-    "Going to another page while adding an item keeps what you typed, and Inventory brings it back"
+    "Item fields: Add status gives an item Stocked, Low and Out, and you can make your own there",
+    "New items start without a status",
+    "An X on each item field removes it from that item"
   ],
-  "sig": "FoxUB7iB7qyVV6OznnurxitMhq2TRJFOk11aw9zxqNS+Kixkx3F8PxTtkzDPmaUH7B9koT3KHdes/fqDn7xAAA==",
+  "sig": "65AH8/lvv1dW63O8By82leTR5fTdJqdBkXZFGhyE4ZFwmPKPTsE08+Ua1c/OU0nNFfHEtQxDGG0h2eEBkXCeBA==",
   "channel": "test",
-  "published": "2026-12-01T11:30:37.637Z"
+  "published": "2026-12-02T05:00:02.913Z"
 }

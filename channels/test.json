@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.1",
-  "page": "pages/2026.12.02.1.html",
-  "sha256": "917ed2814e08568dc8299c41427a0eab4e257fcb3e8d9b6a400eda4c6903ddac",
+  "version": "2026.12.02.2",
+  "page": "pages/2026.12.02.2.html",
+  "sha256": "92c885e49859d98ad9630ba87967e4b3fa9f07ed06f0ca5acea239221d7e3276",
   "notes": [
-    "New boxes start with Status off. Turn it on in the box's Fields, and its items follow"
+    "Sells for and Add status can be removed from an item with their X"
   ],
-  "sig": "nvbRpD68oXxliMa5KtW8qZ576yIhdP29s7pKVxYn3Ui0I9vAbVghe0Kn/zDLioqpCOUSVpKb90pNFlPzeDgmDw==",
+  "sig": "8I8COr4uwCGS4mvrm0hCw+5QZdQ/rdhUHiddLWa9xcD15tN31DvbztKOa/G4eHaRfD6WEag4UyUtHKv2PC4cAQ==",
   "channel": "test",
-  "published": "2026-12-02T05:26:58.053Z"
+  "published": "2026-12-02T05:50:01.482Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.02.8",
-  "page": "pages/2026.12.02.8.html",
-  "sha256": "5098245f5135eb9d2f1e49e3af9e211d5e126fb73e63824e976249892ba14edf",
+  "version": "2026.12.02.9",
+  "page": "pages/2026.12.02.9.html",
+  "sha256": "a22b6e2c9d09ee6b8fabe11aa4d3bcd81af90da84c6708fb7b26bb376ef41503",
   "notes": [
-    "Boxes light up right away when the pointer is over them"
+    "Items light up right away when the pointer is over them"
   ],
-  "sig": "4+hS9LojwW6CgRyIw8VBSI0rankJ9eD5a95lD4XamyZ95SxLFbBQMNzj6Wtdo00dBX0TdkePAUQ5XjOX599DCg==",
+  "sig": "ibvEBwm3dtEOBLOqCHzAgLRAeoaF8vYujuGXka2ExqQqhcTivaGvKcB3mNod53jlSdxm2wbfXy2A5qZSqAFIBg==",
   "channel": "test",
-  "published": "2026-12-02T09:01:06.236Z"
+  "published": "2026-12-02T09:06:48.047Z"
 }

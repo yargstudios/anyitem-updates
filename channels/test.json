@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.15",
-  "page": "pages/2026.12.03.15.html",
-  "sha256": "a7a424f8c06547fe56a79b27a5a68050d509225854d9a0c1a4b3b72765607c79",
+  "version": "2026.12.03.16",
+  "page": "pages/2026.12.03.16.html",
+  "sha256": "73075d060e94e00b37ed6f8f880ebe98080da11dc442d3eb61b5b4ac4fb08052",
   "notes": [
-    "Moving an item over categories is smooth: the dashed outline no longer makes it stutter"
+    "The outline when moving an item matches the shape of the category again"
   ],
-  "sig": "JJDpIuOiohbwN7qxWkCAzfEqgOmyewO3jTDdWvnR57kP5FBZb4oY6cHYP6KhAfCmdkeuMjgOy9f6sWJVfWeiDQ==",
+  "sig": "lJa4Y4Exd0CAMaG99r4WNqb45PRYW7MvzWIvP53xXOkYMVMZNV2FQspKSn25stRyG01WOy5IJBGj/NEhCQzaAw==",
   "channel": "test",
-  "published": "2026-12-03T13:15:19.582Z"
+  "published": "2026-12-03T13:58:18.521Z"
 }

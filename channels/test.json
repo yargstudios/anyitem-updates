@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.12",
-  "page": "pages/2026.12.03.12.html",
-  "sha256": "436d6867d8ca67dcc44864d4809cd6edfc054016be86ec7e9e2c678829ab1868",
+  "version": "2026.12.03.14",
+  "page": "pages/2026.12.03.14.html",
+  "sha256": "8d34b6ac0ec5de18528ce1342769a983c39e2053675578471c28de4ca085cfc3",
   "notes": [
-    "Changing items is much quicker, especially in big boxes"
+    "Holding an item to move it no longer switches on Edit, so it moves smoothly"
   ],
-  "sig": "pbvGaOqgSqri9xowOxvN8xkLv8epbm2EmnBir7Fi8WnTLVcQhaoD4ZOulcm15baoojrltaTwk7jtAPN9OJS+AA==",
+  "sig": "CQl/IrquLrWV1AchLObR3xI7AENVmOffUpP1XDv4MMlw9I9Nm8UOD19ToByYflNuWZ3MNj1AxliOY8HaFsSdAA==",
   "channel": "test",
-  "published": "2026-12-03T10:49:12.153Z"
+  "published": "2026-12-03T12:54:05.236Z"
 }

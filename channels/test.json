@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.3",
-  "page": "pages/2026.12.03.3.html",
-  "sha256": "37dc6ff2963ad5cc4f6d32dea5328313f0fd6b19eb54e66dbb3e12e4bab520c2",
+  "version": "2026.12.03.4",
+  "page": "pages/2026.12.03.4.html",
+  "sha256": "604afb8602199a3e865da72b209f2aba11d7561ae9c75495cca0b73efdcb222c",
   "notes": [
-    "Find it online while adding an item keeps the item you're adding"
+    "Better names from photos: a seller's page no longer becomes the item's name"
   ],
-  "sig": "peU+H/Jx3gPUmltmC6C8D1bqbWKGd2WSuBnh45g9IUbiEEtKznRjXXLQ+vsCw7MXYrTmA8IhyFBeoWBRryTYCg==",
+  "sig": "DarrLV+1ETLdAKjCU7VNgM7Nru3d6jLlS6d0ICsLjkMzHbYknWrW/6BQnJY5BMYldePV9WoCpeXWTJ5Wrdy7Dg==",
   "channel": "test",
-  "published": "2026-12-03T07:10:35.863Z"
+  "published": "2026-12-03T07:34:02.734Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.10",
-  "page": "pages/2026.12.03.10.html",
-  "sha256": "5a944f707f4f98eaadf8f8eee7826486a1b915e1de0301b3ce2340865b8adb1d",
+  "version": "2026.12.03.12",
+  "page": "pages/2026.12.03.12.html",
+  "sha256": "436d6867d8ca67dcc44864d4809cd6edfc054016be86ec7e9e2c678829ab1868",
   "notes": [
-    "Night and Black: the outline on the category you're moving an item into is easy to see"
+    "Changing items is much quicker, especially in big boxes"
   ],
-  "sig": "WtL7sUYNIUSir9BhOxH6H+6ckEmVNuZiV4w5d9hEh8PdRyXEl4OJOyE+hKsdr+fFc2/EImE4ondtaqR7e4fkBw==",
+  "sig": "pbvGaOqgSqri9xowOxvN8xkLv8epbm2EmnBir7Fi8WnTLVcQhaoD4ZOulcm15baoojrltaTwk7jtAPN9OJS+AA==",
   "channel": "test",
-  "published": "2026-12-03T09:52:47.257Z"
+  "published": "2026-12-03T10:49:12.153Z"
 }

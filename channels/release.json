@@ -1,22 +1,17 @@
 {
-  "version": "2026.12.02.15",
-  "page": "pages/2026.12.02.15.html",
-  "sha256": "c9411e5b7bdadfd8f2d7bb72272d6f3291be78148e194d2e3f0810478125362f",
+  "version": "2026.12.03.10",
+  "page": "pages/2026.12.03.10.html",
+  "sha256": "5a944f707f4f98eaadf8f8eee7826486a1b915e1de0301b3ce2340865b8adb1d",
   "notes": [
-    "Naming an item from a photo looks at the item itself, so it won't take a name from an unrelated web page",
-    "Pasting a link with text around it now works",
-    "Going to another page while adding an item keeps what you typed",
-    "Status is now an item field: Add status gives Stocked, Low and Out, or make your own and choose what it counts as",
-    "New boxes start with Status off. Turn it on in the box's Fields",
-    "An X on each item field removes it from that item",
-    "A box's fields can be set as the default for new boxes",
-    "Moving boxes in a long list scrolls smoothly and feels much quicker",
-    "Boxes, items and sheets light up right away under the pointer",
-    "AnyItem has its own slim scroll bars",
-    "Closing the search no longer makes the numbers at the top jump",
-    "Updates is now at the end of Settings"
+    "Load a backup can now combine it with what's already here, handy for moving between computers",
+    "Moving items around a list is smoother, and the list scrolls when you drag near the edge",
+    "Item photos: Find a photo online, just like a box's picture",
+    "Scanned items get better names, and a store's page name is no longer used as the item name",
+    "Removing a store link from Buy from works properly again",
+    "Adding an item to a category no longer shows the list of items you've set up before",
+    "In Night and Black, the outline on the category you're moving an item into is easy to see"
   ],
-  "sig": "Vy76OLVe3WOhhgMIH3JfiBU9n+GG2zKWMIUaz+F/ydrdGfqV1R381X66ldOa75z5KNF8luPB9EiUQkKuPW36Ag==",
+  "sig": "t0zmu3o74oa+FE7NRPqFPyq9fd1zgfFteC3ACLOCKt9mB/K2Io5jgzlMO54gcgk2JAevRZPr7KLpZ3Fi/yvVDg==",
   "channel": "release",
-  "published": "2026-12-02T14:48:20.256Z"
+  "published": "2026-12-03T10:03:14.374Z"
 }

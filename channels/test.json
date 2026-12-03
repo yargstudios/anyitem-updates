@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.16",
-  "page": "pages/2026.12.03.16.html",
-  "sha256": "73075d060e94e00b37ed6f8f880ebe98080da11dc442d3eb61b5b4ac4fb08052",
+  "version": "2026.12.03.17",
+  "page": "pages/2026.12.03.17.html",
+  "sha256": "8a4fbf58ecd377da17f47b29cd6f0aa6a1c811b96bd7d41ff2dbb5a4321134f1",
   "notes": [
-    "The outline when moving an item matches the shape of the category again"
+    "Edit no longer makes things wiggle, so moving lots of boxes is smoother"
   ],
-  "sig": "lJa4Y4Exd0CAMaG99r4WNqb45PRYW7MvzWIvP53xXOkYMVMZNV2FQspKSn25stRyG01WOy5IJBGj/NEhCQzaAw==",
+  "sig": "N+YrxAI4Q8HERMiIXTQYAdrF3Y1d49ntnfp7kQPMNxhVRa2Mt5Xeb2NXlcemV3RkBr/deYwj5EoWx+FBaq86DQ==",
   "channel": "test",
-  "published": "2026-12-03T13:58:18.521Z"
+  "published": "2026-12-03T14:08:41.859Z"
 }

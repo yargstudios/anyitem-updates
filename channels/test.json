@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.14",
-  "page": "pages/2026.12.03.14.html",
-  "sha256": "8d34b6ac0ec5de18528ce1342769a983c39e2053675578471c28de4ca085cfc3",
+  "version": "2026.12.03.15",
+  "page": "pages/2026.12.03.15.html",
+  "sha256": "a7a424f8c06547fe56a79b27a5a68050d509225854d9a0c1a4b3b72765607c79",
   "notes": [
-    "Holding an item to move it no longer switches on Edit, so it moves smoothly"
+    "Moving an item over categories is smooth: the dashed outline no longer makes it stutter"
   ],
-  "sig": "CQl/IrquLrWV1AchLObR3xI7AENVmOffUpP1XDv4MMlw9I9Nm8UOD19ToByYflNuWZ3MNj1AxliOY8HaFsSdAA==",
+  "sig": "JJDpIuOiohbwN7qxWkCAzfEqgOmyewO3jTDdWvnR57kP5FBZb4oY6cHYP6KhAfCmdkeuMjgOy9f6sWJVfWeiDQ==",
   "channel": "test",
-  "published": "2026-12-03T12:54:05.236Z"
+  "published": "2026-12-03T13:15:19.582Z"
 }

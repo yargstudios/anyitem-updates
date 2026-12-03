@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.8",
-  "page": "pages/2026.12.03.8.html",
-  "sha256": "523885e9b3b1596c6f5d044d13bdf1e52c886f1336ebb0b18b238b1557a26d49",
+  "version": "2026.12.03.9",
+  "page": "pages/2026.12.03.9.html",
+  "sha256": "758223ecb281bc5a850fc87d5726f556119e1883f9050829c74516ad42b386c2",
   "notes": [
-    "Behind-the-scenes improvements to the free trial"
+    "Settings › Updates has a speed report for tracking down slowness (developer mode)"
   ],
-  "sig": "b4wopiSMHhSD4Vi9gc9STo4TlKwTWPk8vT3HO2zzLeK0NahwSne5wupBqZxUCGnaPeIQRpGBUlVctrRwnOdABA==",
+  "sig": "GJHcuTialtkO77fVnWxla7yx7yuqcEo4MvehZbI5kAHn4i7NY1jyxbo11Wem1xk2XWYY99nfWi+tovFGkfeTBw==",
   "channel": "test",
-  "published": "2026-12-03T09:00:52.661Z"
+  "published": "2026-12-03T09:42:23.921Z"
 }

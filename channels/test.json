@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.7",
-  "page": "pages/2026.12.03.7.html",
-  "sha256": "9a5acc49cf96141795bf292f39a0ec6efbb977f7589b0f0ea5ac1239818c438c",
+  "version": "2026.12.03.8",
+  "page": "pages/2026.12.03.8.html",
+  "sha256": "523885e9b3b1596c6f5d044d13bdf1e52c886f1336ebb0b18b238b1557a26d49",
   "notes": [
     "Behind-the-scenes improvements to the free trial"
   ],
-  "sig": "xVjIfH+URpuwBBQRDy+ZdwSfDzwcnOmSlxXHb39H3usfCOhIAoMdlRF+ddXbxTi2z9sCVWh+W7jAlNBFEajlCA==",
+  "sig": "b4wopiSMHhSD4Vi9gc9STo4TlKwTWPk8vT3HO2zzLeK0NahwSne5wupBqZxUCGnaPeIQRpGBUlVctrRwnOdABA==",
   "channel": "test",
-  "published": "2026-12-03T08:51:05.421Z"
+  "published": "2026-12-03T09:00:52.661Z"
 }

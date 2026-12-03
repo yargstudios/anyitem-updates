@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.2",
-  "page": "pages/2026.12.03.2.html",
-  "sha256": "362dddc71fbebc05c446d99e6f1cda002ca0e073865fd4f5b17b5fdd89bd415a",
+  "version": "2026.12.03.3",
+  "page": "pages/2026.12.03.3.html",
+  "sha256": "37dc6ff2963ad5cc4f6d32dea5328313f0fd6b19eb54e66dbb3e12e4bab520c2",
   "notes": [
-    "Combining backups now knows about anything deleted in the last year"
+    "Find it online while adding an item keeps the item you're adding"
   ],
-  "sig": "XwnzfhSYmTIwTfK0Oqg84sw5W+zSIsXWKpFm7JWoGkVnfwPsp3M3EvgSdxcjC9PAIPeZrLCqzBfOdf3l9fXdDw==",
+  "sig": "peU+H/Jx3gPUmltmC6C8D1bqbWKGd2WSuBnh45g9IUbiEEtKznRjXXLQ+vsCw7MXYrTmA8IhyFBeoWBRryTYCg==",
   "channel": "test",
-  "published": "2026-12-03T06:56:42.508Z"
+  "published": "2026-12-03T07:10:35.863Z"
 }

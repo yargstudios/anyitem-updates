@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.6",
-  "page": "pages/2026.12.03.6.html",
-  "sha256": "4ca1416fa2f839551031a94ffe6d67fbc628a617c06865393366f68809184a7d",
+  "version": "2026.12.03.7",
+  "page": "pages/2026.12.03.7.html",
+  "sha256": "9a5acc49cf96141795bf292f39a0ec6efbb977f7589b0f0ea5ac1239818c438c",
   "notes": [
-    "Several items from one photo: crop the photo before the items are found"
+    "Behind-the-scenes improvements to the free trial"
   ],
-  "sig": "omnaEqTwep7DLwMf0n88ygZuQh95NZJuozse5tmNfMZQPztmondCMJSDsG2W4pRUsU9T3gAVN8apbRhOUd/AAQ==",
+  "sig": "xVjIfH+URpuwBBQRDy+ZdwSfDzwcnOmSlxXHb39H3usfCOhIAoMdlRF+ddXbxTi2z9sCVWh+W7jAlNBFEajlCA==",
   "channel": "test",
-  "published": "2026-12-03T08:23:56.740Z"
+  "published": "2026-12-03T08:51:05.421Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.9",
-  "page": "pages/2026.12.03.9.html",
-  "sha256": "758223ecb281bc5a850fc87d5726f556119e1883f9050829c74516ad42b386c2",
+  "version": "2026.12.03.10",
+  "page": "pages/2026.12.03.10.html",
+  "sha256": "5a944f707f4f98eaadf8f8eee7826486a1b915e1de0301b3ce2340865b8adb1d",
   "notes": [
-    "Settings › Updates has a speed report for tracking down slowness (developer mode)"
+    "Night and Black: the outline on the category you're moving an item into is easy to see"
   ],
-  "sig": "GJHcuTialtkO77fVnWxla7yx7yuqcEo4MvehZbI5kAHn4i7NY1jyxbo11Wem1xk2XWYY99nfWi+tovFGkfeTBw==",
+  "sig": "WtL7sUYNIUSir9BhOxH6H+6ckEmVNuZiV4w5d9hEh8PdRyXEl4OJOyE+hKsdr+fFc2/EImE4ondtaqR7e4fkBw==",
   "channel": "test",
-  "published": "2026-12-03T09:42:23.921Z"
+  "published": "2026-12-03T09:52:47.257Z"
 }

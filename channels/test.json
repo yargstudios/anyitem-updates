@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.4",
-  "page": "pages/2026.12.03.4.html",
-  "sha256": "604afb8602199a3e865da72b209f2aba11d7561ae9c75495cca0b73efdcb222c",
+  "version": "2026.12.03.5",
+  "page": "pages/2026.12.03.5.html",
+  "sha256": "c436c57a609689da887a7f46afa82c217178cc2857f413f5345af2c79f747cf3",
   "notes": [
-    "Better names from photos: a seller's page no longer becomes the item's name"
+    "An item's photo window can find a photo online"
   ],
-  "sig": "DarrLV+1ETLdAKjCU7VNgM7Nru3d6jLlS6d0ICsLjkMzHbYknWrW/6BQnJY5BMYldePV9WoCpeXWTJ5Wrdy7Dg==",
+  "sig": "htU8CW05dMrtoZc7XmSJRGB3P0Y0LREfWoy2pKMtrbPxi/TcfkN2ACB0oTVDbcVhccXcCOgcOlMuas5nHNB1AQ==",
   "channel": "test",
-  "published": "2026-12-03T07:34:02.734Z"
+  "published": "2026-12-03T08:10:55.085Z"
 }

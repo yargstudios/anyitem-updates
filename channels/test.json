@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.17",
-  "page": "pages/2026.12.03.17.html",
-  "sha256": "8a4fbf58ecd377da17f47b29cd6f0aa6a1c811b96bd7d41ff2dbb5a4321134f1",
+  "version": "2026.12.03.18",
+  "page": "pages/2026.12.03.18.html",
+  "sha256": "de33590f99678792ca9ebd6f83e66bb5bae7461ee240d7ede49e5be8ca879e6d",
   "notes": [
-    "Edit no longer makes things wiggle, so moving lots of boxes is smoother"
+    "Dragging boxes and categories to new spots is smooth again"
   ],
-  "sig": "N+YrxAI4Q8HERMiIXTQYAdrF3Y1d49ntnfp7kQPMNxhVRa2Mt5Xeb2NXlcemV3RkBr/deYwj5EoWx+FBaq86DQ==",
+  "sig": "lKVjmOUh4QR/gEjSHfqNx8Fn5N2Xrk382HBHOEvp33r7ygIB8U11XrCRrgMNm7WLxMilgMpJ3gJBX31CoEkaDg==",
   "channel": "test",
-  "published": "2026-12-03T14:08:41.859Z"
+  "published": "2026-12-03T14:24:44.328Z"
 }

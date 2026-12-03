@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.18",
-  "page": "pages/2026.12.03.18.html",
-  "sha256": "de33590f99678792ca9ebd6f83e66bb5bae7461ee240d7ede49e5be8ca879e6d",
+  "version": "2026.12.03.19",
+  "page": "pages/2026.12.03.19.html",
+  "sha256": "cf16811d9750ef8b527807bab34332f8f8134c11f9d8c94a2a0ea7e9a67b3e6e",
   "notes": [
-    "Dragging boxes and categories to new spots is smooth again"
+    "Edit keeps the uncategorized items section, so the categories stay put"
   ],
-  "sig": "lKVjmOUh4QR/gEjSHfqNx8Fn5N2Xrk382HBHOEvp33r7ygIB8U11XrCRrgMNm7WLxMilgMpJ3gJBX31CoEkaDg==",
+  "sig": "aR09hB4+6i4y3TP+7Jt19MRTkiDwDwxSZJEmNtcfGv8agm10zUK5tKP7CK3ki0McLLFYiVGFI/MpOd4OUzvWBg==",
   "channel": "test",
-  "published": "2026-12-03T14:24:44.328Z"
+  "published": "2026-12-03T15:28:41.367Z"
 }

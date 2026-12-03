@@ -1,12 +1,11 @@
 {
-  "version": "2026.12.02.20",
-  "page": "pages/2026.12.02.20.html",
-  "sha256": "fd4f67c43c74bab5e4377b7f45f0a40961705ebc63375c569258c93cc0c3922e",
+  "version": "2026.12.03.1",
+  "page": "pages/2026.12.03.1.html",
+  "sha256": "6861e9e9f206fe0b60ffbfd6853e1d0b30b094a9dddadfc6789de06a038f1c60",
   "notes": [
-    "Scanned items get the name Google Lens itself gives them",
-    "Fixed the Buy from box growing with an extra X after removing a link"
+    "Loading a backup can now combine it with what's already there, for moving between devices"
   ],
-  "sig": "WmQjMn7YZspvdDQm/9POJqGSQUMKWSxcd2CiNh/I1ykI1xlMSgwgDALRFMUPq3oecRBMdsD5ruC7DHubL+raDQ==",
+  "sig": "Hd+nQTDQf4mX1uzoWZRFJv/Iv6+lO/tPcVu2hpnuErq/udMfvmkFUcEa+qKsPRW+e46Wdlkxd0q2gk6ERXhZDg==",
   "channel": "test",
-  "published": "2026-12-03T04:43:46.797Z"
+  "published": "2026-12-03T06:04:20.976Z"
 }

@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.02.18",
-  "page": "pages/2026.12.02.18.html",
-  "sha256": "5f32b09a49ce3c240e906eaa71031dcb229916f7e030554ed20e303d584bce9b",
+  "version": "2026.12.02.20",
+  "page": "pages/2026.12.02.20.html",
+  "sha256": "fd4f67c43c74bab5e4377b7f45f0a40961705ebc63375c569258c93cc0c3922e",
   "notes": [
-    "Adding an item to a category no longer shows a list of items you've set up before"
+    "Scanned items get the name Google Lens itself gives them",
+    "Fixed the Buy from box growing with an extra X after removing a link"
   ],
-  "sig": "UqY0CoW/KRxyckg4kCZk1OR/5rluEWHt4USUtrRZHzkPGqjdlCiRcvhMB3CU/WR1tFUUlGYPaYP3Dw08OtuUDg==",
+  "sig": "WmQjMn7YZspvdDQm/9POJqGSQUMKWSxcd2CiNh/I1ykI1xlMSgwgDALRFMUPq3oecRBMdsD5ruC7DHubL+raDQ==",
   "channel": "test",
-  "published": "2026-12-02T15:51:55.736Z"
+  "published": "2026-12-03T04:43:46.797Z"
 }

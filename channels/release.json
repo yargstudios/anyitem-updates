@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.03.10",
-  "page": "pages/2026.12.03.10.html",
-  "sha256": "5a944f707f4f98eaadf8f8eee7826486a1b915e1de0301b3ce2340865b8adb1d",
+  "version": "2026.12.03.20",
+  "page": "pages/2026.12.03.20.html",
+  "sha256": "0d387ca39f1d8b97a02832305abd5ddfc6800dfd3b73f412db8d287dc73d97e2",
   "notes": [
-    "Load a backup can now combine it with what's already here, handy for moving between computers",
-    "Moving items around a list is smoother, and the list scrolls when you drag near the edge",
-    "Item photos: Find a photo online, just like a box's picture",
-    "Scanned items get better names, and a store's page name is no longer used as the item name",
-    "Removing a store link from Buy from works properly again",
-    "Adding an item to a category no longer shows the list of items you've set up before",
-    "In Night and Black, the outline on the category you're moving an item into is easy to see"
+    "Changing items is much quicker, especially in big boxes",
+    "Moving items, boxes and categories is smooth, with no stutter",
+    "Holding an item to move it no longer switches on Edit",
+    "Edit no longer makes things wiggle",
+    "Edit keeps the uncategorized items section, so categories stay put",
+    "The number in a box's zoom tool no longer disappears"
   ],
-  "sig": "t0zmu3o74oa+FE7NRPqFPyq9fd1zgfFteC3ACLOCKt9mB/K2Io5jgzlMO54gcgk2JAevRZPr7KLpZ3Fi/yvVDg==",
+  "sig": "SH6qmNZ53Fw0kUeUnSaBiTYIRea406sqRz5Vffj5dgOF/IaIW2ME9kIg6c3EGjIoUxxxirZ2sKiK54WzRoAjBQ==",
   "channel": "release",
-  "published": "2026-12-03T10:03:14.374Z"
+  "published": "2026-12-03T16:04:53.010Z"
 }

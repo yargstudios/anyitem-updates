@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.03.1",
-  "page": "pages/2026.12.03.1.html",
-  "sha256": "6861e9e9f206fe0b60ffbfd6853e1d0b30b094a9dddadfc6789de06a038f1c60",
+  "version": "2026.12.03.2",
+  "page": "pages/2026.12.03.2.html",
+  "sha256": "362dddc71fbebc05c446d99e6f1cda002ca0e073865fd4f5b17b5fdd89bd415a",
   "notes": [
-    "Loading a backup can now combine it with what's already there, for moving between devices"
+    "Combining backups now knows about anything deleted in the last year"
   ],
-  "sig": "Hd+nQTDQf4mX1uzoWZRFJv/Iv6+lO/tPcVu2hpnuErq/udMfvmkFUcEa+qKsPRW+e46Wdlkxd0q2gk6ERXhZDg==",
+  "sig": "XwnzfhSYmTIwTfK0Oqg84sw5W+zSIsXWKpFm7JWoGkVnfwPsp3M3EvgSdxcjC9PAIPeZrLCqzBfOdf3l9fXdDw==",
   "channel": "test",
-  "published": "2026-12-03T06:04:20.976Z"
+  "published": "2026-12-03T06:56:42.508Z"
 }

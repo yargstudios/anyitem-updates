@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.6",
-  "page": "pages/2026.12.04.6.html",
-  "sha256": "3fdf43a13393ef4721482585c1aebe4b1f7b4c02c90eb485210e26d3abc37a01",
+  "version": "2026.12.04.8",
+  "page": "pages/2026.12.04.8.html",
+  "sha256": "8bd4ea34c4a32b42e9b6e2954eabafd36a7a7d37458d7ea6b9a484ea2cbf81fe",
   "notes": [
-    "Search in a box or category shows properly in the bottom bar while you search"
+    "Pasted store links get the product's real name, not the words shared with the link"
   ],
-  "sig": "9OvZmD9g7W7VOoa9Zo5n0aYuIVaJXa18yJvG44YbHCvIg8q1lI+1WI7C3cUeSfebE8lps/MJcfNNiiumhih1AA==",
+  "sig": "t06cd2AEJqP9NG+/grnff0UNiL9+KytEAxqDyy3LCACINfHMuWfr1/q7Fcw1PifMf2LpzTW96lb05GEpoRMHDA==",
   "channel": "test",
-  "published": "2026-12-04T06:05:27.425Z"
+  "published": "2026-12-04T07:35:57.020Z"
 }

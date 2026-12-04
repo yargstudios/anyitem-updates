@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.2",
-  "page": "pages/2026.12.04.2.html",
-  "sha256": "834d138b6d1edbe081c43b1d591630578798f53f890dadfbadeb614451226e29",
+  "version": "2026.12.04.4",
+  "page": "pages/2026.12.04.4.html",
+  "sha256": "3e5690164cd2013d3d4cce946d43695105639dca4bdb1e05de1d73d7956e5b7c",
   "notes": [
-    "Loading a backup with Combine keeps your budget and currency"
+    "The sidebar glides open and shut on Restock, Money, Documents and tag pages too"
   ],
-  "sig": "nLSayiUWrAL9NuTxvVVe52d5Ctdu1RdSuhEOOn03kHQbAC+ueFN2aWxxkjUa8+JF83GUswh3UvLo+1RCyjn9BQ==",
+  "sig": "elilP5mARQVM27OgX15kCqGthxgTHXgeegq2/6PkIgSeDMbq+BDo4chaz+RNCduKuYm4fMXys1cHiwsa08bSDw==",
   "channel": "test",
-  "published": "2026-12-04T05:23:14.888Z"
+  "published": "2026-12-04T05:40:52.337Z"
 }

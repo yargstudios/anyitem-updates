@@ -1,13 +1,11 @@
 {
-  "version": "2026.12.04.1",
-  "page": "pages/2026.12.04.1.html",
-  "sha256": "f8533e8d9244e8b1fb853c07245256ba50093cf2e7142d057ee0754409599ae7",
+  "version": "2026.12.04.2",
+  "page": "pages/2026.12.04.2.html",
+  "sha256": "834d138b6d1edbe081c43b1d591630578798f53f890dadfbadeb614451226e29",
   "notes": [
-    "Closing a category's large view takes you back to its box",
-    "You can search inside a category's large view",
-    "The restock list lights up at once when you point at it"
+    "Loading a backup with Combine keeps your budget and currency"
   ],
-  "sig": "4edUl0yc5yaEH9jihJlQZqKU1D7f/d+dfhByjUnUwGtRBC6uQck3b6aU7jRZzpHLOBP+lXEhf0c0W9kV3oA5Dg==",
+  "sig": "nLSayiUWrAL9NuTxvVVe52d5Ctdu1RdSuhEOOn03kHQbAC+ueFN2aWxxkjUa8+JF83GUswh3UvLo+1RCyjn9BQ==",
   "channel": "test",
-  "published": "2026-12-04T05:07:15.625Z"
+  "published": "2026-12-04T05:23:14.888Z"
 }

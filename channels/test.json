@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.8",
-  "page": "pages/2026.12.04.8.html",
-  "sha256": "8bd4ea34c4a32b42e9b6e2954eabafd36a7a7d37458d7ea6b9a484ea2cbf81fe",
+  "version": "2026.12.04.11",
+  "page": "pages/2026.12.04.11.html",
+  "sha256": "5e8769d973a74dcf7934b1a37b8dcdb72f72212eb934f1ecc2e3eae09b90dcbf",
   "notes": [
-    "Pasted store links get the product's real name, not the words shared with the link"
+    "The In cart button is easier to read in Night and Black"
   ],
-  "sig": "t06cd2AEJqP9NG+/grnff0UNiL9+KytEAxqDyy3LCACINfHMuWfr1/q7Fcw1PifMf2LpzTW96lb05GEpoRMHDA==",
+  "sig": "sovryWDk1tC9iW/ev1NBQmz3XrX4ka0PEqAJZow7WhGoqT3CLIKXUsiQM/0upc1LOltRSW8xrZ34Bk1CqMeHBw==",
   "channel": "test",
-  "published": "2026-12-04T07:35:57.020Z"
+  "published": "2026-12-04T08:16:48.278Z"
 }

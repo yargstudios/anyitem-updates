@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.04.12",
-  "page": "pages/2026.12.04.12.html",
-  "sha256": "7fd55e3273eebbce5dd6a781537154ffb1316aa58a73724022cabc2ddad75a62",
+  "version": "2026.12.04.13",
+  "page": "pages/2026.12.04.13.html",
+  "sha256": "80613a2c2a6bf7f71cad4ec53740e8e330c3c3efc1fe74fc9bf8b29b50232b9e",
   "notes": [
-    "Windows are solid: you no longer see the Inventory page through or around them"
+    "Edit's bar is now along the top, so the smart bar stays usable while you edit",
+    "Searching while you edit shows the search bar just under the Edit bar"
   ],
-  "sig": "Yo5f1A0/7OCOZsBa2hGso1u1q79b3Uf/HraGiwkHWi3qP67jqMjicJSkYnmShuwr5IyWNdR9w0WYJ63LrEngAw==",
+  "sig": "vZpjp1XGCzU6HMltwKVnOiE2Djhr9tYePGIM9MEpFUZH1AYU5tgNKIZY6kEpvqKn/vvLE8vn1vsMiblBdCqxBQ==",
   "channel": "test",
-  "published": "2026-12-04T11:05:28.885Z"
+  "published": "2026-12-04T11:25:05.201Z"
 }

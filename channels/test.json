@@ -1,12 +1,11 @@
 {
-  "version": "2026.12.04.13",
-  "page": "pages/2026.12.04.13.html",
-  "sha256": "80613a2c2a6bf7f71cad4ec53740e8e330c3c3efc1fe74fc9bf8b29b50232b9e",
+  "version": "2026.12.04.14",
+  "page": "pages/2026.12.04.14.html",
+  "sha256": "97116d61d240c6234c56e1f96abfeafe3dd64531387871fe619810baf14c2c70",
   "notes": [
-    "Edit's bar is now along the top, so the smart bar stays usable while you edit",
-    "Searching while you edit shows the search bar just under the Edit bar"
+    "Edit's bar sits below the window's title bar"
   ],
-  "sig": "vZpjp1XGCzU6HMltwKVnOiE2Djhr9tYePGIM9MEpFUZH1AYU5tgNKIZY6kEpvqKn/vvLE8vn1vsMiblBdCqxBQ==",
+  "sig": "tlrLd643AI1nQMUiSvhqftLupENibCmh8hK8wh81/UbBX89e9h8VfLZD2SftxlQVRD9Ce4hscOHx/JoentocDA==",
   "channel": "test",
-  "published": "2026-12-04T11:25:05.201Z"
+  "published": "2026-12-04T11:31:11.516Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.5",
-  "page": "pages/2026.12.04.5.html",
-  "sha256": "ff5ba5394630be1c1b6912baafccb291001888de8a1f8870563fb7f169ceee7c",
+  "version": "2026.12.04.6",
+  "page": "pages/2026.12.04.6.html",
+  "sha256": "3fdf43a13393ef4721482585c1aebe4b1f7b4c02c90eb485210e26d3abc37a01",
   "notes": [
-    "Buy from no longer shows the Google Images link"
+    "Search in a box or category shows properly in the bottom bar while you search"
   ],
-  "sig": "5Rrn31L5yNk6buesRQc0WTFRLI60u9U8DPn/NmH8bgkZazCtSTg9PKargQaxsOFad3tEM8F4zrm94tcixqlxCg==",
+  "sig": "9OvZmD9g7W7VOoa9Zo5n0aYuIVaJXa18yJvG44YbHCvIg8q1lI+1WI7C3cUeSfebE8lps/MJcfNNiiumhih1AA==",
   "channel": "test",
-  "published": "2026-12-04T05:54:47.047Z"
+  "published": "2026-12-04T06:05:27.425Z"
 }

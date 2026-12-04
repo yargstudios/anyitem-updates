@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.15",
-  "page": "pages/2026.12.04.15.html",
-  "sha256": "1fa4e2d67eb450c9a8e37287552784b63688080c1dc64f2ebd7ef84a27945672",
+  "version": "2026.12.04.16",
+  "page": "pages/2026.12.04.16.html",
+  "sha256": "fdff3f712f7225b28b47b9149deb99c61b5581950a06de71b04ed6e0a5536257",
   "notes": [
-    "Changing a box's picture keeps the box showing behind the picture window"
+    "Select and Edit no longer push the page down; their bars sit over it"
   ],
-  "sig": "jnJGw6T8KGb/G/j/66fSrwDsG2ll78JjiDDFBVZxqBTA+pMM4vCxs4q+boH9+f1KQoY7R+qktqeoa131E+qhBA==",
+  "sig": "H+eOBj6dCXLKeL3fEzvmTDD1TGcjTfqp+yZ1HPyrInGUshgONHUB1o0PhWviVWJIWLcwuyx7CchFksA6q25tBg==",
   "channel": "test",
-  "published": "2026-12-04T11:38:21.808Z"
+  "published": "2026-12-04T11:54:06.665Z"
 }

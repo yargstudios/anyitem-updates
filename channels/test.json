@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.11",
-  "page": "pages/2026.12.04.11.html",
-  "sha256": "5e8769d973a74dcf7934b1a37b8dcdb72f72212eb934f1ecc2e3eae09b90dcbf",
+  "version": "2026.12.04.12",
+  "page": "pages/2026.12.04.12.html",
+  "sha256": "7fd55e3273eebbce5dd6a781537154ffb1316aa58a73724022cabc2ddad75a62",
   "notes": [
-    "The In cart button is easier to read in Night and Black"
+    "Windows are solid: you no longer see the Inventory page through or around them"
   ],
-  "sig": "sovryWDk1tC9iW/ev1NBQmz3XrX4ka0PEqAJZow7WhGoqT3CLIKXUsiQM/0upc1LOltRSW8xrZ34Bk1CqMeHBw==",
+  "sig": "Yo5f1A0/7OCOZsBa2hGso1u1q79b3Uf/HraGiwkHWi3qP67jqMjicJSkYnmShuwr5IyWNdR9w0WYJ63LrEngAw==",
   "channel": "test",
-  "published": "2026-12-04T08:16:48.278Z"
+  "published": "2026-12-04T11:05:28.885Z"
 }

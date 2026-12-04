@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.14",
-  "page": "pages/2026.12.04.14.html",
-  "sha256": "97116d61d240c6234c56e1f96abfeafe3dd64531387871fe619810baf14c2c70",
+  "version": "2026.12.04.15",
+  "page": "pages/2026.12.04.15.html",
+  "sha256": "1fa4e2d67eb450c9a8e37287552784b63688080c1dc64f2ebd7ef84a27945672",
   "notes": [
-    "Edit's bar sits below the window's title bar"
+    "Changing a box's picture keeps the box showing behind the picture window"
   ],
-  "sig": "tlrLd643AI1nQMUiSvhqftLupENibCmh8hK8wh81/UbBX89e9h8VfLZD2SftxlQVRD9Ce4hscOHx/JoentocDA==",
+  "sig": "jnJGw6T8KGb/G/j/66fSrwDsG2ll78JjiDDFBVZxqBTA+pMM4vCxs4q+boH9+f1KQoY7R+qktqeoa131E+qhBA==",
   "channel": "test",
-  "published": "2026-12-04T11:31:11.516Z"
+  "published": "2026-12-04T11:38:21.808Z"
 }

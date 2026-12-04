@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.17",
-  "page": "pages/2026.12.04.17.html",
-  "sha256": "05ee2ef584b2185c558498f10190e5a5c7a48894218959fefa346e2766acbb84",
+  "version": "2026.12.04.18",
+  "page": "pages/2026.12.04.18.html",
+  "sha256": "8fc30d4fa181b08d446fec6ec566dbce85426bcecec68758bea30bea9057bb6e",
   "notes": [
-    "The Select and Edit bars now sit just above the smart bar"
+    "Messages are centred over the smart bar"
   ],
-  "sig": "bmvVI/OVTWfffNAVWH+RCIOnaEySPn1eTIUUXbE/18/C7DPp4vl2+zDnRiQQJ1sYIMlX3dxwVmaNiegTMrGuBA==",
+  "sig": "TvEi5ehCDSqRt2Vv9dNCWESng6zxRPRzXwJXq40cHdiUiIiESpQHmhJze3cwgZcEJvpHUoAzkZkQMRK4XDiPBw==",
   "channel": "test",
-  "published": "2026-12-04T12:33:37.094Z"
+  "published": "2026-12-04T12:43:22.243Z"
 }

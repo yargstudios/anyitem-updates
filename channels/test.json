@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.4",
-  "page": "pages/2026.12.04.4.html",
-  "sha256": "3e5690164cd2013d3d4cce946d43695105639dca4bdb1e05de1d73d7956e5b7c",
+  "version": "2026.12.04.5",
+  "page": "pages/2026.12.04.5.html",
+  "sha256": "ff5ba5394630be1c1b6912baafccb291001888de8a1f8870563fb7f169ceee7c",
   "notes": [
-    "The sidebar glides open and shut on Restock, Money, Documents and tag pages too"
+    "Buy from no longer shows the Google Images link"
   ],
-  "sig": "elilP5mARQVM27OgX15kCqGthxgTHXgeegq2/6PkIgSeDMbq+BDo4chaz+RNCduKuYm4fMXys1cHiwsa08bSDw==",
+  "sig": "5Rrn31L5yNk6buesRQc0WTFRLI60u9U8DPn/NmH8bgkZazCtSTg9PKargQaxsOFad3tEM8F4zrm94tcixqlxCg==",
   "channel": "test",
-  "published": "2026-12-04T05:40:52.337Z"
+  "published": "2026-12-04T05:54:47.047Z"
 }

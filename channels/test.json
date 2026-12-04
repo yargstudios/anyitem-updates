@@ -1,11 +1,13 @@
 {
-  "version": "2026.12.03.20",
-  "page": "pages/2026.12.03.20.html",
-  "sha256": "0d387ca39f1d8b97a02832305abd5ddfc6800dfd3b73f412db8d287dc73d97e2",
+  "version": "2026.12.04.1",
+  "page": "pages/2026.12.04.1.html",
+  "sha256": "f8533e8d9244e8b1fb853c07245256ba50093cf2e7142d057ee0754409599ae7",
   "notes": [
-    "The number in a box's zoom tool no longer disappears when you reorder categories"
+    "Closing a category's large view takes you back to its box",
+    "You can search inside a category's large view",
+    "The restock list lights up at once when you point at it"
   ],
-  "sig": "LKf6GQAsWj8FPaqaE5ggglToUeVlvzzqMsKnXL0kG6mKaicOpblTGYnXOXIU+J2DGR/Pe18ha5JsJ/tRaodMBw==",
+  "sig": "4edUl0yc5yaEH9jihJlQZqKU1D7f/d+dfhByjUnUwGtRBC6uQck3b6aU7jRZzpHLOBP+lXEhf0c0W9kV3oA5Dg==",
   "channel": "test",
-  "published": "2026-12-03T15:39:12.884Z"
+  "published": "2026-12-04T05:07:15.625Z"
 }

@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.04.16",
-  "page": "pages/2026.12.04.16.html",
-  "sha256": "fdff3f712f7225b28b47b9149deb99c61b5581950a06de71b04ed6e0a5536257",
+  "version": "2026.12.04.17",
+  "page": "pages/2026.12.04.17.html",
+  "sha256": "05ee2ef584b2185c558498f10190e5a5c7a48894218959fefa346e2766acbb84",
   "notes": [
-    "Select and Edit no longer push the page down; their bars sit over it"
+    "The Select and Edit bars now sit just above the smart bar"
   ],
-  "sig": "H+eOBj6dCXLKeL3fEzvmTDD1TGcjTfqp+yZ1HPyrInGUshgONHUB1o0PhWviVWJIWLcwuyx7CchFksA6q25tBg==",
+  "sig": "bmvVI/OVTWfffNAVWH+RCIOnaEySPn1eTIUUXbE/18/C7DPp4vl2+zDnRiQQJ1sYIMlX3dxwVmaNiegTMrGuBA==",
   "channel": "test",
-  "published": "2026-12-04T11:54:06.665Z"
+  "published": "2026-12-04T12:33:37.094Z"
 }

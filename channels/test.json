@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.15",
-  "page": "pages/2026.12.05.15.html",
-  "sha256": "8a76addcf4789638cb96d486ec516b51126a364992920f6546ca2b7af8c15966",
+  "version": "2026.12.05.16",
+  "page": "pages/2026.12.05.16.html",
+  "sha256": "7764fc7ca894354f76ea026c10e6d084008dfeee773191d3e9a0fee6fd7f251e",
   "notes": [
-    "With a store open, the sidebar opens and closes at once; without one, it slides"
+    "Settings has the pearl-style title too"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "GYt1bL+0F/hn66OlPrTx20ye9jNVvBgJs2I1QGHiPGxi0goU7YmcrD50hB7S2vrJP5Y2hpKP7GhUK7+MRdX5AA==",
+  "sig": "etIgfyWikWICPO7sw4LDUgrixk+9LySE8Qgfy6XMKMn3rfo3JkMGIuiqdIWFPQbSiWin6ZfRgV0zJIR77AuJCw==",
   "channel": "test",
-  "published": "2026-12-05T15:15:06.738Z"
+  "published": "2026-12-05T15:17:54.560Z"
 }

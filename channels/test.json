@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.16",
-  "page": "pages/2026.12.05.16.html",
-  "sha256": "7764fc7ca894354f76ea026c10e6d084008dfeee773191d3e9a0fee6fd7f251e",
+  "version": "2026.12.05.17",
+  "page": "pages/2026.12.05.17.html",
+  "sha256": "37895910d2142a31c7b0f900e092134f754e72f4ec66f4d8c8ae759261dc08c6",
   "notes": [
-    "Settings has the pearl-style title too"
+    "Shop: stores show their own icons, and you can rename a store you added by clicking its name"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "etIgfyWikWICPO7sw4LDUgrixk+9LySE8Qgfy6XMKMn3rfo3JkMGIuiqdIWFPQbSiWin6ZfRgV0zJIR77AuJCw==",
+  "sig": "RzTyGq+sLpc3Dgu95JoqlXol2LzEsHaI8Xkxmn//qXzr9T+Q3H6H7wrGLj+XO9dIhbhQ8JsxHd5YSIixVdFvBg==",
   "channel": "test",
-  "published": "2026-12-05T15:17:54.560Z"
+  "published": "2026-12-05T15:33:10.846Z"
 }

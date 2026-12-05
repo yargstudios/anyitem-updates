@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.7",
-  "page": "pages/2026.12.05.7.html",
-  "sha256": "cab702de4a1a6167f2039a95f5081e3db2a2573b0f6ecaf3438314787e0b222c",
+  "version": "2026.12.05.8",
+  "page": "pages/2026.12.05.8.html",
+  "sha256": "2e67de4bfb039b68f0450e99a30050994914c999417323f239c40ee5f4fdce7d",
   "notes": [
-    "\"Choose this product?\" shows only once, and only on a product's own page (not on sale or category pages)"
+    "New: Shop. Open a store from the Shop page (or Restock), and add what you find to a box or to your restock list"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "BbOlOfkO1lW6JBazOZYwKunRCWliedsGIQuTS1wSlkHIIN8XM1IW3uRsHWnV5sUUqZQNKZWVt3j3gTVxr26LAg==",
+  "sig": "cVVvJMVugUzW7gUhHZQ5Wl4f+sLWTOQ9X1g6MpgNXXj5AOwj1xs4k0hyf+11RPI6oGZc4ElUd1xmgmDpnn/zAw==",
   "channel": "test",
-  "published": "2026-12-05T12:24:00.537Z"
+  "published": "2026-12-05T12:36:31.130Z"
 }

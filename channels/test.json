@@ -1,11 +1,12 @@
 {
-  "version": "2026.12.04.18",
-  "page": "pages/2026.12.04.18.html",
-  "sha256": "8fc30d4fa181b08d446fec6ec566dbce85426bcecec68758bea30bea9057bb6e",
+  "version": "2026.12.05.2",
+  "page": "pages/2026.12.05.2.html",
+  "sha256": "163a75f34f3744d71d6989a99793e741d5e0ea9f3b5fadf1f227c19cd1983572",
   "notes": [
-    "Messages are centred over the smart bar"
+    "The camera's flash button shows up on the first try on more phones",
+    "Edit on the restock list and on a tag now works like Edit in a box: Done is in the Edit bar, and the smart bar keeps Add"
   ],
-  "sig": "TvEi5ehCDSqRt2Vv9dNCWESng6zxRPRzXwJXq40cHdiUiIiESpQHmhJze3cwgZcEJvpHUoAzkZkQMRK4XDiPBw==",
+  "sig": "ckrHtncFNg/qMtfB1sd/QrR5CnoVXN3ddYFvp3miRtePBuH743fYEpCojLBZAfINOX7LXZ06MX/BIYS6tH0UBg==",
   "channel": "test",
-  "published": "2026-12-04T12:43:22.243Z"
+  "published": "2026-12-05T09:20:18.719Z"
 }

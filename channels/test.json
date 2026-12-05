@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.05.6",
-  "page": "pages/2026.12.05.6.html",
-  "sha256": "01c443540ec9dbea141264c929c4bea808f30b314e753f44f56ae5cda69b97fb",
+  "version": "2026.12.05.7",
+  "page": "pages/2026.12.05.7.html",
+  "sha256": "cab702de4a1a6167f2039a95f5081e3db2a2573b0f6ecaf3438314787e0b222c",
   "notes": [
-    "Drag an item out of a box's uncategorized items to make a new category for it",
-    "Scroll bars now disappear together with the page you close"
+    "\"Choose this product?\" shows only once, and only on a product's own page (not on sale or category pages)"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "F9tGazG/QbcrlnJ18c6EeCeNTrifJDmXcCEUcaAH/hPV4nQyVS7BR03FUG36xzGVV5h3LVDoV8JSUzZN/YIcAQ==",
+  "sig": "BbOlOfkO1lW6JBazOZYwKunRCWliedsGIQuTS1wSlkHIIN8XM1IW3uRsHWnV5sUUqZQNKZWVt3j3gTVxr26LAg==",
   "channel": "test",
-  "published": "2026-12-05T12:08:09.985Z"
+  "published": "2026-12-05T12:24:00.537Z"
 }

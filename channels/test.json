@@ -1,17 +1,17 @@
 {
-  "version": "2026.12.05.20",
-  "page": "pages/2026.12.05.20.html",
-  "sha256": "1a664835163e8f310ea0a1741db495e92facdcd82724577a6214113f2baf6f9c",
+  "version": "2026.12.05.21",
+  "page": "pages/2026.12.05.21.html",
+  "sha256": "0d2394be6637dd2b1de4c8638fbc082a1b9303946bda0525d8a13b1d4c3ac2de",
   "notes": [
-    "Shop: add a store right on the Shop page",
-    "Adding something from a site you haven't saved saves the store and sets it as where you buy it"
+    "The numbers at the top of a sheet line up neatly",
+    "Shop: Add to cart shows a check mark when it's in the store's cart"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "JRczLpUksq1vTOT2Pe8yqoHPpjcxwouITBXAoHEbGPvxlizUVxUJwmEShw3AEKjwtYQf+edXTlm24COyhdA4BQ==",
+  "sig": "07X7Opmr0pPw5B9qAbWdle2Prkk0QfYsSS0bnwqWmsU+qLhLFIU+CsjyYZRzisRlV0b3vqdZWAgLBoVDwI8VBA==",
   "channel": "test",
-  "published": "2026-12-05T16:48:54.512Z"
+  "published": "2026-12-05T17:12:33.538Z"
 }

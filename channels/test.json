@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.05.5",
-  "page": "pages/2026.12.05.5.html",
-  "sha256": "1c51a474c709c4facf4e34fc2cf8b753834e685dc6a20b264d16d16cede3a1ae",
+  "version": "2026.12.05.6",
+  "page": "pages/2026.12.05.6.html",
+  "sha256": "01c443540ec9dbea141264c929c4bea808f30b314e753f44f56ae5cda69b97fb",
   "notes": [
-    "New: keep your Macs in sync through a Google Drive, iCloud Drive or Dropbox folder (Settings, Saving and backups). Needs AnyItem 1.40"
+    "Drag an item out of a box's uncategorized items to make a new category for it",
+    "Scroll bars now disappear together with the page you close"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "onj7HcGb6V/pPlZVUyr7Eh2dDWcHqKNXrxEeBi3D3YXVdj1A0X2AHCsHsxLt908fGQuD2+KfLvf/U1ijiTXECw==",
+  "sig": "F9tGazG/QbcrlnJ18c6EeCeNTrifJDmXcCEUcaAH/hPV4nQyVS7BR03FUG36xzGVV5h3LVDoV8JSUzZN/YIcAQ==",
   "channel": "test",
-  "published": "2026-12-05T11:48:37.902Z"
+  "published": "2026-12-05T12:08:09.985Z"
 }

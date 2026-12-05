@@ -1,17 +1,18 @@
 {
-  "version": "2026.12.05.13",
-  "page": "pages/2026.12.05.13.html",
-  "sha256": "20c0fff2b6e47b4307430e0401427fd88db21140e5d3be3d37cd90fe732bf8d6",
+  "version": "2026.12.05.14",
+  "page": "pages/2026.12.05.14.html",
+  "sha256": "6890e59b7c62fe16372b758061826cede7d8d7ac354b88e4d56af43142de0536",
   "notes": [
-    "Shop: a product you've already been asked about isn't asked about again when you go Back to it",
-    "The store window no longer covers the sidebar"
+    "Shop: go to another page and come back, and the store is where you left it",
+    "The sidebar slides smoothly with a store open",
+    "Stores you added are searched with their own search box, not Google"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "4VeXjk5axFKTWFCdLyUbrI4yH/NahDBtHBxPQUwdsjj2PAnGUTzoLMbvkWwnsJKxNi189VbZi/V0v9+ZoOVLCQ==",
+  "sig": "eQgiT1gL+sm9WX533b6lgndIBc11ISzrUhjvmIlIy297cvUnFcVHfV7ZFlTc882Wdold8WYSmXVtsHYkPoumCQ==",
   "channel": "test",
-  "published": "2026-12-05T14:17:25.913Z"
+  "published": "2026-12-05T14:37:15.064Z"
 }

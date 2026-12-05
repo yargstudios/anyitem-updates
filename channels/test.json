@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.4",
-  "page": "pages/2026.12.05.4.html",
-  "sha256": "fe143a39caa7b7e6db6cf11a24c60906a7d1595898afea8c995915230b7ea440",
+  "version": "2026.12.05.5",
+  "page": "pages/2026.12.05.5.html",
+  "sha256": "1c51a474c709c4facf4e34fc2cf8b753834e685dc6a20b264d16d16cede3a1ae",
   "notes": [
-    "Inventory, Restock, Money and Documents have new pearl-style titles"
+    "New: keep your Macs in sync through a Google Drive, iCloud Drive or Dropbox folder (Settings, Saving and backups). Needs AnyItem 1.40"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "6aZOH0VyQSY+grC9iSUd3ip4iKaeABvsIwNYaB/C8b3rD1QTr5fm8iEOw/JHqVFxcK5DyzlLng8EP3ivuLZtBA==",
+  "sig": "onj7HcGb6V/pPlZVUyr7Eh2dDWcHqKNXrxEeBi3D3YXVdj1A0X2AHCsHsxLt908fGQuD2+KfLvf/U1ijiTXECw==",
   "channel": "test",
-  "published": "2026-12-05T10:49:03.680Z"
+  "published": "2026-12-05T11:48:37.902Z"
 }

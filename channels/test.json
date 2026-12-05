@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.05.2",
-  "page": "pages/2026.12.05.2.html",
-  "sha256": "163a75f34f3744d71d6989a99793e741d5e0ea9f3b5fadf1f227c19cd1983572",
+  "version": "2026.12.05.3",
+  "page": "pages/2026.12.05.3.html",
+  "sha256": "61608ebadd291341478e16c51621210f14257aa24bb5d34538a3b7041f024341",
   "notes": [
-    "The camera's flash button shows up on the first try on more phones",
-    "Edit on the restock list and on a tag now works like Edit in a box: Done is in the Edit bar, and the smart bar keeps Add"
+    "The Edit bar no longer flashes up while you drag something quickly"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "8NXBR69JBh6SAcen0zOyrnCpc2qrKFnkqDQXAndznZ5Q4BB0WCceNlA5zTtJ9y/ZLUkxaEsGnuauWeKrVZx5DQ==",
+  "sig": "+AATbjCbAuttzFa2c5o4NJN1xucq2A7l9bFggNbDTWoITjUS1mbYCtuHfxd3N8FvxKU+JBrSfLyprKXT6rBMBA==",
   "channel": "test",
-  "published": "2026-12-05T09:48:31.394Z"
+  "published": "2026-12-05T10:21:18.477Z"
 }

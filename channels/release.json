@@ -1,24 +1,21 @@
 {
-  "version": "2026.12.05.2",
-  "page": "pages/2026.12.05.2.html",
-  "sha256": "163a75f34f3744d71d6989a99793e741d5e0ea9f3b5fadf1f227c19cd1983572",
+  "version": "2026.12.05.11",
+  "page": "pages/2026.12.05.11.html",
+  "sha256": "155272d318824d67082c07ecc22b9ddce6458001625c68b3ea6a9fedf136e419",
   "notes": [
-    "Closing a category's large view takes you back to its box, and you can search inside it",
-    "The Select and Edit bars sit just above the smart bar, so it stays usable",
-    "Edit on the restock list and on a tag works like Edit in a box",
-    "Windows are solid: you no longer see the page through them",
-    "Messages are centred over the smart bar",
-    "Backups loaded with Combine keep your budget and currency",
-    "Pasted store links get the product's real name",
-    "The sidebar glides open and shut on every page",
-    "Smaller fixes to search, box pictures and Night and Black colours"
+    "New: Shop. Open a store from the Shop page and add what you find to a box or your restock list",
+    "Inventory, Restock, Money and Documents have new pearl-style titles",
+    "Drag an item out of a box's uncategorized items to give it a new category",
+    "\"Choose this product?\" shows only once, and only on a product's own page",
+    "Scroll bars disappear together with the page you close",
+    "The Edit bar no longer flashes up during a quick drag"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "89qvcsIId30qPsqqvsKkTB+jlVopKd4h3eBO4YxtGO+fOLGr6lvO4N4k126dHikMyGqI1HNzP2MHxsXP8wrPBg==",
+  "sig": "aPwHeNl8EplyBz0yzHtNe0kHwOfF7XofriPmTDqi7kBZ4i8ZqmskNkKH2q7uD7bv5a2UHDGNdzNCrZ6UyQVGAQ==",
   "channel": "release",
-  "published": "2026-12-05T09:49:04.017Z"
+  "published": "2026-12-05T13:43:20.070Z"
 }

@@ -1,16 +1,18 @@
 {
-  "version": "2026.12.05.18",
-  "page": "pages/2026.12.05.18.html",
-  "sha256": "e09221767574db5e3d7528b29c26e1fa3d52644b1ce744d64ccd74d51771049b",
+  "version": "2026.12.05.19",
+  "page": "pages/2026.12.05.19.html",
+  "sha256": "b5d9ec1553e8edb4ff1530d9a3af4bf87f270bf4eb40fd8f14c73d2c3855ab59",
   "notes": [
-    "With a store open, opening or closing the sidebar changes the store page in one clean step"
+    "Copy an item's product link from its right-click menu or its window",
+    "Shop: the button now says Add to cart, and going Back doesn't ask about the same product again",
+    "Scroll bars disappear right away when you switch pages"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "++8u7owLlCa8rga4nsp5VhGM4nMlcntKabbWSjighyW21A1I14kRj0yRvuKbAs322WL8Tg9WVh4jINhK0RxBBQ==",
+  "sig": "jMIO2HoxJAZhFihgnMAOkQCGiiZ5/2UCvnYjpol7kDvXFrnC4L5Kia5GwJPCO0r7J+Z1tNpO6GBnUanLsvUvAg==",
   "channel": "test",
-  "published": "2026-12-05T15:46:35.131Z"
+  "published": "2026-12-05T16:15:00.480Z"
 }

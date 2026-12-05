@@ -1,21 +1,24 @@
 {
-  "version": "2026.12.03.20",
-  "page": "pages/2026.12.03.20.html",
-  "sha256": "0d387ca39f1d8b97a02832305abd5ddfc6800dfd3b73f412db8d287dc73d97e2",
+  "version": "2026.12.05.2",
+  "page": "pages/2026.12.05.2.html",
+  "sha256": "163a75f34f3744d71d6989a99793e741d5e0ea9f3b5fadf1f227c19cd1983572",
   "notes": [
-    "Changing items is much quicker, especially in big boxes",
-    "Moving items, boxes and categories is smooth, with no stutter",
-    "Holding an item to move it no longer switches on Edit",
-    "Edit no longer makes things wiggle",
-    "Edit keeps the uncategorized items section, so categories stay put",
-    "The number in a box's zoom tool no longer disappears"
+    "Closing a category's large view takes you back to its box, and you can search inside it",
+    "The Select and Edit bars sit just above the smart bar, so it stays usable",
+    "Edit on the restock list and on a tag works like Edit in a box",
+    "Windows are solid: you no longer see the page through them",
+    "Messages are centred over the smart bar",
+    "Backups loaded with Combine keep your budget and currency",
+    "Pasted store links get the product's real name",
+    "The sidebar glides open and shut on every page",
+    "Smaller fixes to search, box pictures and Night and Black colours"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "QzxT3to99P1pg89y+ARm1hnk6IubcuX/YOP42HoVTkoKsAjD0XwPKqOeHDcfQI+sTE5bKTplTblMgcifIKT9Dg==",
+  "sig": "89qvcsIId30qPsqqvsKkTB+jlVopKd4h3eBO4YxtGO+fOLGr6lvO4N4k126dHikMyGqI1HNzP2MHxsXP8wrPBg==",
   "channel": "release",
-  "published": "2026-12-05T09:48:31.404Z"
+  "published": "2026-12-05T09:49:04.017Z"
 }

@@ -6,7 +6,12 @@
     "The camera's flash button shows up on the first try on more phones",
     "Edit on the restock list and on a tag now works like Edit in a box: Done is in the Edit bar, and the smart bar keeps Add"
   ],
-  "sig": "ckrHtncFNg/qMtfB1sd/QrR5CnoVXN3ddYFvp3miRtePBuH743fYEpCojLBZAfINOX7LXZ06MX/BIYS6tH0UBg==",
+  "app": {
+    "version": "1.39.0",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
+    "notes": []
+  },
+  "sig": "8NXBR69JBh6SAcen0zOyrnCpc2qrKFnkqDQXAndznZ5Q4BB0WCceNlA5zTtJ9y/ZLUkxaEsGnuauWeKrVZx5DQ==",
   "channel": "test",
-  "published": "2026-12-05T09:20:18.719Z"
+  "published": "2026-12-05T09:48:31.394Z"
 }

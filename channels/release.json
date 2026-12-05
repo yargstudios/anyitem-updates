@@ -10,7 +10,12 @@
     "Edit keeps the uncategorized items section, so categories stay put",
     "The number in a box's zoom tool no longer disappears"
   ],
-  "sig": "SH6qmNZ53Fw0kUeUnSaBiTYIRea406sqRz5Vffj5dgOF/IaIW2ME9kIg6c3EGjIoUxxxirZ2sKiK54WzRoAjBQ==",
+  "app": {
+    "version": "1.39.0",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
+    "notes": []
+  },
+  "sig": "QzxT3to99P1pg89y+ARm1hnk6IubcuX/YOP42HoVTkoKsAjD0XwPKqOeHDcfQI+sTE5bKTplTblMgcifIKT9Dg==",
   "channel": "release",
-  "published": "2026-12-03T16:04:53.010Z"
+  "published": "2026-12-05T09:48:31.404Z"
 }

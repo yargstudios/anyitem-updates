@@ -1,18 +1,17 @@
 {
-  "version": "2026.12.05.19",
-  "page": "pages/2026.12.05.19.html",
-  "sha256": "b5d9ec1553e8edb4ff1530d9a3af4bf87f270bf4eb40fd8f14c73d2c3855ab59",
+  "version": "2026.12.05.20",
+  "page": "pages/2026.12.05.20.html",
+  "sha256": "1a664835163e8f310ea0a1741db495e92facdcd82724577a6214113f2baf6f9c",
   "notes": [
-    "Copy an item's product link from its right-click menu or its window",
-    "Shop: the button now says Add to cart, and going Back doesn't ask about the same product again",
-    "Scroll bars disappear right away when you switch pages"
+    "Shop: add a store right on the Shop page",
+    "Adding something from a site you haven't saved saves the store and sets it as where you buy it"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "jMIO2HoxJAZhFihgnMAOkQCGiiZ5/2UCvnYjpol7kDvXFrnC4L5Kia5GwJPCO0r7J+Z1tNpO6GBnUanLsvUvAg==",
+  "sig": "JRczLpUksq1vTOT2Pe8yqoHPpjcxwouITBXAoHEbGPvxlizUVxUJwmEShw3AEKjwtYQf+edXTlm24COyhdA4BQ==",
   "channel": "test",
-  "published": "2026-12-05T16:15:00.480Z"
+  "published": "2026-12-05T16:48:54.512Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.17",
-  "page": "pages/2026.12.05.17.html",
-  "sha256": "37895910d2142a31c7b0f900e092134f754e72f4ec66f4d8c8ae759261dc08c6",
+  "version": "2026.12.05.18",
+  "page": "pages/2026.12.05.18.html",
+  "sha256": "e09221767574db5e3d7528b29c26e1fa3d52644b1ce744d64ccd74d51771049b",
   "notes": [
-    "Shop: stores show their own icons, and you can rename a store you added by clicking its name"
+    "With a store open, opening or closing the sidebar changes the store page in one clean step"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "RzTyGq+sLpc3Dgu95JoqlXol2LzEsHaI8Xkxmn//qXzr9T+Q3H6H7wrGLj+XO9dIhbhQ8JsxHd5YSIixVdFvBg==",
+  "sig": "++8u7owLlCa8rga4nsp5VhGM4nMlcntKabbWSjighyW21A1I14kRj0yRvuKbAs322WL8Tg9WVh4jINhK0RxBBQ==",
   "channel": "test",
-  "published": "2026-12-05T15:33:10.846Z"
+  "published": "2026-12-05T15:46:35.131Z"
 }

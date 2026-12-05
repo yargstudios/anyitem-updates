@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.9",
-  "page": "pages/2026.12.05.9.html",
-  "sha256": "323adccc5859d381b1d01bb98f5cdf08a382bc4243fdc9bc04b507719162e263",
+  "version": "2026.12.05.10",
+  "page": "pages/2026.12.05.10.html",
+  "sha256": "d4695c6cba16d3efe9604c172c6389602cbcc4369e8dbad063acf51c0cbe153a",
   "notes": [
-    "Shop: only one bar shows on a product's page"
+    "Shop: only one bar shows on a product's page, the one with Add to a box and Add to restock"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "q+Tbqbv/pS8VvyBLlneRTdtEQkzYaJ5qRxig96vYza4BDS4gstvboqZYm6bnjSAO/IVA43rlGWVjmSDgzxvKAg==",
+  "sig": "DBpNC5wLqDCn/pS5Pgx9eWkdmMUWIgHyIW6kpMBxmN/fekqmWs6Y4D0iNVR06N7CS9WWMcQT+e0tozlxaqg4DQ==",
   "channel": "test",
-  "published": "2026-12-05T12:49:58.323Z"
+  "published": "2026-12-05T13:12:00.007Z"
 }

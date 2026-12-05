@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.3",
-  "page": "pages/2026.12.05.3.html",
-  "sha256": "61608ebadd291341478e16c51621210f14257aa24bb5d34538a3b7041f024341",
+  "version": "2026.12.05.4",
+  "page": "pages/2026.12.05.4.html",
+  "sha256": "fe143a39caa7b7e6db6cf11a24c60906a7d1595898afea8c995915230b7ea440",
   "notes": [
-    "The Edit bar no longer flashes up while you drag something quickly"
+    "Inventory, Restock, Money and Documents have new pearl-style titles"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "+AATbjCbAuttzFa2c5o4NJN1xucq2A7l9bFggNbDTWoITjUS1mbYCtuHfxd3N8FvxKU+JBrSfLyprKXT6rBMBA==",
+  "sig": "6aZOH0VyQSY+grC9iSUd3ip4iKaeABvsIwNYaB/C8b3rD1QTr5fm8iEOw/JHqVFxcK5DyzlLng8EP3ivuLZtBA==",
   "channel": "test",
-  "published": "2026-12-05T10:21:18.477Z"
+  "published": "2026-12-05T10:49:03.680Z"
 }

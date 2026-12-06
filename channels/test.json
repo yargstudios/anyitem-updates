@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.06.1",
-  "page": "pages/2026.12.06.1.html",
-  "sha256": "e93d37898af09659606836c911cbab77a519134692c953868a9304c97b5ddcd6",
+  "version": "2026.12.06.2",
+  "page": "pages/2026.12.06.2.html",
+  "sha256": "ce68be79c00045a6c31b8da63588dc7fe739549ea1715306370fd7017d28bf53",
   "notes": [
-    "Shop: your stores are now in categories you can fold away, rename, add or delete.",
-    "Drag stores to sort them or move them to another category. On a phone, hold a store, then drag."
+    "New starts open in the White background. You can still pick any background in Settings."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "mSK6mXZnOQ+q9a8nFwgirp0x8E8tIrfDcifnK2WJUlkt4Z67w1+jNBm4rmrpP8SzGWlVO6TuG449jKsZxXmcBw==",
+  "sig": "Zj6C1bbCFELSm1D2EaYTU+MIz1NcP3XcvhebTcLh29xVkBCqApPDpo2z1UXupIUUxrnA/gNGJ74ow7L4jHsdCA==",
   "channel": "test",
-  "published": "2026-12-06T11:42:39.478Z"
+  "published": "2026-12-06T12:47:49.663Z"
 }

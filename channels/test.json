@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.05.21",
-  "page": "pages/2026.12.05.21.html",
-  "sha256": "0d2394be6637dd2b1de4c8638fbc082a1b9303946bda0525d8a13b1d4c3ac2de",
+  "version": "2026.12.05.22",
+  "page": "pages/2026.12.05.22.html",
+  "sha256": "fc3c8ce8b3279c76d58c0778424b8ba11799776e74947a918b7c65efe444151b",
   "notes": [
-    "The numbers at the top of a sheet line up neatly",
-    "Shop: Add to cart shows a check mark when it's in the store's cart"
+    "Small fixes for the sidebar while a store is open"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "07X7Opmr0pPw5B9qAbWdle2Prkk0QfYsSS0bnwqWmsU+qLhLFIU+CsjyYZRzisRlV0b3vqdZWAgLBoVDwI8VBA==",
+  "sig": "NPrgNryju1dYsHZ28ZOq5zlkQO0xP1wb33p3NrN+a8HlrVAT0WlSiKfW3vonOOglLF00Yu+PSEK1zpvGgDpFCA==",
   "channel": "test",
-  "published": "2026-12-05T17:12:33.538Z"
+  "published": "2026-12-06T10:33:35.854Z"
 }

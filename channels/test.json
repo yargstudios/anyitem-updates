@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.06.4",
-  "page": "pages/2026.12.06.4.html",
-  "sha256": "b45c9f8415ccf5035bca53fa05ec602e2de34a63eed9e25e12ac9e79c5eca779",
+  "version": "2026.12.06.5",
+  "page": "pages/2026.12.06.5.html",
+  "sha256": "cb4e9e2e05e86d1ff0f6bedf19bd9254dbc7c6ec99f2efd86fae5bb1f80e78dd",
   "notes": [
-    "The numbers at the top now count boxes inside groups too."
+    "Shop, Money and Documents no longer show the Add button at the bottom."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "cIXWPJFgiSnrWAXA7iQbCa32GlUdhKwKA0KJi8/DtSLCFJl0+KUsuAx2FxjfbQsrScf9X4uOopLn/NOipXUIBA==",
+  "sig": "O70vL/CB52LtuCKWVt1s2rIB0DTxILN8QrjCGa+DUhReu6rmlEzbG9ksT7/JuKFwZ5qG7QFZI+CLiXEW8J+xDA==",
   "channel": "test",
-  "published": "2026-12-06T13:18:44.199Z"
+  "published": "2026-12-06T22:50:29.175Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.06.3",
-  "page": "pages/2026.12.06.3.html",
-  "sha256": "2b399e267556d616f96653ca51677a61d6ae5bab48e5021596e6e1e3d60f6c2e",
+  "version": "2026.12.06.4",
+  "page": "pages/2026.12.06.4.html",
+  "sha256": "b45c9f8415ccf5035bca53fa05ec602e2de34a63eed9e25e12ac9e79c5eca779",
   "notes": [
-    "The numbers at the top are simpler: just boxes and items."
+    "The numbers at the top now count boxes inside groups too."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "yMpoUY7iaHhq/aNu+2SKmOIMxAdfmbc+7+Mr8Wnup8xrIQneo2X9FPIfLZH0442icu3+eRO6MXs5juZ3pxF6DA==",
+  "sig": "cIXWPJFgiSnrWAXA7iQbCa32GlUdhKwKA0KJi8/DtSLCFJl0+KUsuAx2FxjfbQsrScf9X4uOopLn/NOipXUIBA==",
   "channel": "test",
-  "published": "2026-12-06T13:13:48.954Z"
+  "published": "2026-12-06T13:18:44.199Z"
 }

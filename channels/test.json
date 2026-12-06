@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.06.2",
-  "page": "pages/2026.12.06.2.html",
-  "sha256": "ce68be79c00045a6c31b8da63588dc7fe739549ea1715306370fd7017d28bf53",
+  "version": "2026.12.06.3",
+  "page": "pages/2026.12.06.3.html",
+  "sha256": "2b399e267556d616f96653ca51677a61d6ae5bab48e5021596e6e1e3d60f6c2e",
   "notes": [
-    "New starts open in the White background. You can still pick any background in Settings."
+    "The numbers at the top are simpler: just boxes and items."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "Zj6C1bbCFELSm1D2EaYTU+MIz1NcP3XcvhebTcLh29xVkBCqApPDpo2z1UXupIUUxrnA/gNGJ74ow7L4jHsdCA==",
+  "sig": "yMpoUY7iaHhq/aNu+2SKmOIMxAdfmbc+7+Mr8Wnup8xrIQneo2X9FPIfLZH0442icu3+eRO6MXs5juZ3pxF6DA==",
   "channel": "test",
-  "published": "2026-12-06T12:47:49.663Z"
+  "published": "2026-12-06T13:13:48.954Z"
 }

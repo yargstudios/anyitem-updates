@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.05.22",
-  "page": "pages/2026.12.05.22.html",
-  "sha256": "fc3c8ce8b3279c76d58c0778424b8ba11799776e74947a918b7c65efe444151b",
+  "version": "2026.12.05.23",
+  "page": "pages/2026.12.05.23.html",
+  "sha256": "c545df5b001a94a70bc9d119eb41faf32a46b4e8d5fc772f58789b4fa8cfa99b",
   "notes": [
-    "Small fixes for the sidebar while a store is open"
+    "Shop: holding a product you see in a list lets you add that one"
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "NPrgNryju1dYsHZ28ZOq5zlkQO0xP1wb33p3NrN+a8HlrVAT0WlSiKfW3vonOOglLF00Yu+PSEK1zpvGgDpFCA==",
+  "sig": "qCna7bb/25FS1U23QGfhOqL/x63UFCor8fNIJ/czUvN7cu99mbTj45qHprB36jmNVVVpScjmhjjzaqZmYpgeDg==",
   "channel": "test",
-  "published": "2026-12-06T10:33:35.854Z"
+  "published": "2026-12-06T11:08:34.658Z"
 }

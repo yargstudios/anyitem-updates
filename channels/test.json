@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.06.5",
-  "page": "pages/2026.12.06.5.html",
-  "sha256": "cb4e9e2e05e86d1ff0f6bedf19bd9254dbc7c6ec99f2efd86fae5bb1f80e78dd",
+  "version": "2026.12.06.6",
+  "page": "pages/2026.12.06.6.html",
+  "sha256": "9fd7ae230f8f882d996aa1db54ca7582b45dbbc14d931e342b3941d22bf56e80",
   "notes": [
-    "Shop, Money and Documents no longer show the Add button at the bottom."
+    "Shop: find a saved store by typing its name. Press Return to open it."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "O70vL/CB52LtuCKWVt1s2rIB0DTxILN8QrjCGa+DUhReu6rmlEzbG9ksT7/JuKFwZ5qG7QFZI+CLiXEW8J+xDA==",
+  "sig": "LDT5ZLKc3GkGk1I96SpiaKtWdBaNykg3XmcQDvb7vioJv3Bl9sGc8HAwRJZ16SfYbh+7bW1HuKIzR8YByyzOAg==",
   "channel": "test",
-  "published": "2026-12-06T22:50:29.175Z"
+  "published": "2026-12-06T23:07:36.570Z"
 }

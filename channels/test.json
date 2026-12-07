@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.07.2",
-  "page": "pages/2026.12.07.2.html",
-  "sha256": "afffa9162c272a29e957cceb705d2b2ec45b25bbe83a8daa275ea2d625778767",
+  "version": "2026.12.07.3",
+  "page": "pages/2026.12.07.3.html",
+  "sha256": "bb265edc4ffdab26129a219488039005d07ab191b644efafe215314a0c90f7d0",
   "notes": [
-    "Money: a tapped piece of the chart keeps its preview open until you tap somewhere else."
+    "Phone: the store page stays in view behind the sidebar."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "K57NUXVdjj/nOReyyTXz+7U0QzPKDxFFYkcZBAFzC+vRzUYrS9/3T83YrMVG/Uqv3i1BbZOND3Qp3JFTAnxqAQ==",
+  "sig": "qBBHCATK5jQuqI5CrKXWZWxXpUyZz0QyBSY0i2GV+SK2k4lVpUCDYuTLou1jc9Urx/sXN8X/M0inBEKtfcCHBw==",
   "channel": "test",
-  "published": "2026-12-07T13:58:17.347Z"
+  "published": "2026-12-07T15:39:49.105Z"
 }

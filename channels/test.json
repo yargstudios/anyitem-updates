@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.06.7",
-  "page": "pages/2026.12.06.7.html",
-  "sha256": "6daa128e65a260f7f3c993512a9482a605b38b212d7eacbabef43f924ccdc9a7",
+  "version": "2026.12.06.8",
+  "page": "pages/2026.12.06.8.html",
+  "sha256": "d18d116886caeb67b5570fb298be483519f39626d1ad931a34c63d85bd5d9e4c",
   "notes": [
-    "Shop: stores you added have an × to remove them."
+    "Money: pointing at a piece of the chart shows what's in it, with pictures.",
+    "Spending only counts things you bought: set an item's Date bought, or tap Got it. Just owning something with a price doesn't count."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "tmMEJNUBebwCHUt5w4CRYnkXp1zVBKa+jZU1x/7zhXaPaCu0TthKEiq0wE0vZoBXgVE+wf5xFA/HAZyPjDbjDQ==",
+  "sig": "dTBv2EsVnuzl66enQLMAETdecObXyX0lbmQo7SZjXP8gkx28TigUJrpzthN5QX3yplutEnMY3aC/w0w/xixyBA==",
   "channel": "test",
-  "published": "2026-12-06T23:28:35.295Z"
+  "published": "2026-12-07T11:59:21.262Z"
 }

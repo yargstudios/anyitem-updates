@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.07.1",
-  "page": "pages/2026.12.07.1.html",
-  "sha256": "a6d4b3be75a0ccaef48f983992a33407941d942d88fcd93b4f68cb9f6bedf88c",
+  "version": "2026.12.07.2",
+  "page": "pages/2026.12.07.2.html",
+  "sha256": "afffa9162c272a29e957cceb705d2b2ec45b25bbe83a8daa275ea2d625778767",
   "notes": [
-    "Money: the chart's preview is easy to read in dark backgrounds."
+    "Money: a tapped piece of the chart keeps its preview open until you tap somewhere else."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "zBIB+19vNgYqbVVsBKw3mdOIi3VI1OF09iwSaCYZsH9eXEc2+SUDO4weg11T3MTwubQVPEB/YdjptEM5eH8tBA==",
+  "sig": "K57NUXVdjj/nOReyyTXz+7U0QzPKDxFFYkcZBAFzC+vRzUYrS9/3T83YrMVG/Uqv3i1BbZOND3Qp3JFTAnxqAQ==",
   "channel": "test",
-  "published": "2026-12-07T12:07:44.719Z"
+  "published": "2026-12-07T13:58:17.347Z"
 }

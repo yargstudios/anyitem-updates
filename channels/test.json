@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.06.8",
-  "page": "pages/2026.12.06.8.html",
-  "sha256": "d18d116886caeb67b5570fb298be483519f39626d1ad931a34c63d85bd5d9e4c",
+  "version": "2026.12.07.1",
+  "page": "pages/2026.12.07.1.html",
+  "sha256": "a6d4b3be75a0ccaef48f983992a33407941d942d88fcd93b4f68cb9f6bedf88c",
   "notes": [
-    "Money: pointing at a piece of the chart shows what's in it, with pictures.",
-    "Spending only counts things you bought: set an item's Date bought, or tap Got it. Just owning something with a price doesn't count."
+    "Money: the chart's preview is easy to read in dark backgrounds."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "dTBv2EsVnuzl66enQLMAETdecObXyX0lbmQo7SZjXP8gkx28TigUJrpzthN5QX3yplutEnMY3aC/w0w/xixyBA==",
+  "sig": "zBIB+19vNgYqbVVsBKw3mdOIi3VI1OF09iwSaCYZsH9eXEc2+SUDO4weg11T3MTwubQVPEB/YdjptEM5eH8tBA==",
   "channel": "test",
-  "published": "2026-12-07T11:59:21.262Z"
+  "published": "2026-12-07T12:07:44.719Z"
 }

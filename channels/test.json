@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.07.3",
-  "page": "pages/2026.12.07.3.html",
-  "sha256": "bb265edc4ffdab26129a219488039005d07ab191b644efafe215314a0c90f7d0",
+  "version": "2026.12.08.1",
+  "page": "pages/2026.12.08.1.html",
+  "sha256": "956f49f30b1a5f5b078a6563f256bfcee8d0dbf8e8649215b676865236c1cccc",
   "notes": [
-    "Phone: the store page stays in view behind the sidebar."
+    "No more small grey labels popping up when you point at things. The name bubbles on the bottom bar's buttons stay."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "qBBHCATK5jQuqI5CrKXWZWxXpUyZz0QyBSY0i2GV+SK2k4lVpUCDYuTLou1jc9Urx/sXN8X/M0inBEKtfcCHBw==",
+  "sig": "UeXAy1yKvlXzb71o8g/Tyvh7Z0eETN9JE20dUMqqLF8N2uFJb5OO0U/hwCS5i40j/3CZk+5B2xTXtV4cko2qCQ==",
   "channel": "test",
-  "published": "2026-12-07T15:39:49.105Z"
+  "published": "2026-12-08T12:30:09.294Z"
 }

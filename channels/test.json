@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.09.2",
-  "page": "pages/2026.12.09.2.html",
-  "sha256": "786a62c65a6f6d565f34225737b3c1ad6b13e66350874075ee910641fc6b6bd7",
+  "version": "2026.12.09.3",
+  "page": "pages/2026.12.09.3.html",
+  "sha256": "820a9283a4aa8398627d0af1039225777d7b57426c9b6cf7bb78a37249f7e40a",
   "notes": [
-    "Undo and Redo are now two arrows in the top right corner."
+    "The bar at the bottom is bigger and easier to hit."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "EzHLcGm7resuyXQtwf8bwpLLSEteSQtbSM3JgCsrIe+o5oxXEsl2+8Ajvrfq4pIJKaHfw84knJ42FIdATiWmCg==",
+  "sig": "ZDX6fbDibGKPFSrb3U9gtgHzLTZDNoGZ1UqPJepL7X3ADP5h1l2fTkfPuGcHTbOb1N/rui/gvseF8qqiSzHMDQ==",
   "channel": "test",
-  "published": "2026-12-09T19:45:18.340Z"
+  "published": "2026-12-09T19:56:35.450Z"
 }

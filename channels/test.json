@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.09.4",
-  "page": "pages/2026.12.09.4.html",
-  "sha256": "6f9ef4b7decd9d7afd582d313a4c253b07478978e14b6afeb09f575bf7efffe4",
+  "version": "2026.12.09.5",
+  "page": "pages/2026.12.09.5.html",
+  "sha256": "a051dbfedaeed2283f4daffda222c18a17073b1b4a859a7cb1aa38be0a856519",
   "notes": [
-    "Undo and Redo are two arrows in the top right corner."
+    "Settings: White and Black are now first in the backgrounds."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "wNA2DIrMHGZ938fuhgCOu8B3iczBb8g7cajcokTT+phJg9EC8D6rKyEUdx7ngSRz2QE0ulBqtf8tjPUmQatIDA==",
+  "sig": "Jkj0JczeR6Y2HfneckzfZEg+tAhoFr001avA9ADXdFIUMOYjs7+BptuBSqFMt90LREf85rpwqP3VP8n6XLk3Cw==",
   "channel": "test",
-  "published": "2026-12-09T20:02:37.690Z"
+  "published": "2026-12-09T20:07:34.218Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.09.5",
-  "page": "pages/2026.12.09.5.html",
-  "sha256": "a051dbfedaeed2283f4daffda222c18a17073b1b4a859a7cb1aa38be0a856519",
+  "version": "2026.12.09.6",
+  "page": "pages/2026.12.09.6.html",
+  "sha256": "44138534c87ee0ee33a2042f7f25156c9a524fdca09553401a6b0562c97fabce",
   "notes": [
-    "Settings: White and Black are now first in the backgrounds."
+    "Save / Load opens a window with a big button for each thing you can do."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "Jkj0JczeR6Y2HfneckzfZEg+tAhoFr001avA9ADXdFIUMOYjs7+BptuBSqFMt90LREf85rpwqP3VP8n6XLk3Cw==",
+  "sig": "lm6ju/GDImxjCMxiqk+KKoSUUXHbItId/RL/xM5ywEsJJR5tYeIYCPeramOuJklMP6H9ypj8sTF46xZnInPcCg==",
   "channel": "test",
-  "published": "2026-12-09T20:07:34.218Z"
+  "published": "2026-12-09T20:22:03.246Z"
 }

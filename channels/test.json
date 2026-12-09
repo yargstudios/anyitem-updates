@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.08.2",
-  "page": "pages/2026.12.08.2.html",
-  "sha256": "13492be86345357e237add3a3b86c5654b6c8d8b5014835178b0c5a60731cfbc",
+  "version": "2026.12.09.1",
+  "page": "pages/2026.12.09.1.html",
+  "sha256": "a519890d60a7fe2f653d15ce1ca842d7715ff6bd7a55049cac62720319dbbfc8",
   "notes": [
-    "Zoom into an item's photo when you see it big: click it, pinch, or use + and −. Drag to move around."
+    "The numbers at the top take up less room."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "9miKnyKrgdwpmscc9UIE9yqFFS9aDghfnId6jVQReP+UF2brlzs0QcNI0gq+w5wtJ7WI16M1ZL6TLNYg4RQ6Cw==",
+  "sig": "PjgLZFCitHfuDxpfwo8RpmImYFCm4obDRD8eb3qZj20/k+G4ThIklMj0HDqHaKjZN6VJepND/8Ke7ybgS8FLBQ==",
   "channel": "test",
-  "published": "2026-12-08T12:59:30.705Z"
+  "published": "2026-12-09T18:33:15.340Z"
 }

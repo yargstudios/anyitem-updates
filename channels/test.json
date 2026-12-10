@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.1",
-  "page": "pages/2026.12.10.1.html",
-  "sha256": "d88812a38f5284d78f6cbc07746ff842ce022c21b4a7f3f0950d1abd7c2ce94d",
+  "version": "2026.12.10.2",
+  "page": "pages/2026.12.10.2.html",
+  "sha256": "38c5ca84c83f196782828ede67dedd5c63058179b35ca5aa96f71aed27c2ee08",
   "notes": [
-    "Settings: how to sync your Mac with your phone through Dropbox."
+    "Sync your Mac and phone through Google Drive (needs the newest Mac app)."
   ],
   "app": {
     "version": "1.40.11",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
     "notes": []
   },
-  "sig": "GaSCBbvTL+x22SeC7GVSMrGRsJWM1IrOtVCGevzSvq9xCiKJig7vi4J1p7zUKDiq7KWmiNOvATF2Ox4td1BmDA==",
+  "sig": "/V5kaNb8klDmRUVTKSiNtxvqiNiy8W/Gx1WLo3M3f65rTzSSNEbUL44u3LYORt9fZRwI6OeJNJlHliWnGTzhCQ==",
   "channel": "test",
-  "published": "2026-12-10T12:07:37.166Z"
+  "published": "2026-12-10T13:00:43.404Z"
 }

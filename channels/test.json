@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.2",
-  "page": "pages/2026.12.10.2.html",
-  "sha256": "38c5ca84c83f196782828ede67dedd5c63058179b35ca5aa96f71aed27c2ee08",
+  "version": "2026.12.10.3",
+  "page": "pages/2026.12.10.3.html",
+  "sha256": "877c3b502780882387a9e022583ba654c57da3af5744c2b57c5612427166bef3",
   "notes": [
-    "Sync your Mac and phone through Google Drive (needs the newest Mac app)."
+    "Mac: sync your Macs through iCloud with one click (needs the newest Mac app)."
   ],
   "app": {
     "version": "1.40.11",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
     "notes": []
   },
-  "sig": "/V5kaNb8klDmRUVTKSiNtxvqiNiy8W/Gx1WLo3M3f65rTzSSNEbUL44u3LYORt9fZRwI6OeJNJlHliWnGTzhCQ==",
+  "sig": "TRZmK1jbxrJTjZCtxi8hzzJoaMr4Xs/xDMLWnOgnMKVSUwMG8gTTurkGZJOizBKvfveK9ddwvMuGSqBaZidoAg==",
   "channel": "test",
-  "published": "2026-12-10T13:00:43.404Z"
+  "published": "2026-12-10T13:44:22.018Z"
 }

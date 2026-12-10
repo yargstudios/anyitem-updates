@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.3",
-  "page": "pages/2026.12.10.3.html",
-  "sha256": "877c3b502780882387a9e022583ba654c57da3af5744c2b57c5612427166bef3",
+  "version": "2026.12.10.4",
+  "page": "pages/2026.12.10.4.html",
+  "sha256": "a0f4e5e63d76e81022557406cb3fa0998ea0609da13690155bf7032978351b22",
   "notes": [
-    "Mac: sync your Macs through iCloud with one click (needs the newest Mac app)."
+    "An item's Bought row lines up with the others again."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "N3sIgxE2US02LQ7k+3NNetrxGrG0SoVZdy2afwXhS0XuUI3pliuu9kMYwup/v8Iw261eO09s5YKn9mPQhb9eDg==",
+  "sig": "C5d+22DGjQ1IilQeqaivqi9AYQXSagyy20BAZzEpeTFIQXoDpx4Vn7cg9Xjg+66tA8JKEiYUMMHP0rAVtzXHDQ==",
   "channel": "test",
-  "published": "2026-12-10T13:51:55.838Z"
+  "published": "2026-12-10T14:59:07.141Z"
 }

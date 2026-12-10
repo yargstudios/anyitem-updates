@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.09.6",
-  "page": "pages/2026.12.09.6.html",
-  "sha256": "44138534c87ee0ee33a2042f7f25156c9a524fdca09553401a6b0562c97fabce",
+  "version": "2026.12.10.1",
+  "page": "pages/2026.12.10.1.html",
+  "sha256": "d88812a38f5284d78f6cbc07746ff842ce022c21b4a7f3f0950d1abd7c2ce94d",
   "notes": [
-    "Save / Load opens a window with a big button for each thing you can do."
+    "Settings: how to sync your Mac with your phone through Dropbox."
   ],
   "app": {
     "version": "1.40.11",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
     "notes": []
   },
-  "sig": "5vPQOkki5V4H2VsIOyZcRWYN9mtbrYkEOmZNWdcOO2yoo74Oin8kaFFhYqM4QXPBAoChGKTOUwfE0AgRkzqnBA==",
+  "sig": "GaSCBbvTL+x22SeC7GVSMrGRsJWM1IrOtVCGevzSvq9xCiKJig7vi4J1p7zUKDiq7KWmiNOvATF2Ox4td1BmDA==",
   "channel": "test",
-  "published": "2026-12-10T11:50:29.768Z"
+  "published": "2026-12-10T12:07:37.166Z"
 }

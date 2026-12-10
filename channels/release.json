@@ -1,24 +1,17 @@
 {
-  "version": "2026.12.09.6",
-  "page": "pages/2026.12.09.6.html",
-  "sha256": "44138534c87ee0ee33a2042f7f25156c9a524fdca09553401a6b0562c97fabce",
+  "version": "2026.12.10.3",
+  "page": "pages/2026.12.10.3.html",
+  "sha256": "877c3b502780882387a9e022583ba654c57da3af5744c2b57c5612427166bef3",
   "notes": [
-    "Shop: sort your stores into categories you can fold away, drag them into any order, and find a store by typing its name.",
-    "Shop: stores you added have an × to remove them.",
-    "Money: point at a piece of the chart to see what's in it, with pictures.",
-    "Money: spending only counts things you bought. Set an item's Date bought, or tap Got it.",
-    "Zoom into an item's photo when you see it big.",
-    "Undo and Redo are now arrows in the top right corner, and the bar at the bottom is bigger.",
-    "Save / Load opens a window with a big button for each thing you can do.",
-    "New starts open in the White background. White and Black are first in Settings.",
-    "Fewer pop-up labels, and simpler numbers at the top."
+    "Sync your Macs through iCloud with one click: Settings, Saving & backups, Use iCloud Drive.",
+    "Sync your Mac and phone through Google Drive or Dropbox."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "EAQUxawZ8pY30bXjRf1vzD2bEZPa3I+WAocKRbNNhuuDGJmtM9DdIe8h3IS5dzPMtxCNF8lB6auXWA6aC4N7CA==",
+  "sig": "MKdBLGwNtUieXQzAhPUKU1eUghyvmjS8zTyEPE8D1S9nLBFkGyqZR/CcjtyeAWAu/wyWcNxYe63s+uw47CiKDw==",
   "channel": "release",
-  "published": "2026-12-10T13:51:55.845Z"
+  "published": "2026-12-10T14:30:13.859Z"
 }

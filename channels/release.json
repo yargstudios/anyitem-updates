@@ -14,11 +14,11 @@
     "Fewer pop-up labels, and simpler numbers at the top."
   ],
   "app": {
-    "version": "1.40.11",
-    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
+    "version": "1.41.0",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "R24eI20zNVPKXaPcm3dUAqjxKJJkNe09B7m8CFuvV1uA7eGVF3XigM4fc7vm2kRkQuWu2CNdc8RBeWYTX2wTDQ==",
+  "sig": "EAQUxawZ8pY30bXjRf1vzD2bEZPa3I+WAocKRbNNhuuDGJmtM9DdIe8h3IS5dzPMtxCNF8lB6auXWA6aC4N7CA==",
   "channel": "release",
-  "published": "2026-12-10T11:50:29.775Z"
+  "published": "2026-12-10T13:51:55.845Z"
 }

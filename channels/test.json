@@ -6,11 +6,11 @@
     "Mac: sync your Macs through iCloud with one click (needs the newest Mac app)."
   ],
   "app": {
-    "version": "1.40.11",
-    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
+    "version": "1.41.0",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "TRZmK1jbxrJTjZCtxi8hzzJoaMr4Xs/xDMLWnOgnMKVSUwMG8gTTurkGZJOizBKvfveK9ddwvMuGSqBaZidoAg==",
+  "sig": "N3sIgxE2US02LQ7k+3NNetrxGrG0SoVZdy2afwXhS0XuUI3pliuu9kMYwup/v8Iw261eO09s5YKn9mPQhb9eDg==",
   "channel": "test",
-  "published": "2026-12-10T13:44:22.018Z"
+  "published": "2026-12-10T13:51:55.838Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.8",
-  "page": "pages/2026.12.10.8.html",
-  "sha256": "fec27cb7a73edf271f29bce9e0a79a35e94fc94e914cb2692ac6b1b3754530d3",
+  "version": "2026.12.10.9",
+  "page": "pages/2026.12.10.9.html",
+  "sha256": "6b2ca2c450b13a1042acb07ac4fec14021c788c9c642e862b5e85b454e7ffd45",
   "notes": [
-    "Mac: File, New Tab (Command-T) opens AnyItem in another tab (needs the newest Mac app)."
+    "Mac: tabs now sit under the top bar, beside the sidebar."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "zxGuoyvULbALsQgXeFuTEzfgO/7YtyT8syh70FwZigyyyik565wHRa2k4BXiyVvIkfMNJbbXZMhw1WZA3+I4Cg==",
+  "sig": "be+upBitw5thj/f057z5rK+kuFakkzyjNwXVfGWqZAIXnCQuh7tSfeSsesvZ2QPKU9PbjOJcBaOpXUl9qAH/Cg==",
   "channel": "test",
-  "published": "2026-12-10T21:16:05.404Z"
+  "published": "2026-12-10T21:35:01.140Z"
 }

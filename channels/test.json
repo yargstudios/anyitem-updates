@@ -1,16 +1,18 @@
 {
-  "version": "2026.12.10.4",
-  "page": "pages/2026.12.10.4.html",
-  "sha256": "a0f4e5e63d76e81022557406cb3fa0998ea0609da13690155bf7032978351b22",
+  "version": "2026.12.10.5",
+  "page": "pages/2026.12.10.5.html",
+  "sha256": "d86745f0540048af49a407a03aca3da567ecffec8cb7cd19746a371b363e46bd",
   "notes": [
-    "An item's Bought row lines up with the others again."
+    "Edit works like Select on the bottom bar: Done in the middle.",
+    "Shop: if a store needs you to pick a size first, a red banner says so right above the store.",
+    "Settings no longer shows the Add button."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "C5d+22DGjQ1IilQeqaivqi9AYQXSagyy20BAZzEpeTFIQXoDpx4Vn7cg9Xjg+66tA8JKEiYUMMHP0rAVtzXHDQ==",
+  "sig": "R9MMd9rE1llPLyES0jaN+JSQ4QmNkZabO9+IDMtvOag9bQtxfUofRAJeCne4b1mvQ5+ikYb5GGEJ73NKcZIcCg==",
   "channel": "test",
-  "published": "2026-12-10T14:59:07.141Z"
+  "published": "2026-12-10T15:56:28.868Z"
 }

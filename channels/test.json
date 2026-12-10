@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.9",
-  "page": "pages/2026.12.10.9.html",
-  "sha256": "6b2ca2c450b13a1042acb07ac4fec14021c788c9c642e862b5e85b454e7ffd45",
+  "version": "2026.12.10.10",
+  "page": "pages/2026.12.10.10.html",
+  "sha256": "e5d19d1a7b29ad17689ea3d47cfc2c292fe194f1c7fd2970d78b867195d47a53",
   "notes": [
-    "Mac: tabs now sit under the top bar, beside the sidebar."
+    "Mac: you can reach your tabs while a store is open in Shop."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "be+upBitw5thj/f057z5rK+kuFakkzyjNwXVfGWqZAIXnCQuh7tSfeSsesvZ2QPKU9PbjOJcBaOpXUl9qAH/Cg==",
+  "sig": "O4WsvQEytSH9z86NtWOM9/NPMKypnV9ux3hXvOv6X1073xXLiLdi3v8MD6O6xJgpA5yi7Vm+2vFENeIVpSrTCg==",
   "channel": "test",
-  "published": "2026-12-10T21:35:01.140Z"
+  "published": "2026-12-10T22:28:00.915Z"
 }

@@ -1,21 +1,24 @@
 {
-  "version": "2026.12.05.11",
-  "page": "pages/2026.12.05.11.html",
-  "sha256": "155272d318824d67082c07ecc22b9ddce6458001625c68b3ea6a9fedf136e419",
+  "version": "2026.12.09.6",
+  "page": "pages/2026.12.09.6.html",
+  "sha256": "44138534c87ee0ee33a2042f7f25156c9a524fdca09553401a6b0562c97fabce",
   "notes": [
-    "New: Shop. Open a store from the Shop page and add what you find to a box or your restock list",
-    "Inventory, Restock, Money and Documents have new pearl-style titles",
-    "Drag an item out of a box's uncategorized items to give it a new category",
-    "\"Choose this product?\" shows only once, and only on a product's own page",
-    "Scroll bars disappear together with the page you close",
-    "The Edit bar no longer flashes up during a quick drag"
+    "Shop: sort your stores into categories you can fold away, drag them into any order, and find a store by typing its name.",
+    "Shop: stores you added have an × to remove them.",
+    "Money: point at a piece of the chart to see what's in it, with pictures.",
+    "Money: spending only counts things you bought. Set an item's Date bought, or tap Got it.",
+    "Zoom into an item's photo when you see it big.",
+    "Undo and Redo are now arrows in the top right corner, and the bar at the bottom is bigger.",
+    "Save / Load opens a window with a big button for each thing you can do.",
+    "New starts open in the White background. White and Black are first in Settings.",
+    "Fewer pop-up labels, and simpler numbers at the top."
   ],
   "app": {
     "version": "1.39.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
     "notes": []
   },
-  "sig": "aPwHeNl8EplyBz0yzHtNe0kHwOfF7XofriPmTDqi7kBZ4i8ZqmskNkKH2q7uD7bv5a2UHDGNdzNCrZ6UyQVGAQ==",
+  "sig": "QlyiPKfN2Ba7NxIu0rr8y7bEJus8jXPah/i8xVEn1vSxZGUtjw96/ZDw4YPuCtmOptYMnok85Hpjr7ijNKnHCg==",
   "channel": "release",
-  "published": "2026-12-05T13:43:20.070Z"
+  "published": "2026-12-10T11:47:16.959Z"
 }

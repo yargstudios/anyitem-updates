@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.6",
-  "page": "pages/2026.12.10.6.html",
-  "sha256": "254b826df9d1992ab9c46dcd34a5160212ce3d6c0a44f53e0a5898cd369f7bd7",
+  "version": "2026.12.10.7",
+  "page": "pages/2026.12.10.7.html",
+  "sha256": "28a48bb85d5391cacade36f2b771d905c043712be5cf1617ac6a0808ae81a011",
   "notes": [
-    "Shop: opening or closing the sidebar no longer makes the bars over a store blink."
+    "The scroll bar no longer runs over the top bar."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "QGo4woI4MlTUDYcNlDlQ7w3GbSSnpKeOLAXuv01wVMMb2WxjdeNc4reD1ICZR9LyP8xeAvSp6S68C9H7r40RBw==",
+  "sig": "LbB/QtIgcdjn7JovVkwdW0yuu2a29Ak090O3z8UeMMfqmspREYzXl2loUc+3lmR43qkfYo72FNmsNzwGT0DRAQ==",
   "channel": "test",
-  "published": "2026-12-10T16:34:35.111Z"
+  "published": "2026-12-10T20:46:56.233Z"
 }

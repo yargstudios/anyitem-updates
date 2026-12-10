@@ -6,11 +6,11 @@
     "Save / Load opens a window with a big button for each thing you can do."
   ],
   "app": {
-    "version": "1.39.0",
-    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.39.0",
+    "version": "1.40.11",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.40.11",
     "notes": []
   },
-  "sig": "lm6ju/GDImxjCMxiqk+KKoSUUXHbItId/RL/xM5ywEsJJR5tYeIYCPeramOuJklMP6H9ypj8sTF46xZnInPcCg==",
+  "sig": "5vPQOkki5V4H2VsIOyZcRWYN9mtbrYkEOmZNWdcOO2yoo74Oin8kaFFhYqM4QXPBAoChGKTOUwfE0AgRkzqnBA==",
   "channel": "test",
-  "published": "2026-12-09T20:22:03.246Z"
+  "published": "2026-12-10T11:50:29.768Z"
 }

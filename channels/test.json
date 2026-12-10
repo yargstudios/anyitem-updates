@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.10",
-  "page": "pages/2026.12.10.10.html",
-  "sha256": "e5d19d1a7b29ad17689ea3d47cfc2c292fe194f1c7fd2970d78b867195d47a53",
+  "version": "2026.12.10.11",
+  "page": "pages/2026.12.10.11.html",
+  "sha256": "0a290081533c2999b17bb3b82c00ba61c59041fbbf2b8196a1422a96b2b5406d",
   "notes": [
-    "Mac: you can reach your tabs while a store is open in Shop."
+    "Mac: the sidebar button works again while a store is open."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "O4WsvQEytSH9z86NtWOM9/NPMKypnV9ux3hXvOv6X1073xXLiLdi3v8MD6O6xJgpA5yi7Vm+2vFENeIVpSrTCg==",
+  "sig": "I1NLvcgbN/SGK/SJGA9fGwpQGBnP9340ji+X7peE/7sOuj7oxYJXcbSJIqsbho5RDmutoTwrMKMtOhDv4Vu8Ag==",
   "channel": "test",
-  "published": "2026-12-10T22:28:00.915Z"
+  "published": "2026-12-10T22:45:04.145Z"
 }

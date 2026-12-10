@@ -1,18 +1,16 @@
 {
-  "version": "2026.12.10.5",
-  "page": "pages/2026.12.10.5.html",
-  "sha256": "d86745f0540048af49a407a03aca3da567ecffec8cb7cd19746a371b363e46bd",
+  "version": "2026.12.10.6",
+  "page": "pages/2026.12.10.6.html",
+  "sha256": "254b826df9d1992ab9c46dcd34a5160212ce3d6c0a44f53e0a5898cd369f7bd7",
   "notes": [
-    "Edit works like Select on the bottom bar: Done in the middle.",
-    "Shop: if a store needs you to pick a size first, a red banner says so right above the store.",
-    "Settings no longer shows the Add button."
+    "Shop: opening or closing the sidebar no longer makes the bars over a store blink."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "R9MMd9rE1llPLyES0jaN+JSQ4QmNkZabO9+IDMtvOag9bQtxfUofRAJeCne4b1mvQ5+ikYb5GGEJ73NKcZIcCg==",
+  "sig": "QGo4woI4MlTUDYcNlDlQ7w3GbSSnpKeOLAXuv01wVMMb2WxjdeNc4reD1ICZR9LyP8xeAvSp6S68C9H7r40RBw==",
   "channel": "test",
-  "published": "2026-12-10T15:56:28.868Z"
+  "published": "2026-12-10T16:34:35.111Z"
 }

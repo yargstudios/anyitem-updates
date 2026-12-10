@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.7",
-  "page": "pages/2026.12.10.7.html",
-  "sha256": "28a48bb85d5391cacade36f2b771d905c043712be5cf1617ac6a0808ae81a011",
+  "version": "2026.12.10.8",
+  "page": "pages/2026.12.10.8.html",
+  "sha256": "fec27cb7a73edf271f29bce9e0a79a35e94fc94e914cb2692ac6b1b3754530d3",
   "notes": [
-    "The scroll bar no longer runs over the top bar."
+    "Mac: File, New Tab (Command-T) opens AnyItem in another tab (needs the newest Mac app)."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "LbB/QtIgcdjn7JovVkwdW0yuu2a29Ak090O3z8UeMMfqmspREYzXl2loUc+3lmR43qkfYo72FNmsNzwGT0DRAQ==",
+  "sig": "zxGuoyvULbALsQgXeFuTEzfgO/7YtyT8syh70FwZigyyyik565wHRa2k4BXiyVvIkfMNJbbXZMhw1WZA3+I4Cg==",
   "channel": "test",
-  "published": "2026-12-10T20:46:56.233Z"
+  "published": "2026-12-10T21:16:05.404Z"
 }

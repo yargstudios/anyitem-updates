@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.10.11",
-  "page": "pages/2026.12.10.11.html",
-  "sha256": "0a290081533c2999b17bb3b82c00ba61c59041fbbf2b8196a1422a96b2b5406d",
+  "version": "2026.12.11.1",
+  "page": "pages/2026.12.11.1.html",
+  "sha256": "bf5d40e7b441a12dca8284752ac084ae44e4a5b19815b595540f88d6a56c8422",
   "notes": [
-    "Mac: the sidebar button works again while a store is open."
+    "Mac: Control = and Control - zoom in and out, Control 0 goes back to the standard size."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "I1NLvcgbN/SGK/SJGA9fGwpQGBnP9340ji+X7peE/7sOuj7oxYJXcbSJIqsbho5RDmutoTwrMKMtOhDv4Vu8Ag==",
+  "sig": "poMigsYCmDbBolUBEHRnVGE6W9n96WyUOFvCg/MuGQDUB4yFEM0LZAxf1Rn6JQ+3iU5VfCGjAcGbBSwW46YaDw==",
   "channel": "test",
-  "published": "2026-12-10T22:45:04.145Z"
+  "published": "2026-12-11T14:24:59.842Z"
 }

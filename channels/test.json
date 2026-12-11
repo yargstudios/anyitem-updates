@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.11.1",
-  "page": "pages/2026.12.11.1.html",
-  "sha256": "bf5d40e7b441a12dca8284752ac084ae44e4a5b19815b595540f88d6a56c8422",
+  "version": "2026.12.11.2",
+  "page": "pages/2026.12.11.2.html",
+  "sha256": "346c1b6d43525dade0457ed22d3110e1ac3b58f094c3a11cb7b72d59b955c31f",
   "notes": [
-    "Mac: Control = and Control - zoom in and out, Control 0 goes back to the standard size."
+    "Mac: Command = and Command - zoom in and out, Command 0 goes back to the standard size (needs app 1.41.4)."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "poMigsYCmDbBolUBEHRnVGE6W9n96WyUOFvCg/MuGQDUB4yFEM0LZAxf1Rn6JQ+3iU5VfCGjAcGbBSwW46YaDw==",
+  "sig": "Mqov3C0l78txbqt6KWVNu26Otr0C3wl4JEYrb7ex2kJx5zjNcPFgvr5dfUlERRITL4CIVqQ1Xs7FRQdBcGnMBw==",
   "channel": "test",
-  "published": "2026-12-11T14:24:59.842Z"
+  "published": "2026-12-11T14:36:17.671Z"
 }

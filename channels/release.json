@@ -1,17 +1,19 @@
 {
-  "version": "2026.12.10.3",
-  "page": "pages/2026.12.10.3.html",
-  "sha256": "877c3b502780882387a9e022583ba654c57da3af5744c2b57c5612427166bef3",
+  "version": "2026.12.12.2",
+  "page": "pages/2026.12.12.2.html",
+  "sha256": "4196321f0690281e9c473eef188f614acef130986832be6b04b59875c1104d6c",
   "notes": [
-    "Sync your Macs through iCloud with one click: Settings, Saving & backups, Use iCloud Drive.",
-    "Sync your Mac and phone through Google Drive or Dropbox."
+    "Tabs: work on several places at once in one window (⌘T for a new tab).",
+    "Command = and Command - make the tiles bigger or smaller; Command 0 goes back to the standard size.",
+    "Several items from one photo: a new item finder picks out and crops each item. Online, Google Lens names them; offline, you type the names.",
+    "Fixes for the store window, the sidebar button and the scroll bar in Shop."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "MKdBLGwNtUieXQzAhPUKU1eUghyvmjS8zTyEPE8D1S9nLBFkGyqZR/CcjtyeAWAu/wyWcNxYe63s+uw47CiKDw==",
+  "sig": "P+wL0fnx1Ri0jq+1fElX3tnqlvoOEby3wxCgW3w5gsaoO9deaTh9zo++y2KZa7lRm2Bg7z9nXnnhgreLERZlCg==",
   "channel": "release",
-  "published": "2026-12-10T14:30:13.859Z"
+  "published": "2026-12-12T17:10:09.817Z"
 }

@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.12.1",
-  "page": "pages/2026.12.12.1.html",
-  "sha256": "01606574c01f119e156798bc666cdfb54bb56b33ea8152ca8b4f4e4a94c1a488",
+  "version": "2026.12.12.2",
+  "page": "pages/2026.12.12.2.html",
+  "sha256": "4196321f0690281e9c473eef188f614acef130986832be6b04b59875c1104d6c",
   "notes": [
-    "Several items from one photo: offline, each item is still picked out and cropped, and you type its name. Online, names come from Google Lens as before.",
-    "The app is about 110 MB smaller."
+    "Several items from one photo: a new item finder picks out each item (needs app 1.41.6)."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "GzEQevux68rfIo1DaBgX6cxTbEvBp0FYTPv8oHnU0Hgcn3o5qdbDHy4BOEF21R64yYsWWGzHANw9IEk0YcQHBw==",
+  "sig": "1JJ0JIbpiouBGDexnpE4F1FmE8Yb9pWkc/k8H6Y3wcazR6SsZZSa5DMyxe0m4bs+62/jw3M3yc2Hw2wed/YZAg==",
   "channel": "test",
-  "published": "2026-12-12T16:08:55.503Z"
+  "published": "2026-12-12T16:50:06.412Z"
 }

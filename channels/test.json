@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.11.2",
-  "page": "pages/2026.12.11.2.html",
-  "sha256": "346c1b6d43525dade0457ed22d3110e1ac3b58f094c3a11cb7b72d59b955c31f",
+  "version": "2026.12.12.1",
+  "page": "pages/2026.12.12.1.html",
+  "sha256": "01606574c01f119e156798bc666cdfb54bb56b33ea8152ca8b4f4e4a94c1a488",
   "notes": [
-    "Mac: Command = and Command - zoom in and out, Command 0 goes back to the standard size (needs app 1.41.4)."
+    "Several items from one photo: offline, each item is still picked out and cropped, and you type its name. Online, names come from Google Lens as before.",
+    "The app is about 110 MB smaller."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "Mqov3C0l78txbqt6KWVNu26Otr0C3wl4JEYrb7ex2kJx5zjNcPFgvr5dfUlERRITL4CIVqQ1Xs7FRQdBcGnMBw==",
+  "sig": "GzEQevux68rfIo1DaBgX6cxTbEvBp0FYTPv8oHnU0Hgcn3o5qdbDHy4BOEF21R64yYsWWGzHANw9IEk0YcQHBw==",
   "channel": "test",
-  "published": "2026-12-11T14:36:17.671Z"
+  "published": "2026-12-12T16:08:55.503Z"
 }

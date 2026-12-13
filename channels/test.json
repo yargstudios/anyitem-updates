@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.13.1",
-  "page": "pages/2026.12.13.1.html",
-  "sha256": "334c26584e17c6feaa21bb86dce342d4187ea6113bf1cb9fabaa656d3247dafe",
+  "version": "2026.12.13.2",
+  "page": "pages/2026.12.13.2.html",
+  "sha256": "9f0b87c3ea9b5dab376a776a5cb3f4aa683de0cc05d3d4953d37b9f149616e96",
   "notes": [
-    "Settings: removed the \"Always find items offline\" option."
+    "Documents: tidier warranty and manual names."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "GkmTtJBI1GCd/ipH1C+T7Rd/U5NGgBwUe4LSUbZH9W1XBJOi24saVaxthaViaeSYNJjfv2AXh8gKpy4QWeazAQ==",
+  "sig": "fyu+YGKb3DUNQqJuCnAHJsXnFFc7dSDqCFwioTNLpuJpOPaqjhH9/NS2iXrKyJ99sfMLvs0afA8qlH6roKpLAw==",
   "channel": "test",
-  "published": "2026-12-13T17:57:19.994Z"
+  "published": "2026-12-13T23:12:45.826Z"
 }

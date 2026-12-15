@@ -1,19 +1,19 @@
 {
-  "version": "2026.12.15.4",
-  "page": "pages/2026.12.15.4.html",
-  "sha256": "ddce453c79144542a8f3206204a20c763d76b0b9c1c4a098b763da1e0c650183",
+  "version": "2026.12.15.5",
+  "page": "pages/2026.12.15.5.html",
+  "sha256": "19869ca1622c5029dc99ddbee7413810f638f4253d864d079746168f2ff58b58",
   "notes": [
     "Drop PDFs or photos onto AnyItem to add them as items. Each PDF is saved in its item's Manuals & documents, with its first page as the picture.",
     "Add an item has a new choice, Add several at once: pick many photos or PDFs and each becomes its own item.",
     "Drop a PDF onto an open item to add it to its documents.",
-    "Pressing + Add inside a box opens Add an item on top of that box, and clicking outside it takes you back into the box."
+    "Add an item now opens on top of where you are, a box or Inventory, and clicking outside it takes you back there."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "0UFr7mQLvh4fgQySFcI1ny+T6nOgtz8uPXr5+pr24zk3xNmRflgZIAUjX0/9lByhSXfBpJidKoHrv/c5f9fPAg==",
+  "sig": "mBipVeiHoVStMv5KwjulMacavzXEd02xq2zrzsc3jfFGgAHX26yzSffBZdYb5+GYNg/EDq/2PYDUj+wwZ3tvCQ==",
   "channel": "test",
-  "published": "2026-12-15T23:42:32.764Z"
+  "published": "2026-12-15T23:52:29.591Z"
 }

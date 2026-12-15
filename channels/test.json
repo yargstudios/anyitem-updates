@@ -1,16 +1,18 @@
 {
-  "version": "2026.12.13.2",
-  "page": "pages/2026.12.13.2.html",
-  "sha256": "9f0b87c3ea9b5dab376a776a5cb3f4aa683de0cc05d3d4953d37b9f149616e96",
+  "version": "2026.12.15.1",
+  "page": "pages/2026.12.15.1.html",
+  "sha256": "15d4e563ca41121924e1615ae35d933b8a6478f38ff36b428c93a61819c89301",
   "notes": [
-    "Documents: tidier warranty and manual names."
+    "Drop PDFs or photos onto AnyItem to add them as items. Each PDF is saved in its item's Manuals & documents, with its first page as the picture.",
+    "Choose several photos or PDFs at once in Scan › Photo.",
+    "Drop a PDF onto an open item to add it to its documents."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "fyu+YGKb3DUNQqJuCnAHJsXnFFc7dSDqCFwioTNLpuJpOPaqjhH9/NS2iXrKyJ99sfMLvs0afA8qlH6roKpLAw==",
+  "sig": "I4NQlXU5wcPfyFTKA83/ujIjIDX/npkKaf2UCJMljodUTU3KdN09QPI27TZ7dSY8HGYuY/v6cFMkMtGHqzkqCw==",
   "channel": "test",
-  "published": "2026-12-13T23:12:45.826Z"
+  "published": "2026-12-15T19:05:46.691Z"
 }

@@ -1,19 +1,19 @@
 {
-  "version": "2026.12.15.2",
-  "page": "pages/2026.12.15.2.html",
-  "sha256": "8eced0574d7a7029413e567d8f18b45e25bfc497669a548ed793e01668af3db2",
+  "version": "2026.12.15.4",
+  "page": "pages/2026.12.15.4.html",
+  "sha256": "ddce453c79144542a8f3206204a20c763d76b0b9c1c4a098b763da1e0c650183",
   "notes": [
     "Drop PDFs or photos onto AnyItem to add them as items. Each PDF is saved in its item's Manuals & documents, with its first page as the picture.",
-    "Choose several photos or PDFs at once in Scan › Photo.",
+    "Add an item has a new choice, Add several at once: pick many photos or PDFs and each becomes its own item.",
     "Drop a PDF onto an open item to add it to its documents.",
-    "The dashed frame you see while dragging now fits the page, clear of the top bar and sidebar."
+    "Pressing + Add inside a box opens Add an item on top of that box, and clicking outside it takes you back into the box."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "WIwTJrr3FzyFE8htCzJQzlRPcrIDVqPwY+Kwb7Y86rg3mff4jAVxRTYXAlN63C4cveFN4YyF6k788tC0COvnCg==",
+  "sig": "0UFr7mQLvh4fgQySFcI1ny+T6nOgtz8uPXr5+pr24zk3xNmRflgZIAUjX0/9lByhSXfBpJidKoHrv/c5f9fPAg==",
   "channel": "test",
-  "published": "2026-12-15T20:09:13.367Z"
+  "published": "2026-12-15T23:42:32.764Z"
 }

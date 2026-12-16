@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.16.2",
-  "page": "pages/2026.12.16.2.html",
-  "sha256": "abf93cf761f417d95d29653348e82b4857833f4262fa499c9192247036e5eee7",
+  "version": "2026.12.16.3",
+  "page": "pages/2026.12.16.3.html",
+  "sha256": "6277041d7668bdaf842e5cea8793ec020bcbe6baa16e84aaef8d8d01014f3c6a",
   "notes": [
     "Documents has folders now. Make one, like My books, and use the folder button on any document to put it there.",
     "Add several at once opens a page with a box you can click or drop photos and PDFs on. Add more any time before you press Add.",
@@ -14,7 +14,7 @@
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "kS0xdlePUGO9dHVdNLYURTuRTpxoNVRUXVWCGS8vwYzkxBneeexyT9Hh8CDxrjCsf024lP9K2bJw1zq24bRDCw==",
+  "sig": "3WSbabrWgC9UIw3ObGKHsk5nK9e6X42946ypQpzUZeqSs9vPemagsEr3iZUW5/HKxr+XuMLjuOhfUqbD3XjdAA==",
   "channel": "test",
-  "published": "2026-12-16T19:38:06.821Z"
+  "published": "2026-12-16T19:46:19.128Z"
 }

@@ -1,14 +1,15 @@
 {
-  "version": "2026.12.16.5",
-  "page": "pages/2026.12.16.5.html",
-  "sha256": "6ee1163f1370b2a32087eb3dd1764013031e84fadc90f068b22709a66a12f20a",
+  "version": "2026.12.16.6",
+  "page": "pages/2026.12.16.6.html",
+  "sha256": "5baf2a700bf9e88ce870cfcaca243606baa2d7374d60a85ceee615c0db7a978b",
   "notes": [
-    "Documents has folders now. Make one, like My books, and drag documents onto it (on a phone, hold a document, then drag).",
-    "Drag documents up and down inside a folder to put them in your own order.",
+    "Documents has a tool bar: Search, Select, Edit, Sort, Zoom, and Add to bring in PDFs and photos.",
+    "Select several documents and move them to a folder at once, or drag them there together.",
+    "Edit in Documents lets you rename or remove documents and rename folders.",
+    "Documents has folders. Drag documents onto one, and up and down inside it to put them in your own order. On a phone, hold a document, then drag.",
     "Documents shows each PDF's first page, so you can tell them apart at a glance.",
     "In Shop, drag a category's name to move the whole category, or use its menu's Move up and Move down.",
-    "Add several at once opens a page with a box you can click or drop photos and PDFs on. Add more any time before you press Add.",
-    "When adding PDFs from files, choose a Documents folder for them right in the list.",
+    "Add several at once opens a page with a box you can click or drop photos and PDFs on. It stays open if you visit another page and come back.",
     "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
     "Add an item now opens on top of where you are, and clicking outside it takes you back there."
   ],
@@ -17,7 +18,7 @@
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "EzG/owdhyMX1U84pB8iuwC/PK8GmOmddgsfXzmzNxK9a8MMyZ26t3ko1Iv8w/w5GdsQY0OpPbg+O1hxrZb19Bw==",
+  "sig": "Iw2gEwNfReV9qr4PK+W/tdmeHpCuQjUQLYVt54UgK4rXB/Juvop8y0K3QDB/4Q/TnczTYs3q0KiMT6M9g0VYBw==",
   "channel": "test",
-  "published": "2026-12-16T20:17:49.584Z"
+  "published": "2026-12-16T22:24:05.332Z"
 }

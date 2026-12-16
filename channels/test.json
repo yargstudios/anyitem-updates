@@ -1,9 +1,10 @@
 {
-  "version": "2026.12.16.3",
-  "page": "pages/2026.12.16.3.html",
-  "sha256": "6277041d7668bdaf842e5cea8793ec020bcbe6baa16e84aaef8d8d01014f3c6a",
+  "version": "2026.12.16.4",
+  "page": "pages/2026.12.16.4.html",
+  "sha256": "c6bd4373aa0c6148089079d5fe683c2c56249dd218d5105bab0a3bc1fad1181c",
   "notes": [
-    "Documents has folders now. Make one, like My books, and use the folder button on any document to put it there.",
+    "Documents has folders now. Make one, like My books, and drag documents onto it (on a phone, hold a document, then drag).",
+    "Documents shows each PDF's first page, so you can tell them apart at a glance.",
     "Add several at once opens a page with a box you can click or drop photos and PDFs on. Add more any time before you press Add.",
     "When adding PDFs from files, choose a Documents folder for them right in the list.",
     "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
@@ -14,7 +15,7 @@
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "3WSbabrWgC9UIw3ObGKHsk5nK9e6X42946ypQpzUZeqSs9vPemagsEr3iZUW5/HKxr+XuMLjuOhfUqbD3XjdAA==",
+  "sig": "GzkLK78Oi86LEbjfHCxQ6aNKqMtazt0MmlB5iPi8jxHflTu1Vrff/LCPEKZ0a8+l8ko97/eZ2obaE5uEvxPFCQ==",
   "channel": "test",
-  "published": "2026-12-16T19:46:19.128Z"
+  "published": "2026-12-16T19:52:05.213Z"
 }

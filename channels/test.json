@@ -1,20 +1,20 @@
 {
-  "version": "2026.12.15.6",
-  "page": "pages/2026.12.15.6.html",
-  "sha256": "a2d472496b92e9b971bf4a99c28255b177f24a5bca2d8402cd5aaa9a107def24",
+  "version": "2026.12.16.1",
+  "page": "pages/2026.12.16.1.html",
+  "sha256": "2971baf89aa245462ae5af31c072f35cb7482fd9e39b4cc991e6aaccc961c5b0",
   "notes": [
-    "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Each PDF is saved in its item's Manuals & documents, with its first page as the picture.",
-    "Add an item has a new choice, Add several at once: pick up to 100 photos or PDFs and each becomes its own item.",
-    "Photos keep the names you gave them. Google Lens only names the ones that don't have a name yet.",
-    "Drop a PDF onto an open item to add it to its documents.",
-    "Add an item now opens on top of where you are, a box or Inventory, and clicking outside it takes you back there."
+    "Documents has folders now. Make one, like My books, and use the folder button on any document to put it there.",
+    "Add several at once opens a page with a box you can click or drop photos and PDFs on. Add more any time before you press Add.",
+    "When adding PDFs from files, choose a Documents folder for them right in the list.",
+    "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
+    "Add an item now opens on top of where you are, and clicking outside it takes you back there."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "gV4y952ejkelkR6T+2Qsc/rx9lbTupM/hv78ThkpxTqp7vbVHJkOGEogOoCnpYyNqusDNAb4ZFFPqAaL3SMtBg==",
+  "sig": "UIkbNu5jC1PIvlIfF64WrJXw5KtV239ptzTMj0GmbqhoMfUTWOYmgr3w5sUnA8JFClwRRznWOKTmVj2bfsApDQ==",
   "channel": "test",
-  "published": "2026-12-16T00:00:18.195Z"
+  "published": "2026-12-16T19:27:16.874Z"
 }

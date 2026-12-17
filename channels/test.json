@@ -1,24 +1,50 @@
 {
-  "version": "2026.12.16.7",
-  "page": "pages/2026.12.16.7.html",
-  "sha256": "b0f703943baf88df8257798694c0cd6d80fb88c9c0de22867af441fc4535ce2c",
+  "version": "2026.12.16.8",
+  "page": "pages/2026.12.16.8.html",
+  "sha256": "08a780ea1f2171b4258c64f234b03b1c81c11c94404ab10bcdd9e0d65847aedc",
   "notes": [
-    "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it.",
-    "Documents has a tool bar: Search, Select, Edit, Sort, Zoom, and Add to bring in PDFs and photos.",
-    "Select several documents and move them to a folder at once, or drag them there together.",
-    "Documents has folders. Drag documents onto one, and up and down inside it to put them in your own order. On a phone, hold a document, then drag.",
-    "Documents shows each PDF's first page, so you can tell them apart at a glance.",
-    "In Shop, drag a category's name to move the whole category, or use its menu's Move up and Move down.",
-    "Add several at once opens a page with a box you can click or drop photos and PDFs on. It stays open if you visit another page and come back.",
-    "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
-    "Add an item now opens on top of where you are, and clicking outside it takes you back there."
+    "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "t2mfsc94OwgPXNxwj/54PcZ514OUxD+1vExUJtYdn+62f7Q+whFVnTNPaqusiLdsZACate26VWxKxAuvKZb3Cg==",
+  "sig": "uN1rHhszkuvbTgl+bi5ZLtTPBM8XltH8bW/gkCPpl02p64QG72+aKsL/WqW/JNAW0QCVVhoODJzEjRjtkjeIDQ==",
+  "history": [
+    {
+      "version": "2026.12.13.1",
+      "notes": [
+        "Settings: removed the \"Always find items offline\" option."
+      ]
+    },
+    {
+      "version": "2026.12.13.2",
+      "notes": [
+        "Documents: tidier warranty and manual names."
+      ]
+    },
+    {
+      "version": "2026.12.16.7",
+      "notes": [
+        "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it.",
+        "Documents has a tool bar: Search, Select, Edit, Sort, Zoom, and Add to bring in PDFs and photos.",
+        "Select several documents and move them to a folder at once, or drag them there together.",
+        "Documents has folders. Drag documents onto one, and up and down inside it to put them in your own order. On a phone, hold a document, then drag.",
+        "Documents shows each PDF's first page, so you can tell them apart at a glance.",
+        "In Shop, drag a category's name to move the whole category, or use its menu's Move up and Move down.",
+        "Add several at once opens a page with a box you can click or drop photos and PDFs on. It stays open if you visit another page and come back.",
+        "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
+        "Add an item now opens on top of where you are, and clicking outside it takes you back there."
+      ]
+    },
+    {
+      "version": "2026.12.16.8",
+      "notes": [
+        "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it."
+      ]
+    }
+  ],
   "channel": "test",
-  "published": "2026-12-17T01:37:11.777Z"
+  "published": "2026-12-17T01:57:28.256Z"
 }

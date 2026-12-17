@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.2",
-  "page": "pages/2026.12.17.2.html",
-  "sha256": "0be021fe529ccf058a45a2de722bd4daae041528c24416df821e3a0bfe9fb90d",
+  "version": "2026.12.17.3",
+  "page": "pages/2026.12.17.3.html",
+  "sha256": "a90d76077ddcd9af7501846dd6f098864fe94dbce470aa075125bc7656eab196",
   "notes": [
-    "Boxes and the restock list are one solid color in every theme, instead of changing across the window."
+    "Night and Black: boxes are a little brighter, and so are the categories inside a box, so they stand out from the window behind them."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "M+XSRf4xaj1BnOSNSD5X1Jo/XBYGJLo/mvkR4M6ZpGZzjlpw+crpdyBDotJRMIo6Ur7XKUu/q0eezGxXJGrSDA==",
+  "sig": "BsoDygprCuX6yCyVBkSOdPGOy9M6GFb92DmV//GvKwswN+f7WAYBS4p8vtOu/bUwrWw3j4OF8znlLvYvE/XqCw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -55,8 +55,14 @@
       "notes": [
         "Boxes and the restock list are one solid color in every theme, instead of changing across the window."
       ]
+    },
+    {
+      "version": "2026.12.17.3",
+      "notes": [
+        "Night and Black: boxes are a little brighter, and so are the categories inside a box, so they stand out from the window behind them."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T20:49:43.402Z"
+  "published": "2026-12-17T21:04:23.302Z"
 }

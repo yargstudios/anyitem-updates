@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.3",
-  "page": "pages/2026.12.17.3.html",
-  "sha256": "a90d76077ddcd9af7501846dd6f098864fe94dbce470aa075125bc7656eab196",
+  "version": "2026.12.17.4",
+  "page": "pages/2026.12.17.4.html",
+  "sha256": "c38c8702526412768e4a7a1d34eda7228a0bfaa62b396d72c9b113582538e461",
   "notes": [
-    "Night and Black: boxes are a little brighter, and so are the categories inside a box, so they stand out from the window behind them."
+    "Night and Black: the inside of a box's window is a little brighter."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "BsoDygprCuX6yCyVBkSOdPGOy9M6GFb92DmV//GvKwswN+f7WAYBS4p8vtOu/bUwrWw3j4OF8znlLvYvE/XqCw==",
+  "sig": "S3Tm0lUE+RIlepuD1lVd4MOdWx4aKooCtfxsdj16UzWbQydWjgQD2DWXjMphecgjSblGj9Et0cY/rtU2MpIUBg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -61,8 +61,14 @@
       "notes": [
         "Night and Black: boxes are a little brighter, and so are the categories inside a box, so they stand out from the window behind them."
       ]
+    },
+    {
+      "version": "2026.12.17.4",
+      "notes": [
+        "Night and Black: the inside of a box's window is a little brighter."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T21:04:23.302Z"
+  "published": "2026-12-17T21:13:09.196Z"
 }

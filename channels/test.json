@@ -1,11 +1,11 @@
 {
-  "version": "2026.12.16.6",
-  "page": "pages/2026.12.16.6.html",
-  "sha256": "5baf2a700bf9e88ce870cfcaca243606baa2d7374d60a85ceee615c0db7a978b",
+  "version": "2026.12.16.7",
+  "page": "pages/2026.12.16.7.html",
+  "sha256": "b0f703943baf88df8257798694c0cd6d80fb88c9c0de22867af441fc4535ce2c",
   "notes": [
+    "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it.",
     "Documents has a tool bar: Search, Select, Edit, Sort, Zoom, and Add to bring in PDFs and photos.",
     "Select several documents and move them to a folder at once, or drag them there together.",
-    "Edit in Documents lets you rename or remove documents and rename folders.",
     "Documents has folders. Drag documents onto one, and up and down inside it to put them in your own order. On a phone, hold a document, then drag.",
     "Documents shows each PDF's first page, so you can tell them apart at a glance.",
     "In Shop, drag a category's name to move the whole category, or use its menu's Move up and Move down.",
@@ -18,7 +18,7 @@
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "Iw2gEwNfReV9qr4PK+W/tdmeHpCuQjUQLYVt54UgK4rXB/Juvop8y0K3QDB/4Q/TnczTYs3q0KiMT6M9g0VYBw==",
+  "sig": "t2mfsc94OwgPXNxwj/54PcZ514OUxD+1vExUJtYdn+62f7Q+whFVnTNPaqusiLdsZACate26VWxKxAuvKZb3Cg==",
   "channel": "test",
-  "published": "2026-12-16T22:24:05.332Z"
+  "published": "2026-12-17T01:37:11.777Z"
 }

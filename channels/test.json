@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.4",
-  "page": "pages/2026.12.17.4.html",
-  "sha256": "c38c8702526412768e4a7a1d34eda7228a0bfaa62b396d72c9b113582538e461",
+  "version": "2026.12.17.5",
+  "page": "pages/2026.12.17.5.html",
+  "sha256": "9b0141a2d6bf22be0002169d223a3b41671e91b800a1b4dc4aa9378961d6981d",
   "notes": [
-    "Night and Black: the inside of a box's window is a little brighter."
+    "Sheets and back arrows are one solid color in every theme too, matching the boxes."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "S3Tm0lUE+RIlepuD1lVd4MOdWx4aKooCtfxsdj16UzWbQydWjgQD2DWXjMphecgjSblGj9Et0cY/rtU2MpIUBg==",
+  "sig": "AHkg44rgXBk6kj8gJZ1vb777vce2rtxokvw2tbJ8kIbeUrvi4HWrANVTCVZ4w4J+Qjq6fEutouPAzJHd6cx/AA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -67,8 +67,14 @@
       "notes": [
         "Night and Black: the inside of a box's window is a little brighter."
       ]
+    },
+    {
+      "version": "2026.12.17.5",
+      "notes": [
+        "Sheets and back arrows are one solid color in every theme too, matching the boxes."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T21:13:09.196Z"
+  "published": "2026-12-17T22:49:42.213Z"
 }

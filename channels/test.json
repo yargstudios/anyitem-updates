@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.1",
-  "page": "pages/2026.12.17.1.html",
-  "sha256": "7d2eabc3d1744558e06257f0d5907f6967aefd1b2e6b8494f98e2b70ddb7f4e9",
+  "version": "2026.12.17.2",
+  "page": "pages/2026.12.17.2.html",
+  "sha256": "0be021fe529ccf058a45a2de722bd4daae041528c24416df821e3a0bfe9fb90d",
   "notes": [
-    "Automatic changes: their menus no longer slip under the top bar when you've scrolled down."
+    "Boxes and the restock list are one solid color in every theme, instead of changing across the window."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "Q66Gotqm2TfBjtazdjLzSOD0mHH0d73yidFyY96DHZT+jnxcoeBtMhKS8IhE1H5v32MEpULelzNP5aZY7fr9Cg==",
+  "sig": "M+XSRf4xaj1BnOSNSD5X1Jo/XBYGJLo/mvkR4M6ZpGZzjlpw+crpdyBDotJRMIo6Ur7XKUu/q0eezGxXJGrSDA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -49,8 +49,14 @@
       "notes": [
         "Automatic changes: their menus no longer slip under the top bar when you've scrolled down."
       ]
+    },
+    {
+      "version": "2026.12.17.2",
+      "notes": [
+        "Boxes and the restock list are one solid color in every theme, instead of changing across the window."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T20:22:41.551Z"
+  "published": "2026-12-17T20:49:43.402Z"
 }

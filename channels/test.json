@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.16.8",
-  "page": "pages/2026.12.16.8.html",
-  "sha256": "08a780ea1f2171b4258c64f234b03b1c81c11c94404ab10bcdd9e0d65847aedc",
+  "version": "2026.12.17.1",
+  "page": "pages/2026.12.17.1.html",
+  "sha256": "7d2eabc3d1744558e06257f0d5907f6967aefd1b2e6b8494f98e2b70ddb7f4e9",
   "notes": [
-    "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it."
+    "Automatic changes: their menus no longer slip under the top bar when you've scrolled down."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "uN1rHhszkuvbTgl+bi5ZLtTPBM8XltH8bW/gkCPpl02p64QG72+aKsL/WqW/JNAW0QCVVhoODJzEjRjtkjeIDQ==",
+  "sig": "Q66Gotqm2TfBjtazdjLzSOD0mHH0d73yidFyY96DHZT+jnxcoeBtMhKS8IhE1H5v32MEpULelzNP5aZY7fr9Cg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -43,8 +43,14 @@
       "notes": [
         "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it."
       ]
+    },
+    {
+      "version": "2026.12.17.1",
+      "notes": [
+        "Automatic changes: their menus no longer slip under the top bar when you've scrolled down."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T01:57:28.256Z"
+  "published": "2026-12-17T20:22:41.551Z"
 }

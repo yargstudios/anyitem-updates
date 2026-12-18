@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.9",
-  "page": "pages/2026.12.17.9.html",
-  "sha256": "76b6268f699895bff82ff9a6860f2cab317d14d6c0ccdeee502f7f54a72740c7",
+  "version": "2026.12.17.10",
+  "page": "pages/2026.12.17.10.html",
+  "sha256": "238ee4d02c47d38871bb277ea14add941cc227d1f394103b6b8d6c6580770812",
   "notes": [
-    "The drawing beside a page title no longer starts over when you move the mouse around it."
+    "The numbers at the top (boxes, items, total value, to restock) each have a small picture next to them."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "cc5FhYn5a6WyCOLybFgRFr82sXG/8Nxeu1KnB9TjfOD0VtGlquNIwF8DFSgGc72txKj5IMjj3Slq3Vr+tmhJBw==",
+  "sig": "FcAFYW9u+wq/505LLI9VpybOwhPSiaeoLIeW4qpYv240eiyK8X7yemq+pcgGkTE8iwVXd8gS/h/L/nizwSSPCg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -99,8 +99,14 @@
       "notes": [
         "The drawing beside a page title no longer starts over when you move the mouse around it."
       ]
+    },
+    {
+      "version": "2026.12.17.10",
+      "notes": [
+        "The numbers at the top (boxes, items, total value, to restock) each have a small picture next to them."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T04:14:54.760Z"
+  "published": "2026-12-18T04:26:33.676Z"
 }

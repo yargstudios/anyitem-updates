@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.10",
-  "page": "pages/2026.12.17.10.html",
-  "sha256": "238ee4d02c47d38871bb277ea14add941cc227d1f394103b6b8d6c6580770812",
+  "version": "2026.12.18.1",
+  "page": "pages/2026.12.18.1.html",
+  "sha256": "49a75714d1857355baee826a73304f6c4366ecc2de2d57a4a1504c637d721237",
   "notes": [
-    "The numbers at the top (boxes, items, total value, to restock) each have a small picture next to them."
+    "The little pictures by the titles and numbers now match your color theme."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "FcAFYW9u+wq/505LLI9VpybOwhPSiaeoLIeW4qpYv240eiyK8X7yemq+pcgGkTE8iwVXd8gS/h/L/nizwSSPCg==",
+  "sig": "bPoCZSDHMGFB3LjhL263bPDlB17I3HapMGJfd6c07k4YzZpBeeEUTHDr6udDhR6H0KmyO/zcn3CMR9uJU+FTAw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -105,8 +105,14 @@
       "notes": [
         "The numbers at the top (boxes, items, total value, to restock) each have a small picture next to them."
       ]
+    },
+    {
+      "version": "2026.12.18.1",
+      "notes": [
+        "The little pictures by the titles and numbers now match your color theme."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T04:26:33.676Z"
+  "published": "2026-12-18T05:03:47.242Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.8",
-  "page": "pages/2026.12.17.8.html",
-  "sha256": "48c1f82999775a98bb3eb648649370248ea0be261f4fad1e3f11b593730d9a7a",
+  "version": "2026.12.17.9",
+  "page": "pages/2026.12.17.9.html",
+  "sha256": "76b6268f699895bff82ff9a6860f2cab317d14d6c0ccdeee502f7f54a72740c7",
   "notes": [
-    "Each page title has a small drawing beside it that moves once when you open the page."
+    "The drawing beside a page title no longer starts over when you move the mouse around it."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "rgdX6AaU150B9pgSbOmb9Qjnpou+biI6rtDjjwOIoaP75BjWJcREn2zO5sEBKcOCYebPtC5nNYpTuTgz960IDg==",
+  "sig": "cc5FhYn5a6WyCOLybFgRFr82sXG/8Nxeu1KnB9TjfOD0VtGlquNIwF8DFSgGc72txKj5IMjj3Slq3Vr+tmhJBw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -93,8 +93,14 @@
       "notes": [
         "Each page title has a small drawing beside it that moves once when you open the page."
       ]
+    },
+    {
+      "version": "2026.12.17.9",
+      "notes": [
+        "The drawing beside a page title no longer starts over when you move the mouse around it."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T04:03:51.286Z"
+  "published": "2026-12-18T04:14:54.760Z"
 }

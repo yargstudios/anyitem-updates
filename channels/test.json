@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.3",
-  "page": "pages/2026.12.18.3.html",
-  "sha256": "f087e8267bc425dbcf5520e23eba14644659e70c279aed58e404e5bc4c45dd5c",
+  "version": "2026.12.18.4",
+  "page": "pages/2026.12.18.4.html",
+  "sha256": "bb048cd633e0e5b01f3a4cd05d700c7fc0d3966e04aa465083b6f0e9c7dc6908",
   "notes": [
-    "Total value shows $0.00 until you add prices, and the little pictures line up with the numbers."
+    "The little pictures in Morning and Evening now all share the same colors."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "mLIFa2YIasm43y8D9fNpsTa0173SnPjKxkIJTA1/AktPbFu6QJI3/7XjBTKYPOpHdb3uGHjfRvDzsZki8Pn0CQ==",
+  "sig": "39jt3m/AvFZwuYlyPpfpTU/L4xuA2oO/UG8bofnpyJO0F369TyTEieEBYRtBKC9pPJhI5/q7pI+pUV/1G0rcBw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -123,8 +123,14 @@
       "notes": [
         "Total value shows $0.00 until you add prices, and the little pictures line up with the numbers."
       ]
+    },
+    {
+      "version": "2026.12.18.4",
+      "notes": [
+        "The little pictures in Morning and Evening now all share the same colors."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:21:02.818Z"
+  "published": "2026-12-18T05:29:52.483Z"
 }

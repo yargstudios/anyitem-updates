@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.4",
-  "page": "pages/2026.12.18.4.html",
-  "sha256": "bb048cd633e0e5b01f3a4cd05d700c7fc0d3966e04aa465083b6f0e9c7dc6908",
+  "version": "2026.12.18.5",
+  "page": "pages/2026.12.18.5.html",
+  "sha256": "0785fdc9f8d74bcc24dfb1c835fe985c43ddb0b72f98c0c3850dc15df0665150",
   "notes": [
-    "The little pictures in Morning and Evening now all share the same colors."
+    "Pointing at the restock number shades the whole cell, right up to the rounded edge."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "39jt3m/AvFZwuYlyPpfpTU/L4xuA2oO/UG8bofnpyJO0F369TyTEieEBYRtBKC9pPJhI5/q7pI+pUV/1G0rcBw==",
+  "sig": "lzRwe6vHUo2B8+XCunKonEk8x6qe1Tao7ESZ4tPzNBTSHFaWoTVHmDh+BfzfclnCgLfyygSwxj8NJNZbh2ACCg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -129,8 +129,14 @@
       "notes": [
         "The little pictures in Morning and Evening now all share the same colors."
       ]
+    },
+    {
+      "version": "2026.12.18.5",
+      "notes": [
+        "Pointing at the restock number shades the whole cell, right up to the rounded edge."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:29:52.483Z"
+  "published": "2026-12-18T05:37:37.444Z"
 }

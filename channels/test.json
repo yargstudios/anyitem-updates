@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.6",
-  "page": "pages/2026.12.18.6.html",
-  "sha256": "91f9abda423c0580e8a1f0149fcbfa3c9201fd938a785bf440c7237649251130",
+  "version": "2026.12.18.7",
+  "page": "pages/2026.12.18.7.html",
+  "sha256": "07410ee95c53b92754cc1689de8eee6fce4e5fe1239cfbbdaa8c61d3bedaee6c",
   "notes": [
-    "The restock number at the top is just a number now. Open the restock list from the sidebar."
+    "The little pictures by the numbers at the top stay when the window is smaller."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "rHQI7UuzbWw+Jxmdlc4/8fF7PGjCYzs7EkuPl3TnupZu8vwvV1i7AFeURiH8ibz5bY1DYREddcy3T/6w4/4vAw==",
+  "sig": "sPIHKdAenrXZhMEmrtbW2fWimW4F2A87+M2QdeVUnkoPe3GPSbGMWKafE1KsDP2EhZpTz6IMTprITDx0mmGfCg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -141,8 +141,14 @@
       "notes": [
         "The restock number at the top is just a number now. Open the restock list from the sidebar."
       ]
+    },
+    {
+      "version": "2026.12.18.7",
+      "notes": [
+        "The little pictures by the numbers at the top stay when the window is smaller."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:48:08.924Z"
+  "published": "2026-12-18T06:41:40.222Z"
 }

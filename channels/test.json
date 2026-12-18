@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.7",
-  "page": "pages/2026.12.18.7.html",
-  "sha256": "07410ee95c53b92754cc1689de8eee6fce4e5fe1239cfbbdaa8c61d3bedaee6c",
+  "version": "2026.12.18.8",
+  "page": "pages/2026.12.18.8.html",
+  "sha256": "9f322ae6073aa489b025f2b33a92c8f3295b966d07f80fbad120c2ae05cc2683",
   "notes": [
-    "The little pictures by the numbers at the top stay when the window is smaller."
+    "On a Mac, AnyItem opens on your colors with the logo in the middle, then fades in once it's ready."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "sPIHKdAenrXZhMEmrtbW2fWimW4F2A87+M2QdeVUnkoPe3GPSbGMWKafE1KsDP2EhZpTz6IMTprITDx0mmGfCg==",
+  "sig": "+ZywoReymWdOYBRQVjghK0a+BTk51AIe4tu/E1cavvaxTBvGsXVHJqMPruUYJtTLNPO/EJAHD0OfvCKgtdYBBw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -147,8 +147,14 @@
       "notes": [
         "The little pictures by the numbers at the top stay when the window is smaller."
       ]
+    },
+    {
+      "version": "2026.12.18.8",
+      "notes": [
+        "On a Mac, AnyItem opens on your colors with the logo in the middle, then fades in once it's ready."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T06:41:40.222Z"
+  "published": "2026-12-18T06:49:33.295Z"
 }

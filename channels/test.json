@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.17.7",
-  "page": "pages/2026.12.17.7.html",
-  "sha256": "0e0cb59a024f17ff2f93115147963c3b9f2685054e31edcdcd78ef573f732ef2",
+  "version": "2026.12.17.8",
+  "page": "pages/2026.12.17.8.html",
+  "sha256": "48c1f82999775a98bb3eb648649370248ea0be261f4fad1e3f11b593730d9a7a",
   "notes": [
-    "The Item fields window is wider, with three fields across, and no scroll bar flashing when you close it."
+    "Each page title has a small drawing beside it that moves once when you open the page."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "UcSc1R6AqxSxNId9TBXxG0ckeHgQIm6MdNQyGhGnPbAxVa8p6Xk28pyZVlUqHx6HqeP0dvTEWCIge+d8K5I0Bg==",
+  "sig": "rgdX6AaU150B9pgSbOmb9Qjnpou+biI6rtDjjwOIoaP75BjWJcREn2zO5sEBKcOCYebPtC5nNYpTuTgz960IDg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -87,8 +87,14 @@
       "notes": [
         "The Item fields window is wider, with three fields across, and no scroll bar flashing when you close it."
       ]
+    },
+    {
+      "version": "2026.12.17.8",
+      "notes": [
+        "Each page title has a small drawing beside it that moves once when you open the page."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T03:14:08.517Z"
+  "published": "2026-12-18T04:03:51.286Z"
 }

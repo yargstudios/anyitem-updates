@@ -1,18 +1,16 @@
 {
-  "version": "2026.12.17.6",
-  "page": "pages/2026.12.17.6.html",
-  "sha256": "08328f6f2d2404cd8ad387069a06e25e41e38a209012c124dab0f31c62a811ee",
+  "version": "2026.12.17.7",
+  "page": "pages/2026.12.17.7.html",
+  "sha256": "0e0cb59a024f17ff2f93115147963c3b9f2685054e31edcdcd78ef573f732ef2",
   "notes": [
-    "Item fields are much simpler. Each one shows what it is now, and you tap it to change it.",
-    "How many: tap − or + to count, tap the word (like bags) to change it, and tap Low at to choose when it goes on your restock list.",
-    "Alerts read like a sentence: the day, the time, and how often. Tap any part to change it."
+    "The Item fields window is wider, with three fields across, and no scroll bar flashing when you close it."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "BgU5ayBdUbXLhDJpSX9xh/f3+Lzy/AdEGiG9cbj8w8G/vvoL3T5au5kvLEs3nxvSdWxkzasCSwhxopmKWvVOAw==",
+  "sig": "UcSc1R6AqxSxNId9TBXxG0ckeHgQIm6MdNQyGhGnPbAxVa8p6Xk28pyZVlUqHx6HqeP0dvTEWCIge+d8K5I0Bg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -83,8 +81,14 @@
         "How many: tap − or + to count, tap the word (like bags) to change it, and tap Low at to choose when it goes on your restock list.",
         "Alerts read like a sentence: the day, the time, and how often. Tap any part to change it."
       ]
+    },
+    {
+      "version": "2026.12.17.7",
+      "notes": [
+        "The Item fields window is wider, with three fields across, and no scroll bar flashing when you close it."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T00:21:35.465Z"
+  "published": "2026-12-18T03:14:08.517Z"
 }

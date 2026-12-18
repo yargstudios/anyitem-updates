@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.1",
-  "page": "pages/2026.12.18.1.html",
-  "sha256": "49a75714d1857355baee826a73304f6c4366ecc2de2d57a4a1504c637d721237",
+  "version": "2026.12.18.2",
+  "page": "pages/2026.12.18.2.html",
+  "sha256": "7571f6b92332a98ccaafb73626fc75737cf13c4673679558e2fa1e653942cb66",
   "notes": [
-    "The little pictures by the titles and numbers now match your color theme."
+    "The cart next to the restock number matches the other pictures."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "bPoCZSDHMGFB3LjhL263bPDlB17I3HapMGJfd6c07k4YzZpBeeEUTHDr6udDhR6H0KmyO/zcn3CMR9uJU+FTAw==",
+  "sig": "P+QI8fQOFkFlkaacHe/0M/alXWpNfBXN+pb9Lm8SidolsYSm68SUQu281w+1rWyVh85au6GGwsVPwcIuSHtXAg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -111,8 +111,14 @@
       "notes": [
         "The little pictures by the titles and numbers now match your color theme."
       ]
+    },
+    {
+      "version": "2026.12.18.2",
+      "notes": [
+        "The cart next to the restock number matches the other pictures."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:03:47.242Z"
+  "published": "2026-12-18T05:12:39.870Z"
 }

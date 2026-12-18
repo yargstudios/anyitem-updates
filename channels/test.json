@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.5",
-  "page": "pages/2026.12.18.5.html",
-  "sha256": "0785fdc9f8d74bcc24dfb1c835fe985c43ddb0b72f98c0c3850dc15df0665150",
+  "version": "2026.12.18.6",
+  "page": "pages/2026.12.18.6.html",
+  "sha256": "91f9abda423c0580e8a1f0149fcbfa3c9201fd938a785bf440c7237649251130",
   "notes": [
-    "Pointing at the restock number shades the whole cell, right up to the rounded edge."
+    "The restock number at the top is just a number now. Open the restock list from the sidebar."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "lzRwe6vHUo2B8+XCunKonEk8x6qe1Tao7ESZ4tPzNBTSHFaWoTVHmDh+BfzfclnCgLfyygSwxj8NJNZbh2ACCg==",
+  "sig": "rHQI7UuzbWw+Jxmdlc4/8fF7PGjCYzs7EkuPl3TnupZu8vwvV1i7AFeURiH8ibz5bY1DYREddcy3T/6w4/4vAw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -135,8 +135,14 @@
       "notes": [
         "Pointing at the restock number shades the whole cell, right up to the rounded edge."
       ]
+    },
+    {
+      "version": "2026.12.18.6",
+      "notes": [
+        "The restock number at the top is just a number now. Open the restock list from the sidebar."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:37:37.444Z"
+  "published": "2026-12-18T05:48:08.924Z"
 }

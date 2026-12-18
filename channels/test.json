@@ -1,16 +1,18 @@
 {
-  "version": "2026.12.17.5",
-  "page": "pages/2026.12.17.5.html",
-  "sha256": "9b0141a2d6bf22be0002169d223a3b41671e91b800a1b4dc4aa9378961d6981d",
+  "version": "2026.12.17.6",
+  "page": "pages/2026.12.17.6.html",
+  "sha256": "08328f6f2d2404cd8ad387069a06e25e41e38a209012c124dab0f31c62a811ee",
   "notes": [
-    "Sheets and back arrows are one solid color in every theme too, matching the boxes."
+    "Item fields are much simpler. Each one shows what it is now, and you tap it to change it.",
+    "How many: tap − or + to count, tap the word (like bags) to change it, and tap Low at to choose when it goes on your restock list.",
+    "Alerts read like a sentence: the day, the time, and how often. Tap any part to change it."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "AHkg44rgXBk6kj8gJZ1vb777vce2rtxokvw2tbJ8kIbeUrvi4HWrANVTCVZ4w4J+Qjq6fEutouPAzJHd6cx/AA==",
+  "sig": "BgU5ayBdUbXLhDJpSX9xh/f3+Lzy/AdEGiG9cbj8w8G/vvoL3T5au5kvLEs3nxvSdWxkzasCSwhxopmKWvVOAw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -73,8 +75,16 @@
       "notes": [
         "Sheets and back arrows are one solid color in every theme too, matching the boxes."
       ]
+    },
+    {
+      "version": "2026.12.17.6",
+      "notes": [
+        "Item fields are much simpler. Each one shows what it is now, and you tap it to change it.",
+        "How many: tap − or + to count, tap the word (like bags) to change it, and tap Low at to choose when it goes on your restock list.",
+        "Alerts read like a sentence: the day, the time, and how often. Tap any part to change it."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-17T22:49:42.213Z"
+  "published": "2026-12-18T00:21:35.465Z"
 }

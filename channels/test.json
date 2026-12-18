@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.9",
-  "page": "pages/2026.12.18.9.html",
-  "sha256": "7c335c767bd7d754f4d4386479f48ffebc38c25e0045cdb830940dbd577453ce",
+  "version": "2026.12.18.10",
+  "page": "pages/2026.12.18.10.html",
+  "sha256": "760d755ac9dfda475a172c4f7ed0f8dd86ffd683a6c974f78ce0683c13b8c6e6",
   "notes": [
-    "The start screen stays a moment longer, so AnyItem is fully ready when it fades."
+    "On phones the start screen also stays a moment longer, so nothing pops in behind it."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "iEIJr1x4Mm+DgyE7BytSW8cnol3gkDaZG2zWrgjC90n6OMpcQZPUHcGkO7z2KC2rF4JyrVff6Vo3zaEBAYhJCw==",
+  "sig": "OG3Z7TA1/UbO17T1E0zJ0wwgdrhW1foBv24DctgGgiemVgAkCVWXQUMRPe+Qbr6L0aynewlnLb5IZdsKRUpDCA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -159,8 +159,14 @@
       "notes": [
         "The start screen stays a moment longer, so AnyItem is fully ready when it fades."
       ]
+    },
+    {
+      "version": "2026.12.18.10",
+      "notes": [
+        "On phones the start screen also stays a moment longer, so nothing pops in behind it."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T07:00:25.753Z"
+  "published": "2026-12-18T13:32:03.372Z"
 }

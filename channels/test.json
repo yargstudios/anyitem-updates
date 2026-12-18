@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.8",
-  "page": "pages/2026.12.18.8.html",
-  "sha256": "9f322ae6073aa489b025f2b33a92c8f3295b966d07f80fbad120c2ae05cc2683",
+  "version": "2026.12.18.9",
+  "page": "pages/2026.12.18.9.html",
+  "sha256": "7c335c767bd7d754f4d4386479f48ffebc38c25e0045cdb830940dbd577453ce",
   "notes": [
-    "On a Mac, AnyItem opens on your colors with the logo in the middle, then fades in once it's ready."
+    "The start screen stays a moment longer, so AnyItem is fully ready when it fades."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "+ZywoReymWdOYBRQVjghK0a+BTk51AIe4tu/E1cavvaxTBvGsXVHJqMPruUYJtTLNPO/EJAHD0OfvCKgtdYBBw==",
+  "sig": "iEIJr1x4Mm+DgyE7BytSW8cnol3gkDaZG2zWrgjC90n6OMpcQZPUHcGkO7z2KC2rF4JyrVff6Vo3zaEBAYhJCw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -153,8 +153,14 @@
       "notes": [
         "On a Mac, AnyItem opens on your colors with the logo in the middle, then fades in once it's ready."
       ]
+    },
+    {
+      "version": "2026.12.18.9",
+      "notes": [
+        "The start screen stays a moment longer, so AnyItem is fully ready when it fades."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T06:49:33.295Z"
+  "published": "2026-12-18T07:00:25.753Z"
 }

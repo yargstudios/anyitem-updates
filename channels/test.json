@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.2",
-  "page": "pages/2026.12.18.2.html",
-  "sha256": "7571f6b92332a98ccaafb73626fc75737cf13c4673679558e2fa1e653942cb66",
+  "version": "2026.12.18.3",
+  "page": "pages/2026.12.18.3.html",
+  "sha256": "f087e8267bc425dbcf5520e23eba14644659e70c279aed58e404e5bc4c45dd5c",
   "notes": [
-    "The cart next to the restock number matches the other pictures."
+    "Total value shows $0.00 until you add prices, and the little pictures line up with the numbers."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "P+QI8fQOFkFlkaacHe/0M/alXWpNfBXN+pb9Lm8SidolsYSm68SUQu281w+1rWyVh85au6GGwsVPwcIuSHtXAg==",
+  "sig": "mLIFa2YIasm43y8D9fNpsTa0173SnPjKxkIJTA1/AktPbFu6QJI3/7XjBTKYPOpHdb3uGHjfRvDzsZki8Pn0CQ==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -117,8 +117,14 @@
       "notes": [
         "The cart next to the restock number matches the other pictures."
       ]
+    },
+    {
+      "version": "2026.12.18.3",
+      "notes": [
+        "Total value shows $0.00 until you add prices, and the little pictures line up with the numbers."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T05:12:39.870Z"
+  "published": "2026-12-18T05:21:02.818Z"
 }

@@ -1,227 +1,24 @@
 {
-  "version": "2026.12.19.6",
-  "page": "pages/2026.12.19.6.html",
-  "sha256": "0912c49a0518c21db585ea6f0f49ed1f7b2a46bac25e25e3a96db9a66d838919",
+  "version": "2026.12.19.7",
+  "page": "pages/2026.12.19.7.html",
+  "sha256": "2651de2fcefc01d818bab6cd2c374e9afe4328532d217e0fd8072ceb3bae0ad8",
   "notes": [
-    "The update notice now matches your color theme."
+    "Back up straight to Google Drive, and load a backup from there. Find it in Save / Load."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "mXo480181BeQie9qaZx5u50yCSIyJ7ClGcpF4ZbL8Ei8gy04JzNoOJ6XSOruWMSvcLsMvEhDBCFIvgw9RusyAQ==",
+  "sig": "pKaYoUbn/ulfTdQwN5ZvjHgo5DIdXCPT4ux3w6MQenlQylQu3j6p0IDqDghCLRtup8zBQg3wSlQufIkxx2x5Dg==",
   "history": [
     {
-      "version": "2026.12.13.1",
+      "version": "2026.12.19.7",
       "notes": [
-        "Settings: removed the \"Always find items offline\" option."
-      ]
-    },
-    {
-      "version": "2026.12.13.2",
-      "notes": [
-        "Documents: tidier warranty and manual names."
-      ]
-    },
-    {
-      "version": "2026.12.16.7",
-      "notes": [
-        "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it.",
-        "Documents has a tool bar: Search, Select, Edit, Sort, Zoom, and Add to bring in PDFs and photos.",
-        "Select several documents and move them to a folder at once, or drag them there together.",
-        "Documents has folders. Drag documents onto one, and up and down inside it to put them in your own order. On a phone, hold a document, then drag.",
-        "Documents shows each PDF's first page, so you can tell them apart at a glance.",
-        "In Shop, drag a category's name to move the whole category, or use its menu's Move up and Move down.",
-        "Add several at once opens a page with a box you can click or drop photos and PDFs on. It stays open if you visit another page and come back.",
-        "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time. Photos keep the names you gave them.",
-        "Add an item now opens on top of where you are, and clicking outside it takes you back there."
-      ]
-    },
-    {
-      "version": "2026.12.16.8",
-      "notes": [
-        "Automatic changes are simpler: each one reads like a sentence, like Take away 1 bag every 2 weeks at 8:00 AM. Tap any part to change it."
-      ]
-    },
-    {
-      "version": "2026.12.17.1",
-      "notes": [
-        "Automatic changes: their menus no longer slip under the top bar when you've scrolled down."
-      ]
-    },
-    {
-      "version": "2026.12.17.2",
-      "notes": [
-        "Boxes and the restock list are one solid color in every theme, instead of changing across the window."
-      ]
-    },
-    {
-      "version": "2026.12.17.3",
-      "notes": [
-        "Night and Black: boxes are a little brighter, and so are the categories inside a box, so they stand out from the window behind them."
-      ]
-    },
-    {
-      "version": "2026.12.17.4",
-      "notes": [
-        "Night and Black: the inside of a box's window is a little brighter."
-      ]
-    },
-    {
-      "version": "2026.12.17.5",
-      "notes": [
-        "Sheets and back arrows are one solid color in every theme too, matching the boxes."
-      ]
-    },
-    {
-      "version": "2026.12.17.6",
-      "notes": [
-        "Item fields are much simpler. Each one shows what it is now, and you tap it to change it.",
-        "How many: tap − or + to count, tap the word (like bags) to change it, and tap Low at to choose when it goes on your restock list.",
-        "Alerts read like a sentence: the day, the time, and how often. Tap any part to change it."
-      ]
-    },
-    {
-      "version": "2026.12.17.7",
-      "notes": [
-        "The Item fields window is wider, with three fields across, and no scroll bar flashing when you close it."
-      ]
-    },
-    {
-      "version": "2026.12.17.8",
-      "notes": [
-        "Each page title has a small drawing beside it that moves once when you open the page."
-      ]
-    },
-    {
-      "version": "2026.12.17.9",
-      "notes": [
-        "The drawing beside a page title no longer starts over when you move the mouse around it."
-      ]
-    },
-    {
-      "version": "2026.12.17.10",
-      "notes": [
-        "The numbers at the top (boxes, items, total value, to restock) each have a small picture next to them."
-      ]
-    },
-    {
-      "version": "2026.12.18.1",
-      "notes": [
-        "The little pictures by the titles and numbers now match your color theme."
-      ]
-    },
-    {
-      "version": "2026.12.18.2",
-      "notes": [
-        "The cart next to the restock number matches the other pictures."
-      ]
-    },
-    {
-      "version": "2026.12.18.3",
-      "notes": [
-        "Total value shows $0.00 until you add prices, and the little pictures line up with the numbers."
-      ]
-    },
-    {
-      "version": "2026.12.18.4",
-      "notes": [
-        "The little pictures in Morning and Evening now all share the same colors."
-      ]
-    },
-    {
-      "version": "2026.12.18.5",
-      "notes": [
-        "Pointing at the restock number shades the whole cell, right up to the rounded edge."
-      ]
-    },
-    {
-      "version": "2026.12.18.6",
-      "notes": [
-        "The restock number at the top is just a number now. Open the restock list from the sidebar."
-      ]
-    },
-    {
-      "version": "2026.12.18.7",
-      "notes": [
-        "The little pictures by the numbers at the top stay when the window is smaller."
-      ]
-    },
-    {
-      "version": "2026.12.18.8",
-      "notes": [
-        "On a Mac, AnyItem opens on your colors with the logo in the middle, then fades in once it's ready."
-      ]
-    },
-    {
-      "version": "2026.12.18.9",
-      "notes": [
-        "The start screen stays a moment longer, so AnyItem is fully ready when it fades."
-      ]
-    },
-    {
-      "version": "2026.12.18.10",
-      "notes": [
-        "On phones the start screen also stays a moment longer, so nothing pops in behind it."
-      ]
-    },
-    {
-      "version": "2026.12.18.11",
-      "notes": [
-        "Settings has a cleaner look: every section uses the same tidy rows, with on/off switches and much less text."
-      ]
-    },
-    {
-      "version": "2026.12.18.12",
-      "notes": [
-        "Settings uses regular checkboxes again, like the rest of AnyItem."
-      ]
-    },
-    {
-      "version": "2026.12.18.13",
-      "notes": [
-        "The license key box in Settings matches the other boxes."
-      ]
-    },
-    {
-      "version": "2026.12.19.1",
-      "notes": [
-        "Picking another time for an alert opens AnyItem's own time picker.",
-        "An item's alert can go off when it gets low, or when it's down to a number you pick, instead of on a day."
-      ]
-    },
-    {
-      "version": "2026.12.19.2",
-      "notes": [
-        "Settings has a Notifications section: choose where alerts show up and which kinds you hear about."
-      ]
-    },
-    {
-      "version": "2026.12.19.3",
-      "notes": [
-        "Settings › Camera shows a live picture, so you can try your camera."
-      ]
-    },
-    {
-      "version": "2026.12.19.4",
-      "notes": [
-        "Press ⌘, to open Settings, like any Mac app."
-      ]
-    },
-    {
-      "version": "2026.12.19.5",
-      "notes": [
-        "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs."
-      ]
-    },
-    {
-      "version": "2026.12.19.6",
-      "notes": [
-        "The update notice now matches your color theme."
+        "Back up straight to Google Drive, and load a backup from there. Find it in Save / Load."
       ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T19:50:32.562Z"
+  "published": "2026-12-19T23:15:41.699Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.12",
-  "page": "pages/2026.12.18.12.html",
-  "sha256": "84b9bcfe58b659a5b2eaa6b947325276673bd08ddfd2bd730c4c84609fa9c68c",
+  "version": "2026.12.18.13",
+  "page": "pages/2026.12.18.13.html",
+  "sha256": "24f4a88357747128c802268a6a51c6f6b89cb447309f0b3268f3eed0db21216e",
   "notes": [
-    "Settings uses regular checkboxes again, like the rest of AnyItem."
+    "The license key box in Settings matches the other boxes."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ppyhNOgJhUaBXM3XWT7Ag1uiyettKxgjPF9IJbbKORd3fYO8D/k+gA9DwSsiTssMzZxHMmOT3ZAnRi8nquy9Cw==",
+  "sig": "UAZ61PP0Er/YUj+cPIy7a5vpN+STMZo/M2crjQAgGQ8XvgDAKcJjj265Xgl0ArGk/hLFgLt1YQi5vRJR0EsvBA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -177,8 +177,14 @@
       "notes": [
         "Settings uses regular checkboxes again, like the rest of AnyItem."
       ]
+    },
+    {
+      "version": "2026.12.18.13",
+      "notes": [
+        "The license key box in Settings matches the other boxes."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T03:19:26.598Z"
+  "published": "2026-12-19T03:40:51.851Z"
 }

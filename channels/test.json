@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.10",
-  "page": "pages/2026.12.18.10.html",
-  "sha256": "760d755ac9dfda475a172c4f7ed0f8dd86ffd683a6c974f78ce0683c13b8c6e6",
+  "version": "2026.12.18.11",
+  "page": "pages/2026.12.18.11.html",
+  "sha256": "72d2af5aca07a518821130a3db09e1bf2c47d21761477e9e256ee63ae46d1d75",
   "notes": [
-    "On phones the start screen also stays a moment longer, so nothing pops in behind it."
+    "Settings has a cleaner look: every section uses the same tidy rows, with on/off switches and much less text."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "OG3Z7TA1/UbO17T1E0zJ0wwgdrhW1foBv24DctgGgiemVgAkCVWXQUMRPe+Qbr6L0aynewlnLb5IZdsKRUpDCA==",
+  "sig": "TZqH89rufoymNLSH9MzwMVkyXYpgU8WVrEEz3J8jVdvRc4kwf89cxyr8ogzqv76lejvJlrfsIxl/kcj0kEFeCw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -165,8 +165,14 @@
       "notes": [
         "On phones the start screen also stays a moment longer, so nothing pops in behind it."
       ]
+    },
+    {
+      "version": "2026.12.18.11",
+      "notes": [
+        "Settings has a cleaner look: every section uses the same tidy rows, with on/off switches and much less text."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-18T13:32:03.372Z"
+  "published": "2026-12-19T03:09:31.481Z"
 }

@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.19.1",
-  "page": "pages/2026.12.19.1.html",
-  "sha256": "a2403c41ac9dfd52c2f59a19d209c9e73031d7ec030140cd07047e2f018a6096",
+  "version": "2026.12.19.2",
+  "page": "pages/2026.12.19.2.html",
+  "sha256": "2c727da833a8d3f8e1be3c5466c26d42b50c580704accdc38ad1c43bf1b83ef2",
   "notes": [
-    "Picking another time for an alert opens AnyItem's own time picker.",
-    "An item's alert can go off when it gets low, or when it's down to a number you pick, instead of on a day."
+    "Settings has a Notifications section: choose where alerts show up and which kinds you hear about."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "pagEctRCnmuKqJcsyxqlvrVyO14LKWAzN0T4VYOYgZD6tmbXil+tGc4fnq7HBnhP8WNSGlw9Sk5qH9x1VziGCg==",
+  "sig": "HE7tbz4EnqPvukQv1hytgk9x7j237B0j/dtaN/QiyiD+U0G8S70cv7hHIEQGuHyFU1xIl0vGFvk5xBK6vtGvAg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -191,8 +190,14 @@
         "Picking another time for an alert opens AnyItem's own time picker.",
         "An item's alert can go off when it gets low, or when it's down to a number you pick, instead of on a day."
       ]
+    },
+    {
+      "version": "2026.12.19.2",
+      "notes": [
+        "Settings has a Notifications section: choose where alerts show up and which kinds you hear about."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T05:56:32.196Z"
+  "published": "2026-12-19T06:12:41.729Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.3",
-  "page": "pages/2026.12.19.3.html",
-  "sha256": "c3f7199805424f555d1c15252e82653440ffa53a2ef16e6060d5a705bd14e3c7",
+  "version": "2026.12.19.4",
+  "page": "pages/2026.12.19.4.html",
+  "sha256": "82f2a8d97ae27a8f95ab1d8f29b8551fedcf0a70e235757ad24c5db7b7196726",
   "notes": [
-    "Settings › Camera shows a live picture, so you can try your camera."
+    "Press ⌘, to open Settings, like any Mac app."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "VZOq3B/WOWog1bxRJERTegoB9eD4jk4tmbLGP31CnAeXd5MmE9D/gyptljFLOzF20xz88Pg5qkLvFlz+5G6PCA==",
+  "sig": "A8xFiDfhpHwVDDW7MOwSqT5yetg/gfHOeN69LtDZL9j6C/PC6ZjBED9DLAIy3aKE2EEog/yFhRhre9IEE1BQBA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -202,8 +202,14 @@
       "notes": [
         "Settings › Camera shows a live picture, so you can try your camera."
       ]
+    },
+    {
+      "version": "2026.12.19.4",
+      "notes": [
+        "Press ⌘, to open Settings, like any Mac app."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T06:35:26.766Z"
+  "published": "2026-12-19T19:13:00.969Z"
 }

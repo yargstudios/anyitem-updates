@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.5",
-  "page": "pages/2026.12.19.5.html",
-  "sha256": "d1f0d143e056d9b3bbf214b3320068eaf1d586b54299b1366f2c129244000010",
+  "version": "2026.12.19.6",
+  "page": "pages/2026.12.19.6.html",
+  "sha256": "0912c49a0518c21db585ea6f0f49ed1f7b2a46bac25e25e3a96db9a66d838919",
   "notes": [
-    "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs."
+    "The update notice now matches your color theme."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "bl2j5OzYPMupEQbtj8o1ORsemWGEue1J1bASm72dpo69HJX5/YDezIdVK5xOGFVsY+52VLJvFrTXT8iyv6/0Ag==",
+  "sig": "mXo480181BeQie9qaZx5u50yCSIyJ7ClGcpF4ZbL8Ei8gy04JzNoOJ6XSOruWMSvcLsMvEhDBCFIvgw9RusyAQ==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -214,8 +214,14 @@
       "notes": [
         "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs."
       ]
+    },
+    {
+      "version": "2026.12.19.6",
+      "notes": [
+        "The update notice now matches your color theme."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T19:20:49.195Z"
+  "published": "2026-12-19T19:50:32.562Z"
 }

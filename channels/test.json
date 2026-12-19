@@ -1,24 +1,30 @@
 {
-  "version": "2026.12.19.7",
-  "page": "pages/2026.12.19.7.html",
-  "sha256": "2651de2fcefc01d818bab6cd2c374e9afe4328532d217e0fd8072ceb3bae0ad8",
+  "version": "2026.12.19.8",
+  "page": "pages/2026.12.19.8.html",
+  "sha256": "5650bc88fd2f847da924cf8613569ea1b528dff5d7165ce9b5ccd53f166f4443",
   "notes": [
-    "Back up straight to Google Drive, and load a backup from there. Find it in Save / Load."
+    "Back up and Load a backup now ask where: this Mac, iCloud Drive, Google Drive or Dropbox."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "pKaYoUbn/ulfTdQwN5ZvjHgo5DIdXCPT4ux3w6MQenlQylQu3j6p0IDqDghCLRtup8zBQg3wSlQufIkxx2x5Dg==",
+  "sig": "PcsLzr7j19Gngo/dfHJwR3c1fcZnzYFp6ZWdnOPmWF/lKeyoNsoVA+whGfKZYv68mzZo1nSRFv4oATW0RN2QDQ==",
   "history": [
     {
       "version": "2026.12.19.7",
       "notes": [
         "Back up straight to Google Drive, and load a backup from there. Find it in Save / Load."
       ]
+    },
+    {
+      "version": "2026.12.19.8",
+      "notes": [
+        "Back up and Load a backup now ask where: this Mac, iCloud Drive, Google Drive or Dropbox."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T23:15:41.699Z"
+  "published": "2026-12-19T23:32:24.200Z"
 }

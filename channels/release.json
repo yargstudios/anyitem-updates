@@ -1,19 +1,26 @@
 {
-  "version": "2026.12.12.2",
-  "page": "pages/2026.12.12.2.html",
-  "sha256": "4196321f0690281e9c473eef188f614acef130986832be6b04b59875c1104d6c",
+  "version": "2026.12.19.6",
+  "page": "pages/2026.12.19.6.html",
+  "sha256": "0912c49a0518c21db585ea6f0f49ed1f7b2a46bac25e25e3a96db9a66d838919",
   "notes": [
-    "Tabs: work on several places at once in one window (⌘T for a new tab).",
-    "Command = and Command - make the tiles bigger or smaller; Command 0 goes back to the standard size.",
-    "Several items from one photo: a new item finder picks out and crops each item. Online, Google Lens names them; offline, you type the names.",
-    "Fixes for the store window, the sidebar button and the scroll bar in Shop."
+    "Documents has folders, a tool bar, and a preview of each PDF's first page. Select several to move them at once.",
+    "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time.",
+    "Item fields and alerts are much simpler: each one reads like a sentence, and you tap any part to change it.",
+    "Alerts can go off when an item gets low, or when it's down to a number you pick.",
+    "Automatic changes read like a sentence too, like Take away 1 bag every 2 weeks at 8:00 AM.",
+    "Settings has a cleaner look, a Notifications section, and a live camera preview. Press ⌘, to open it.",
+    "The numbers at the top and each page title have small pictures that match your color theme.",
+    "Boxes, sheets and the restock list are one solid color in every theme, a little brighter in Night and Black.",
+    "AnyItem opens on your colors with the logo in the middle, then fades in once it's ready.",
+    "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs.",
+    "Plus many smaller fixes."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "P+wL0fnx1Ri0jq+1fElX3tnqlvoOEby3wxCgW3w5gsaoO9deaTh9zo++y2KZa7lRm2Bg7z9nXnnhgreLERZlCg==",
+  "sig": "WDR7WBvCqG+hfeURQVNMDeASg95loqHXwq1czOTlNl+NZKHYel/PSu6FIX40LCqNRaec4zySX6MrNs/pSH9WAg==",
   "channel": "release",
-  "published": "2026-12-12T17:10:09.817Z"
+  "published": "2026-12-19T22:16:40.793Z"
 }

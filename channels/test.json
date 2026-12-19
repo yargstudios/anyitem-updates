@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.18.13",
-  "page": "pages/2026.12.18.13.html",
-  "sha256": "24f4a88357747128c802268a6a51c6f6b89cb447309f0b3268f3eed0db21216e",
+  "version": "2026.12.19.1",
+  "page": "pages/2026.12.19.1.html",
+  "sha256": "a2403c41ac9dfd52c2f59a19d209c9e73031d7ec030140cd07047e2f018a6096",
   "notes": [
-    "The license key box in Settings matches the other boxes."
+    "Picking another time for an alert opens AnyItem's own time picker.",
+    "An item's alert can go off when it gets low, or when it's down to a number you pick, instead of on a day."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "UAZ61PP0Er/YUj+cPIy7a5vpN+STMZo/M2crjQAgGQ8XvgDAKcJjj265Xgl0ArGk/hLFgLt1YQi5vRJR0EsvBA==",
+  "sig": "pagEctRCnmuKqJcsyxqlvrVyO14LKWAzN0T4VYOYgZD6tmbXil+tGc4fnq7HBnhP8WNSGlw9Sk5qH9x1VziGCg==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -183,8 +184,15 @@
       "notes": [
         "The license key box in Settings matches the other boxes."
       ]
+    },
+    {
+      "version": "2026.12.19.1",
+      "notes": [
+        "Picking another time for an alert opens AnyItem's own time picker.",
+        "An item's alert can go off when it gets low, or when it's down to a number you pick, instead of on a day."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T03:40:51.851Z"
+  "published": "2026-12-19T05:56:32.196Z"
 }

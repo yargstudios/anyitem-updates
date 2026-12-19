@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.4",
-  "page": "pages/2026.12.19.4.html",
-  "sha256": "82f2a8d97ae27a8f95ab1d8f29b8551fedcf0a70e235757ad24c5db7b7196726",
+  "version": "2026.12.19.5",
+  "page": "pages/2026.12.19.5.html",
+  "sha256": "d1f0d143e056d9b3bbf214b3320068eaf1d586b54299b1366f2c129244000010",
   "notes": [
-    "Press ⌘, to open Settings, like any Mac app."
+    "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "A8xFiDfhpHwVDDW7MOwSqT5yetg/gfHOeN69LtDZL9j6C/PC6ZjBED9DLAIy3aKE2EEog/yFhRhre9IEE1BQBA==",
+  "sig": "bl2j5OzYPMupEQbtj8o1ORsemWGEue1J1bASm72dpo69HJX5/YDezIdVK5xOGFVsY+52VLJvFrTXT8iyv6/0Ag==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -208,8 +208,14 @@
       "notes": [
         "Press ⌘, to open Settings, like any Mac app."
       ]
+    },
+    {
+      "version": "2026.12.19.5",
+      "notes": [
+        "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T19:13:00.969Z"
+  "published": "2026-12-19T19:20:49.195Z"
 }

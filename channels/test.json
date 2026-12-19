@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.8",
-  "page": "pages/2026.12.19.8.html",
-  "sha256": "5650bc88fd2f847da924cf8613569ea1b528dff5d7165ce9b5ccd53f166f4443",
+  "version": "2026.12.19.9",
+  "page": "pages/2026.12.19.9.html",
+  "sha256": "b5713dbc2ed2b27b970a8ef492d0a2ded15a61503c3544a4ed1c0caec8365e3a",
   "notes": [
-    "Back up and Load a backup now ask where: this Mac, iCloud Drive, Google Drive or Dropbox."
+    "Loading from Google Drive or Dropbox: a backup you put there yourself can be picked from your files."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "PcsLzr7j19Gngo/dfHJwR3c1fcZnzYFp6ZWdnOPmWF/lKeyoNsoVA+whGfKZYv68mzZo1nSRFv4oATW0RN2QDQ==",
+  "sig": "VvaaQ1UOl+FKGR/UaeKIA3aLR3KSZ4/FuZty5tXjtsTiwHuOw2+pL9tuDwpCSVve1P2yYShIcnQvtNkerdwQDA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -23,8 +23,14 @@
       "notes": [
         "Back up and Load a backup now ask where: this Mac, iCloud Drive, Google Drive or Dropbox."
       ]
+    },
+    {
+      "version": "2026.12.19.9",
+      "notes": [
+        "Loading from Google Drive or Dropbox: a backup you put there yourself can be picked from your files."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T23:32:24.200Z"
+  "published": "2026-12-19T23:52:07.362Z"
 }

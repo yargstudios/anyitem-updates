@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.18.11",
-  "page": "pages/2026.12.18.11.html",
-  "sha256": "72d2af5aca07a518821130a3db09e1bf2c47d21761477e9e256ee63ae46d1d75",
+  "version": "2026.12.18.12",
+  "page": "pages/2026.12.18.12.html",
+  "sha256": "84b9bcfe58b659a5b2eaa6b947325276673bd08ddfd2bd730c4c84609fa9c68c",
   "notes": [
-    "Settings has a cleaner look: every section uses the same tidy rows, with on/off switches and much less text."
+    "Settings uses regular checkboxes again, like the rest of AnyItem."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "TZqH89rufoymNLSH9MzwMVkyXYpgU8WVrEEz3J8jVdvRc4kwf89cxyr8ogzqv76lejvJlrfsIxl/kcj0kEFeCw==",
+  "sig": "ppyhNOgJhUaBXM3XWT7Ag1uiyettKxgjPF9IJbbKORd3fYO8D/k+gA9DwSsiTssMzZxHMmOT3ZAnRi8nquy9Cw==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -171,8 +171,14 @@
       "notes": [
         "Settings has a cleaner look: every section uses the same tidy rows, with on/off switches and much less text."
       ]
+    },
+    {
+      "version": "2026.12.18.12",
+      "notes": [
+        "Settings uses regular checkboxes again, like the rest of AnyItem."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T03:09:31.481Z"
+  "published": "2026-12-19T03:19:26.598Z"
 }

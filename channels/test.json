@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.2",
-  "page": "pages/2026.12.19.2.html",
-  "sha256": "2c727da833a8d3f8e1be3c5466c26d42b50c580704accdc38ad1c43bf1b83ef2",
+  "version": "2026.12.19.3",
+  "page": "pages/2026.12.19.3.html",
+  "sha256": "c3f7199805424f555d1c15252e82653440ffa53a2ef16e6060d5a705bd14e3c7",
   "notes": [
-    "Settings has a Notifications section: choose where alerts show up and which kinds you hear about."
+    "Settings › Camera shows a live picture, so you can try your camera."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "HE7tbz4EnqPvukQv1hytgk9x7j237B0j/dtaN/QiyiD+U0G8S70cv7hHIEQGuHyFU1xIl0vGFvk5xBK6vtGvAg==",
+  "sig": "VZOq3B/WOWog1bxRJERTegoB9eD4jk4tmbLGP31CnAeXd5MmE9D/gyptljFLOzF20xz88Pg5qkLvFlz+5G6PCA==",
   "history": [
     {
       "version": "2026.12.13.1",
@@ -196,8 +196,14 @@
       "notes": [
         "Settings has a Notifications section: choose where alerts show up and which kinds you hear about."
       ]
+    },
+    {
+      "version": "2026.12.19.3",
+      "notes": [
+        "Settings › Camera shows a live picture, so you can try your camera."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T06:12:41.729Z"
+  "published": "2026-12-19T06:35:26.766Z"
 }

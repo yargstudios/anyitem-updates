@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.10",
-  "page": "pages/2026.12.19.10.html",
-  "sha256": "61feadd9f125719d096f3b16bb6a921b794524346628487d33edae64eee73bc6",
+  "version": "2026.12.19.11",
+  "page": "pages/2026.12.19.11.html",
+  "sha256": "5988d2f92584d64da08c1aa0e6bc49c8fcc54c54e1d6dc85c405c048455fa6a3",
   "notes": [
-    "On a Mac, the Scan window and its camera view are wider."
+    "In the backup windows, the choice you point at lights up in your theme's color."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "kYU9sA8/V+jPho8rlGBXbY4oNrB1ymKvSzUzlLqyOToZSgeZXkC5mQSsk5UUKZgdbU79M54AMwRBr6n1CS2gBg==",
+  "sig": "4umioYJh8YS1fjaxRzuGX3OV2db0CgJ2VsVhcho5YI2aMooT1wF3Rc1Wa2e5YiBhX8TTtJsT+pTjHubfqI9TCQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -35,8 +35,14 @@
       "notes": [
         "On a Mac, the Scan window and its camera view are wider."
       ]
+    },
+    {
+      "version": "2026.12.19.11",
+      "notes": [
+        "In the backup windows, the choice you point at lights up in your theme's color."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T00:05:49.739Z"
+  "published": "2026-12-20T00:41:49.440Z"
 }

@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.19.16",
-  "page": "pages/2026.12.19.16.html",
-  "sha256": "a3bdfff64976b62edcb36cacd8fefa703bd0bf9611f2e54c6130ea2c844b5f65",
+  "version": "2026.12.20.1",
+  "page": "pages/2026.12.20.1.html",
+  "sha256": "5180b75c3e84141691be41f336cb9b7cb3a2db879789f060b48da0d08273039b",
   "notes": [
-    "On phones, the logo now stays on the start screen until AnyItem is ready.",
-    "On phones, a photo in full view no longer covers the + Add button."
+    "Photos and PDFs you add from your files keep their file names. Turn on Name them automatically to have them named for you."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ET2zcYor5eFOOBo2oAUWJVFeXyZEq4E4XIDheytK2hT4Z3Q6r12QVCJNh5YUcyG7O94honOmVA49alDUp2p/BQ==",
+  "sig": "JgQB1L3B2QpyILjvGzk8wN7bYNZr+ohgTnIkWIIuA7fsKZ6MEF4DiyAu0QV1+jAizdWsR3bZdfN+GPWFgkz3DA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -74,8 +73,14 @@
         "On phones, the logo now stays on the start screen until AnyItem is ready.",
         "On phones, a photo in full view no longer covers the + Add button."
       ]
+    },
+    {
+      "version": "2026.12.20.1",
+      "notes": [
+        "Photos and PDFs you add from your files keep their file names. Turn on Name them automatically to have them named for you."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T04:23:21.508Z"
+  "published": "2026-12-20T05:36:20.532Z"
 }

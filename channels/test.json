@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.9",
-  "page": "pages/2026.12.19.9.html",
-  "sha256": "b5713dbc2ed2b27b970a8ef492d0a2ded15a61503c3544a4ed1c0caec8365e3a",
+  "version": "2026.12.19.10",
+  "page": "pages/2026.12.19.10.html",
+  "sha256": "61feadd9f125719d096f3b16bb6a921b794524346628487d33edae64eee73bc6",
   "notes": [
-    "Loading from Google Drive or Dropbox: a backup you put there yourself can be picked from your files."
+    "On a Mac, the Scan window and its camera view are wider."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "VvaaQ1UOl+FKGR/UaeKIA3aLR3KSZ4/FuZty5tXjtsTiwHuOw2+pL9tuDwpCSVve1P2yYShIcnQvtNkerdwQDA==",
+  "sig": "kYU9sA8/V+jPho8rlGBXbY4oNrB1ymKvSzUzlLqyOToZSgeZXkC5mQSsk5UUKZgdbU79M54AMwRBr6n1CS2gBg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -29,8 +29,14 @@
       "notes": [
         "Loading from Google Drive or Dropbox: a backup you put there yourself can be picked from your files."
       ]
+    },
+    {
+      "version": "2026.12.19.10",
+      "notes": [
+        "On a Mac, the Scan window and its camera view are wider."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-19T23:52:07.362Z"
+  "published": "2026-12-20T00:05:49.739Z"
 }

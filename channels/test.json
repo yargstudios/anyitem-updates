@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.19.11",
-  "page": "pages/2026.12.19.11.html",
-  "sha256": "5988d2f92584d64da08c1aa0e6bc49c8fcc54c54e1d6dc85c405c048455fa6a3",
+  "version": "2026.12.19.12",
+  "page": "pages/2026.12.19.12.html",
+  "sha256": "bf8ca3becbe64ebe84b3d21876863047475c97af910ce8f3b5182187ce215a0f",
   "notes": [
-    "In the backup windows, the choice you point at lights up in your theme's color."
+    "Recently changed no longer shows the + Add button.",
+    "In the backup windows, each choice's name is easy to read again, in every color theme."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "4umioYJh8YS1fjaxRzuGX3OV2db0CgJ2VsVhcho5YI2aMooT1wF3Rc1Wa2e5YiBhX8TTtJsT+pTjHubfqI9TCQ==",
+  "sig": "LIhZDATAithdAyYw7cjWOhKWQBibrgRw33oOa9yQPCgzKVC0NgnCz/bswh7besJ+jtByY0zk+jg420PgCxEGAA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -41,8 +42,15 @@
       "notes": [
         "In the backup windows, the choice you point at lights up in your theme's color."
       ]
+    },
+    {
+      "version": "2026.12.19.12",
+      "notes": [
+        "Recently changed no longer shows the + Add button.",
+        "In the backup windows, each choice's name is easy to read again, in every color theme."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T00:41:49.440Z"
+  "published": "2026-12-20T00:51:51.782Z"
 }

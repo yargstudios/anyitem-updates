@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.1",
-  "page": "pages/2026.12.20.1.html",
-  "sha256": "5180b75c3e84141691be41f336cb9b7cb3a2db879789f060b48da0d08273039b",
+  "version": "2026.12.20.2",
+  "page": "pages/2026.12.20.2.html",
+  "sha256": "a441b3dc83bb82b4f04ff142d013c9303d6fb7d2e8042b4a8dc5eaa72a70789e",
   "notes": [
-    "Photos and PDFs you add from your files keep their file names. Turn on Name them automatically to have them named for you."
+    "Pick several items with Select, then Add alert or Automate to give them all the same alert or automatic change."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "JgQB1L3B2QpyILjvGzk8wN7bYNZr+ohgTnIkWIIuA7fsKZ6MEF4DiyAu0QV1+jAizdWsR3bZdfN+GPWFgkz3DA==",
+  "sig": "qtx/DVWo4fCHJKZ4H35dK4aJU7HkciEbQlhswA8hy7XN+WeQUdf+boQAZCbHzlmOnZjp4QnKq8YiCFy/19j7Bw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -79,8 +79,14 @@
       "notes": [
         "Photos and PDFs you add from your files keep their file names. Turn on Name them automatically to have them named for you."
       ]
+    },
+    {
+      "version": "2026.12.20.2",
+      "notes": [
+        "Pick several items with Select, then Add alert or Automate to give them all the same alert or automatic change."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T05:36:20.532Z"
+  "published": "2026-12-20T05:48:50.591Z"
 }

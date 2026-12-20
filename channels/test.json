@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.2",
-  "page": "pages/2026.12.20.2.html",
-  "sha256": "a441b3dc83bb82b4f04ff142d013c9303d6fb7d2e8042b4a8dc5eaa72a70789e",
+  "version": "2026.12.20.3",
+  "page": "pages/2026.12.20.3.html",
+  "sha256": "8f68184ead92f95bc4dbc9c85a9d4168f0714c0e381fff3b00373bec5346902f",
   "notes": [
-    "Pick several items with Select, then Add alert or Automate to give them all the same alert or automatic change."
+    "On phones, saved PDFs open in your phone's PDF viewer."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "qtx/DVWo4fCHJKZ4H35dK4aJU7HkciEbQlhswA8hy7XN+WeQUdf+boQAZCbHzlmOnZjp4QnKq8YiCFy/19j7Bw==",
+  "sig": "Isuef1IWD+2TxZB8j93U8Ts9SJxhFAhNFDabSZoGamN358t8u6L/0ixlSZtgD5Der2zz8K4MVqE+pSCSwpTUCQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -85,8 +85,14 @@
       "notes": [
         "Pick several items with Select, then Add alert or Automate to give them all the same alert or automatic change."
       ]
+    },
+    {
+      "version": "2026.12.20.3",
+      "notes": [
+        "On phones, saved PDFs open in your phone's PDF viewer."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T05:48:50.591Z"
+  "published": "2026-12-20T06:00:25.983Z"
 }

@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.19.15",
-  "page": "pages/2026.12.19.15.html",
-  "sha256": "3d56804c397caba1aed86a83389f2a384d9b53c5dabd0685a35db5615eca72e6",
+  "version": "2026.12.19.16",
+  "page": "pages/2026.12.19.16.html",
+  "sha256": "a3bdfff64976b62edcb36cacd8fefa703bd0bf9611f2e54c6130ea2c844b5f65",
   "notes": [
-    "Renaming a box from its tile now only happens when you tap the name itself. Tapping beside it opens the box."
+    "On phones, the logo now stays on the start screen until AnyItem is ready.",
+    "On phones, a photo in full view no longer covers the + Add button."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "1NL5mQgpvaSl55RxaiZ4ftMVOOlR2/UR20zEJedLJjlxeS+nXSo9xxq4QiDq2sCZS/EtrRbmODmRCxP+wAL6DA==",
+  "sig": "ET2zcYor5eFOOBo2oAUWJVFeXyZEq4E4XIDheytK2hT4Z3Q6r12QVCJNh5YUcyG7O94honOmVA49alDUp2p/BQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -66,8 +67,15 @@
       "notes": [
         "Renaming a box from its tile now only happens when you tap the name itself. Tapping beside it opens the box."
       ]
+    },
+    {
+      "version": "2026.12.19.16",
+      "notes": [
+        "On phones, the logo now stays on the start screen until AnyItem is ready.",
+        "On phones, a photo in full view no longer covers the + Add button."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T01:34:44.483Z"
+  "published": "2026-12-20T04:23:21.508Z"
 }

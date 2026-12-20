@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.19.12",
-  "page": "pages/2026.12.19.12.html",
-  "sha256": "bf8ca3becbe64ebe84b3d21876863047475c97af910ce8f3b5182187ce215a0f",
+  "version": "2026.12.19.13",
+  "page": "pages/2026.12.19.13.html",
+  "sha256": "448c83004555d1de1853906e291532489222da24460773840325c95a1fa2750b",
   "notes": [
-    "Recently changed no longer shows the + Add button.",
-    "In the backup windows, each choice's name is easy to read again, in every color theme."
+    "Open an item's photo big, then use the arrows (or swipe) to go through the other items in the same box by their photos."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "LIhZDATAithdAyYw7cjWOhKWQBibrgRw33oOa9yQPCgzKVC0NgnCz/bswh7besJ+jtByY0zk+jg420PgCxEGAA==",
+  "sig": "e5WnGMeVLag7l5VvnYN74NZXsPaGzHbNKs+kyzmnhTxsLQWxteHCTfPYn7VIX7vFO+dgwG8w9fX6dIa8tJc9BA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -49,8 +48,14 @@
         "Recently changed no longer shows the + Add button.",
         "In the backup windows, each choice's name is easy to read again, in every color theme."
       ]
+    },
+    {
+      "version": "2026.12.19.13",
+      "notes": [
+        "Open an item's photo big, then use the arrows (or swipe) to go through the other items in the same box by their photos."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T00:51:51.782Z"
+  "published": "2026-12-20T01:07:12.105Z"
 }

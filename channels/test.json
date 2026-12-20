@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.13",
-  "page": "pages/2026.12.19.13.html",
-  "sha256": "448c83004555d1de1853906e291532489222da24460773840325c95a1fa2750b",
+  "version": "2026.12.19.14",
+  "page": "pages/2026.12.19.14.html",
+  "sha256": "0115180d1e728bb14a7bd6277fb9916b63b400158a88165f24d42a0c731a330a",
   "notes": [
-    "Open an item's photo big, then use the arrows (or swipe) to go through the other items in the same box by their photos."
+    "Cleaner arrows everywhere: in the big photo view, the date picker and the place picker."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "e5WnGMeVLag7l5VvnYN74NZXsPaGzHbNKs+kyzmnhTxsLQWxteHCTfPYn7VIX7vFO+dgwG8w9fX6dIa8tJc9BA==",
+  "sig": "1V+vzHUYDLIs20WMia9Q6Sla4D/8WKkWMcNd2N2EytN1qxix6uUpWLhf3CTDQgMOpigcBc19lOyEBS/UDcsVAA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -54,8 +54,14 @@
       "notes": [
         "Open an item's photo big, then use the arrows (or swipe) to go through the other items in the same box by their photos."
       ]
+    },
+    {
+      "version": "2026.12.19.14",
+      "notes": [
+        "Cleaner arrows everywhere: in the big photo view, the date picker and the place picker."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T01:07:12.105Z"
+  "published": "2026-12-20T01:24:34.177Z"
 }

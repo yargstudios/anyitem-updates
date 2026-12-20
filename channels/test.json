@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.19.14",
-  "page": "pages/2026.12.19.14.html",
-  "sha256": "0115180d1e728bb14a7bd6277fb9916b63b400158a88165f24d42a0c731a330a",
+  "version": "2026.12.19.15",
+  "page": "pages/2026.12.19.15.html",
+  "sha256": "3d56804c397caba1aed86a83389f2a384d9b53c5dabd0685a35db5615eca72e6",
   "notes": [
-    "Cleaner arrows everywhere: in the big photo view, the date picker and the place picker."
+    "Renaming a box from its tile now only happens when you tap the name itself. Tapping beside it opens the box."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "1V+vzHUYDLIs20WMia9Q6Sla4D/8WKkWMcNd2N2EytN1qxix6uUpWLhf3CTDQgMOpigcBc19lOyEBS/UDcsVAA==",
+  "sig": "1NL5mQgpvaSl55RxaiZ4ftMVOOlR2/UR20zEJedLJjlxeS+nXSo9xxq4QiDq2sCZS/EtrRbmODmRCxP+wAL6DA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -60,8 +60,14 @@
       "notes": [
         "Cleaner arrows everywhere: in the big photo view, the date picker and the place picker."
       ]
+    },
+    {
+      "version": "2026.12.19.15",
+      "notes": [
+        "Renaming a box from its tile now only happens when you tap the name itself. Tapping beside it opens the box."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-20T01:24:34.177Z"
+  "published": "2026-12-20T01:34:44.483Z"
 }

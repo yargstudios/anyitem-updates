@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.21.2",
-  "page": "pages/2026.12.21.2.html",
-  "sha256": "37e5ba55cf3cc01b6860a4e9ac936e040a9bbf3aa341fa8b8e693bc242ee7b6e",
+  "version": "2026.12.21.3",
+  "page": "pages/2026.12.21.3.html",
+  "sha256": "920464ae4e64b671a9dc81886b52e7912e5cc6906031fbfe6f08a930bf8cc0f8",
   "notes": [
-    "Night: brighter inside a box, and the boxes on the page a little softer."
+    "Night and Black: Settings rows light up clearly when you point at them."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "eiOa2NXJ95MyIEtlIrD+tv2prvSPO/zhFs2kpdokfBzTDw+r/Dj/JMiykJecGtsD2Gt/xfY5DEflIKabJX72Dg==",
+  "sig": "gSg3iOyYRdHwzipyzm7NCQgFXSJ90aA92EyjLElAKUd9gDevW5ee0tXGQB5szlbkJEofl+UEu2kzDhna50vYDQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -146,8 +146,14 @@
       "notes": [
         "Night: brighter inside a box, and the boxes on the page a little softer."
       ]
+    },
+    {
+      "version": "2026.12.21.3",
+      "notes": [
+        "Night and Black: Settings rows light up clearly when you point at them."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T05:32:46.596Z"
+  "published": "2026-12-21T06:06:48.270Z"
 }

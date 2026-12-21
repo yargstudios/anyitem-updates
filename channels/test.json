@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.21.3",
-  "page": "pages/2026.12.21.3.html",
-  "sha256": "920464ae4e64b671a9dc81886b52e7912e5cc6906031fbfe6f08a930bf8cc0f8",
+  "version": "2026.12.21.4",
+  "page": "pages/2026.12.21.4.html",
+  "sha256": "3832e32e67579e5ebd489586f01533af870f0c7c6245e7f22274b2a225657023",
   "notes": [
-    "Night and Black: Settings rows light up clearly when you point at them."
+    "Black: the boxes and lists are a softer grey."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "gSg3iOyYRdHwzipyzm7NCQgFXSJ90aA92EyjLElAKUd9gDevW5ee0tXGQB5szlbkJEofl+UEu2kzDhna50vYDQ==",
+  "sig": "98NUeKUKETnzbWIMxdz68Uj3faOwQZrp1lt2Fel+WkstX1uQ85kGAJmVjYgQo5+6fewiHZ+/OSCjPd5bjNCrCA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -152,8 +152,14 @@
       "notes": [
         "Night and Black: Settings rows light up clearly when you point at them."
       ]
+    },
+    {
+      "version": "2026.12.21.4",
+      "notes": [
+        "Black: the boxes and lists are a softer grey."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T06:06:48.270Z"
+  "published": "2026-12-21T07:13:24.329Z"
 }

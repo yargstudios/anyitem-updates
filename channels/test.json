@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.20.9",
-  "page": "pages/2026.12.20.9.html",
-  "sha256": "6c23aceb1d0882ee38fb6578ec34dbead81e232c6bab301751f67841f80dbde6",
+  "version": "2026.12.20.10",
+  "page": "pages/2026.12.20.10.html",
+  "sha256": "f27b65e4e9e35573b3838c45151386d1a319829b5bcc4c81016c67cc02686408",
   "notes": [
-    "In Night and Black, the boxes in Settings stand out from the window.",
-    "Rent and Buy open the checkout on your Mac now."
+    "Paying works three ways now: the website's checkout opens inside AnyItem, and Play Store and App Store copies use their store's own payment."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "GmwLucaqRSymjPhbs4xbFR4Y3SZf5vSkjoXnbgCyTJ577kuxaYaHcu4V/YqPefjOYeIEtr35V6YClEkh1oJlBg==",
+  "sig": "XGf7OtJDt7II3dSiinQS8KgrsZYGjffWGlirXoy+G7MccA0gpFZIxffRJm+y54M0WFCxLRFAOR+lVWaWWxyvCg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -129,8 +128,14 @@
         "In Night and Black, the boxes in Settings stand out from the window.",
         "Rent and Buy open the checkout on your Mac now."
       ]
+    },
+    {
+      "version": "2026.12.20.10",
+      "notes": [
+        "Paying works three ways now: the website's checkout opens inside AnyItem, and Play Store and App Store copies use their store's own payment."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T03:32:40.199Z"
+  "published": "2026-12-21T04:14:03.363Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.4",
-  "page": "pages/2026.12.20.4.html",
-  "sha256": "64f1608b32754cdbf09e61bb5e517da066d21d870c1067021a057500ddbc0da9",
+  "version": "2026.12.20.5",
+  "page": "pages/2026.12.20.5.html",
+  "sha256": "8bb439d208db6815cb70058f9f49026eba702b9c1832096c43233ac5fc881931",
   "notes": [
-    "License keys now really work. Paste one in Settings › Plan & license."
+    "Keys from the website's test checkout work now."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ePqwo/IrzxHG4CozWy4UFuNdlXfr+NkHuCpPYzvbzaKhX6qrGEb/l7vbM1PDrtZsr7hZQzj48LI9KvXorJAzDA==",
+  "sig": "3LxfQFppWyE9z22pCqHjUSr1V6nVwYPlF1kUT5vto/GUJOY+kqsfHJm4IQvzFqebUiuQW/6rJr2LJSf7yUStDQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -97,8 +97,14 @@
       "notes": [
         "License keys now really work. Paste one in Settings › Plan & license."
       ]
+    },
+    {
+      "version": "2026.12.20.5",
+      "notes": [
+        "Keys from the website's test checkout work now."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T00:44:02.722Z"
+  "published": "2026-12-21T01:01:44.089Z"
 }

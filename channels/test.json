@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.10",
-  "page": "pages/2026.12.20.10.html",
-  "sha256": "f27b65e4e9e35573b3838c45151386d1a319829b5bcc4c81016c67cc02686408",
+  "version": "2026.12.21.1",
+  "page": "pages/2026.12.21.1.html",
+  "sha256": "85b63cbf986e8402160b7b1ea8657f5b7e79a8a9b6128cad63e9a026a5cc0960",
   "notes": [
-    "Paying works three ways now: the website's checkout opens inside AnyItem, and Play Store and App Store copies use their store's own payment."
+    "Boxes, windows and cells are solid colors now, with no see-through look, in every color theme."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "XGf7OtJDt7II3dSiinQS8KgrsZYGjffWGlirXoy+G7MccA0gpFZIxffRJm+y54M0WFCxLRFAOR+lVWaWWxyvCg==",
+  "sig": "6KXy5L6FbnvI5OGZ4JQr6q+Y0wv9Vk65mYfPHkhnMn+s0R9x7ovWpm5QXhtsfKvUhDQz9+dPV6r7VZ/ek33cDA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -134,8 +134,14 @@
       "notes": [
         "Paying works three ways now: the website's checkout opens inside AnyItem, and Play Store and App Store copies use their store's own payment."
       ]
+    },
+    {
+      "version": "2026.12.21.1",
+      "notes": [
+        "Boxes, windows and cells are solid colors now, with no see-through look, in every color theme."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T04:14:03.363Z"
+  "published": "2026-12-21T05:20:27.600Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.21.1",
-  "page": "pages/2026.12.21.1.html",
-  "sha256": "85b63cbf986e8402160b7b1ea8657f5b7e79a8a9b6128cad63e9a026a5cc0960",
+  "version": "2026.12.21.2",
+  "page": "pages/2026.12.21.2.html",
+  "sha256": "37e5ba55cf3cc01b6860a4e9ac936e040a9bbf3aa341fa8b8e693bc242ee7b6e",
   "notes": [
-    "Boxes, windows and cells are solid colors now, with no see-through look, in every color theme."
+    "Night: brighter inside a box, and the boxes on the page a little softer."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "6KXy5L6FbnvI5OGZ4JQr6q+Y0wv9Vk65mYfPHkhnMn+s0R9x7ovWpm5QXhtsfKvUhDQz9+dPV6r7VZ/ek33cDA==",
+  "sig": "eiOa2NXJ95MyIEtlIrD+tv2prvSPO/zhFs2kpdokfBzTDw+r/Dj/JMiykJecGtsD2Gt/xfY5DEflIKabJX72Dg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -140,8 +140,14 @@
       "notes": [
         "Boxes, windows and cells are solid colors now, with no see-through look, in every color theme."
       ]
+    },
+    {
+      "version": "2026.12.21.2",
+      "notes": [
+        "Night: brighter inside a box, and the boxes on the page a little softer."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T05:20:27.600Z"
+  "published": "2026-12-21T05:32:46.596Z"
 }

@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.20.8",
-  "page": "pages/2026.12.20.8.html",
-  "sha256": "9cc7424903d7d87b89d5102d088a2a7f53e28899cf3541a575a8db2fd3c50395",
+  "version": "2026.12.20.9",
+  "page": "pages/2026.12.20.9.html",
+  "sha256": "6c23aceb1d0882ee38fb6578ec34dbead81e232c6bab301751f67841f80dbde6",
   "notes": [
-    "Manage your devices opens your account page, where you can free a device's spot."
+    "In Night and Black, the boxes in Settings stand out from the window.",
+    "Rent and Buy open the checkout on your Mac now."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "L0LpT0+MILNt4Ei3g+GLxR8E7eCTvNpRkyOGzsJZzE0aXFNcvEdzDA93xPOEDOKfrxgICrM/bTu/2f1kKLFEDQ==",
+  "sig": "GmwLucaqRSymjPhbs4xbFR4Y3SZf5vSkjoXnbgCyTJ577kuxaYaHcu4V/YqPefjOYeIEtr35V6YClEkh1oJlBg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -121,8 +122,15 @@
       "notes": [
         "Manage your devices opens your account page, where you can free a device's spot."
       ]
+    },
+    {
+      "version": "2026.12.20.9",
+      "notes": [
+        "In Night and Black, the boxes in Settings stand out from the window.",
+        "Rent and Buy open the checkout on your Mac now."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T03:15:22.346Z"
+  "published": "2026-12-21T03:32:40.199Z"
 }

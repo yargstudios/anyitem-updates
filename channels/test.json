@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.6",
-  "page": "pages/2026.12.20.6.html",
-  "sha256": "451b699bebd9834d0d02b3219564f4ad7ab14f0ddde87cf145added04443e789",
+  "version": "2026.12.20.7",
+  "page": "pages/2026.12.20.7.html",
+  "sha256": "3729e95f537d4095988473743058a38da12b92a20853f34a0f223475a8b09609",
   "notes": [
-    "The price to buy is now $29.99."
+    "Rent and Buy now open the checkout. Renting is by the year."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "0nrSkkmotIbmv2Qt/J9x9iVF/zcAowmEXwo11WeP+wyYHnC1mQFy5Pjl4iaUh+VCReG3YPnMaxC6tHfocjKgDA==",
+  "sig": "MFb4roQt0zKAs4jRTG8D1cSuWP51YhnQt0a5TJ56q5KxO44SYeAIXUy+wUoQJ9OodG8WjM872UyPCXFVD4CPCg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -109,8 +109,14 @@
       "notes": [
         "The price to buy is now $29.99."
       ]
+    },
+    {
+      "version": "2026.12.20.7",
+      "notes": [
+        "Rent and Buy now open the checkout. Renting is by the year."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T01:16:55.546Z"
+  "published": "2026-12-21T01:57:03.411Z"
 }

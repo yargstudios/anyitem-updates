@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.20.5",
-  "page": "pages/2026.12.20.5.html",
-  "sha256": "8bb439d208db6815cb70058f9f49026eba702b9c1832096c43233ac5fc881931",
+  "version": "2026.12.20.6",
+  "page": "pages/2026.12.20.6.html",
+  "sha256": "451b699bebd9834d0d02b3219564f4ad7ab14f0ddde87cf145added04443e789",
   "notes": [
-    "Keys from the website's test checkout work now."
+    "The price to buy is now $29.99."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "3LxfQFppWyE9z22pCqHjUSr1V6nVwYPlF1kUT5vto/GUJOY+kqsfHJm4IQvzFqebUiuQW/6rJr2LJSf7yUStDQ==",
+  "sig": "0nrSkkmotIbmv2Qt/J9x9iVF/zcAowmEXwo11WeP+wyYHnC1mQFy5Pjl4iaUh+VCReG3YPnMaxC6tHfocjKgDA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -103,8 +103,14 @@
       "notes": [
         "Keys from the website's test checkout work now."
       ]
+    },
+    {
+      "version": "2026.12.20.6",
+      "notes": [
+        "The price to buy is now $29.99."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T01:01:44.089Z"
+  "published": "2026-12-21T01:16:55.546Z"
 }

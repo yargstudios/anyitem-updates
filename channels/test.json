@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.21.4",
-  "page": "pages/2026.12.21.4.html",
-  "sha256": "3832e32e67579e5ebd489586f01533af870f0c7c6245e7f22274b2a225657023",
+  "version": "2026.12.22.1",
+  "page": "pages/2026.12.22.1.html",
+  "sha256": "135bff9c400640ca99bc01b9d3859ad89e1331486c47a17c88aa1c399b70c63d",
   "notes": [
-    "Black: the boxes and lists are a softer grey."
+    "Save a copy of any document or photo: the new button beside it.",
+    "On the Mac (with the new app), drag a document out of AnyItem onto your desktop."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "98NUeKUKETnzbWIMxdz68Uj3faOwQZrp1lt2Fel+WkstX1uQ85kGAJmVjYgQo5+6fewiHZ+/OSCjPd5bjNCrCA==",
+  "sig": "unBURKBW8uCzR+77mwMeXNIcUtub5cZTLxdCqvL72EnyK6/ovHKfNNBeEl3HptB3FD8oIXqhLgAm22l3NTeJBg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -158,8 +159,15 @@
       "notes": [
         "Black: the boxes and lists are a softer grey."
       ]
+    },
+    {
+      "version": "2026.12.22.1",
+      "notes": [
+        "Save a copy of any document or photo: the new button beside it.",
+        "On the Mac (with the new app), drag a document out of AnyItem onto your desktop."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-21T07:13:24.329Z"
+  "published": "2026-12-22T19:00:27.829Z"
 }

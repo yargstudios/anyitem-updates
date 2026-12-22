@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.2",
-  "page": "pages/2026.12.22.2.html",
-  "sha256": "38af49ad09c64351b73fad55314c3b07a6ae7eab0a905f2df689f2c3434bd3c7",
+  "version": "2026.12.22.3",
+  "page": "pages/2026.12.22.3.html",
+  "sha256": "2acfd1d11cf3d9a33496c27f855a7dd606be5d61e663a65670c48364ba2e31df",
   "notes": [
-    "The Save a copy button matches the folder button beside it."
+    "The Save a copy button is the same shade as the folder button."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "DbbPRhLK1K+XtaHUT7M6FE3mkLF8K3hNskAaTHm2u1pugHBuh2KlBTIeKuz+q6cN2EpZSbHUODNxI4JypZK1DQ==",
+  "sig": "x9LI7Iqkv416KESRp9D3gKT76DMVcWSYDKictwsVDrzdZ7RIldlyIYTgmlD4EUD6O0ZLh0HpdC5/UZVBDQsdBA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -171,8 +171,14 @@
       "notes": [
         "The Save a copy button matches the folder button beside it."
       ]
+    },
+    {
+      "version": "2026.12.22.3",
+      "notes": [
+        "The Save a copy button is the same shade as the folder button."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-22T19:11:20.323Z"
+  "published": "2026-12-22T19:27:13.445Z"
 }

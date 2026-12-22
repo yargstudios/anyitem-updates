@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.22.3",
-  "page": "pages/2026.12.22.3.html",
-  "sha256": "2acfd1d11cf3d9a33496c27f855a7dd606be5d61e663a65670c48364ba2e31df",
+  "version": "2026.12.22.4",
+  "page": "pages/2026.12.22.4.html",
+  "sha256": "471f9b6ca9eebe0742952c3c3f3af9974915a19b5a3fda24b67ad5a30feca817",
   "notes": [
-    "The Save a copy button is the same shade as the folder button."
+    "Documents: the buttons stay dim until you point at them, and ⌘= / ⌘- change the picture size.",
+    "A group's name is centered, and sheets show your boxes' pictures."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "x9LI7Iqkv416KESRp9D3gKT76DMVcWSYDKictwsVDrzdZ7RIldlyIYTgmlD4EUD6O0ZLh0HpdC5/UZVBDQsdBA==",
+  "sig": "BWWoCcx5y1C+onpuyrTobXDsvwcWjP6czmvjKoGGVBdlzZlvlq2uaLjqH3g18j8E+JLuVz/DOB1WN+v3qBIMCQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -177,8 +178,15 @@
       "notes": [
         "The Save a copy button is the same shade as the folder button."
       ]
+    },
+    {
+      "version": "2026.12.22.4",
+      "notes": [
+        "Documents: the buttons stay dim until you point at them, and ⌘= / ⌘- change the picture size.",
+        "A group's name is centered, and sheets show your boxes' pictures."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-22T19:27:13.445Z"
+  "published": "2026-12-22T22:44:45.671Z"
 }

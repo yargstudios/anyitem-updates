@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.6",
-  "page": "pages/2026.12.22.6.html",
-  "sha256": "79f55913224a69b90fc4143e068cd89eddac03018531a6f455f355b807d728b7",
+  "version": "2026.12.22.7",
+  "page": "pages/2026.12.22.7.html",
+  "sha256": "2ff9f621a64772de81c38e45f2b2e427d037902fd2a7369b79a160608fdf685a",
   "notes": [
-    "Opening or closing the sidebar while you shop no longer flickers, and the product bar stays put (needs AnyItem 1.42.3)"
+    "PDFs like manuals and books now open right inside AnyItem, and it remembers the page you were on"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "Z5Zn+R6e8UAnh5ZbURsGhWcD8rD3EYpJhoNHNK5SLLrlRezRy5EFCJsZcI6CMHfgSn8j/QHFUl8W/GfCJ0KhCA==",
+  "sig": "XGQqWhe3hqzPdHRbX3QdQEkRBafGGsLzJXBS2PiME+IK+VKTnm/dyg7puTykEMqLoaxdNlAR6s7eFW/N2xtXDQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -196,8 +196,14 @@
       "notes": [
         "Opening or closing the sidebar while you shop no longer flickers, and the product bar stays put (needs AnyItem 1.42.3)"
       ]
+    },
+    {
+      "version": "2026.12.22.7",
+      "notes": [
+        "PDFs like manuals and books now open right inside AnyItem, and it remembers the page you were on"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T02:11:44.029Z"
+  "published": "2026-12-23T02:39:02.844Z"
 }

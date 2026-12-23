@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.9",
-  "page": "pages/2026.12.23.9.html",
-  "sha256": "da9ab589e53721c2eeae040bb79aecbfd19ea10f0caea9aaddf0073e8498edca",
+  "version": "2026.12.23.10",
+  "page": "pages/2026.12.23.10.html",
+  "sha256": "0c44d689390d91166639ba8d5f57062345b0dc04903a1d80ef712668aaf40d08",
   "notes": [
-    "Fixed: the Pick a size warning was hidden behind the store page"
+    "Copy to and Move to for categories now use AnyItem's own picker"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ZTurHabF1EtRyDCRk6Z7BA/NsLnNnEPHpRPGNAcEz/M5LeIHHvKYSMBDzDODzBZ0nUy+tU1fBv/R0e36nh68DA==",
+  "sig": "a0bG3xXBawQXSkCPxtGc+fiToxlGnSXSj67/c332jgtA8N9R7aoC+4Mg8XUBTDid2/PO2OAPtI5HftCW1AxIAw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -319,8 +319,14 @@
       "notes": [
         "Fixed: the Pick a size warning was hidden behind the store page"
       ]
+    },
+    {
+      "version": "2026.12.23.10",
+      "notes": [
+        "Copy to and Move to for categories now use AnyItem's own picker"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T18:08:28.112Z"
+  "published": "2026-12-23T18:58:01.983Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.4",
-  "page": "pages/2026.12.23.4.html",
-  "sha256": "1681fe20b7bfc227db84cae76d471d2727c653ba600b8a26bcdfb52c76899b16",
+  "version": "2026.12.23.5",
+  "page": "pages/2026.12.23.5.html",
+  "sha256": "f74d8633f773559e26f171a83eaeda99c8e0a0ca2676284b5448f673d8ecbbbb",
   "notes": [
-    "Drag tabs to put them in any order"
+    "Fixed: dragging a tab in Inventory started picking boxes"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "SVjyYjCWLEqIeRdjd0ubG/rFnVpEW3Yg6ZBhlY4ByxyNSRsBhI+qRO+mPS/SaJ9a4XsDFYM9OLkA0p7YwpAJCA==",
+  "sig": "21wACZrxuTbL7fkTXkfa4IC4+3ZOQCg4EoPvEy0UF6NH7GoRhxyMyyXODUDC3FPIvsq+Xy5dnW786jJ7KG8rBw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -289,8 +289,14 @@
       "notes": [
         "Drag tabs to put them in any order"
       ]
+    },
+    {
+      "version": "2026.12.23.5",
+      "notes": [
+        "Fixed: dragging a tab in Inventory started picking boxes"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T06:49:20.161Z"
+  "published": "2026-12-23T06:59:13.914Z"
 }

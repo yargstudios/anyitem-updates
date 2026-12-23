@@ -1,16 +1,18 @@
 {
-  "version": "2026.12.23.11",
-  "page": "pages/2026.12.23.11.html",
-  "sha256": "9cbe7bd343276a426967f3bac90e60e4b01e24c897729dfc00276e9bb14261cc",
+  "version": "2026.12.23.12",
+  "page": "pages/2026.12.23.12.html",
+  "sha256": "f719c58bb75193d3c38c615ba8ad0c46471b6371aee0e148bbdd26974190d44e",
   "notes": [
-    "Highlight, draw and write notes on your PDFs, and save a copy with your marks in it (with AnyItem 1.43.0)"
+    "Fixed: PDF highlights could disappear",
+    "On phones, saving a picture from the big view works, and backups show a message until they're done",
+    "Your tags open above an open PDF or store, without closing it"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "KsKBCbw76V5WM14e2HS2ZKl8mfOk0U7TNz39C+L9RumRDZZGF01YiOKuJmZeUQGDzvhFcjlyeFTM1vhdbTS6BA==",
+  "sig": "PyD4mAgJLdFaEVWtxzg8ZLTlpd1G0M65v+nOn+lDbxBbMl1rSMvi97b2AzQcYcQOEO/OMIM554xTkF+9Gd5GBQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -331,8 +333,16 @@
       "notes": [
         "Highlight, draw and write notes on your PDFs, and save a copy with your marks in it (with AnyItem 1.43.0)"
       ]
+    },
+    {
+      "version": "2026.12.23.12",
+      "notes": [
+        "Fixed: PDF highlights could disappear",
+        "On phones, saving a picture from the big view works, and backups show a message until they're done",
+        "Your tags open above an open PDF or store, without closing it"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T19:47:58.123Z"
+  "published": "2026-12-23T20:20:46.317Z"
 }

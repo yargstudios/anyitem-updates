@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.5",
-  "page": "pages/2026.12.23.5.html",
-  "sha256": "f74d8633f773559e26f171a83eaeda99c8e0a0ca2676284b5448f673d8ecbbbb",
+  "version": "2026.12.23.6",
+  "page": "pages/2026.12.23.6.html",
+  "sha256": "b215c799355a67df079aff16620d76f12f04cefdb8c672c5718b1f4e247d5d78",
   "notes": [
-    "Fixed: dragging a tab in Inventory started picking boxes"
+    "The tip above a store page now fits right against it"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "21wACZrxuTbL7fkTXkfa4IC4+3ZOQCg4EoPvEy0UF6NH7GoRhxyMyyXODUDC3FPIvsq+Xy5dnW786jJ7KG8rBw==",
+  "sig": "hYsIlTkvFdPR9gCRFKaxaZIpuLuQbUloCPPn9AotfDGDYyDokudBO1WUf0iX7dJ5MyWUigiX1lgw3E79jkOjDw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -295,8 +295,14 @@
       "notes": [
         "Fixed: dragging a tab in Inventory started picking boxes"
       ]
+    },
+    {
+      "version": "2026.12.23.6",
+      "notes": [
+        "The tip above a store page now fits right against it"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T06:59:13.914Z"
+  "published": "2026-12-23T09:43:00.073Z"
 }

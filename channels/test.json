@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.7",
-  "page": "pages/2026.12.23.7.html",
-  "sha256": "5acfa6a86068d492706883399ddc1593e1a76d27d6f607efd7ef3a31a4db732f",
+  "version": "2026.12.23.8",
+  "page": "pages/2026.12.23.8.html",
+  "sha256": "02d4d75e0b939b61eb37991acd7ac7c1ed9675090e12ee5ebdad316341c78de0",
   "notes": [
-    "The New sheet card stays the same size as your sheets"
+    "Fixed: sheets could stretch to the whole height of the page"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "jq9ngqwIAd2OMDWReKN+hDLiuoa0v29meci6402AT0SK7MndBaEuTLiZi70twfQwQ2b5+UDC7igTTiCTajSkBg==",
+  "sig": "qaiWSfHcuzzp0JSMdt3Yh5JJOgLNR77w9etPOZbc/54cNpi2yAhebftPpk5tjugqbiarI4+RE9K1npB74VkwDQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -307,8 +307,14 @@
       "notes": [
         "The New sheet card stays the same size as your sheets"
       ]
+    },
+    {
+      "version": "2026.12.23.8",
+      "notes": [
+        "Fixed: sheets could stretch to the whole height of the page"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T10:06:32.355Z"
+  "published": "2026-12-23T17:56:02.436Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.8",
-  "page": "pages/2026.12.22.8.html",
-  "sha256": "c0371426c892770271aa8cd520a45af7c790507ae77df05fbfeda78e29296c56",
+  "version": "2026.12.22.9",
+  "page": "pages/2026.12.22.9.html",
+  "sha256": "503f69851186b63a3b76c2e2840423f6d1c3a761f8833b0ed75448b404b0240c",
   "notes": [
-    "On phones, PDFs open full screen"
+    "On phones, the PDF reader now uses the whole screen under the top bar"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "HWVSMJCZjgMxoB+hzAKMypVynxWd3k27PEFIZm7qSX2Gcks6fPDciH+Era795gjLersVVa5GK3jWaddpKTykDw==",
+  "sig": "ExGGjzgL8Zod0J8pJ9S2NIfN0rFVT4Uk04F7MQItxc+UT8IXGIWApH4bnKxsjDD5zgFzlp7WbmLXl2ZHv5JVCw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -208,8 +208,14 @@
       "notes": [
         "On phones, PDFs open full screen"
       ]
+    },
+    {
+      "version": "2026.12.22.9",
+      "notes": [
+        "On phones, the PDF reader now uses the whole screen under the top bar"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T02:44:39.250Z"
+  "published": "2026-12-23T02:51:49.312Z"
 }

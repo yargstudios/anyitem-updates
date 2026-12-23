@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.22.15",
-  "page": "pages/2026.12.22.15.html",
-  "sha256": "212bc8a4616639225b19ba2118a3cab001744be90cf146b8d89b663ac9c82a7e",
+  "version": "2026.12.22.16",
+  "page": "pages/2026.12.22.16.html",
+  "sha256": "4a26139bcb8b25ebad7730d073333e91358427b1109e626dcc19c953d52247ad",
   "notes": [
-    "The app stays smoother with a store open, and switching back to a tab with a store is quicker (with AnyItem 1.42.4)",
-    "Opening or closing the sidebar while reading a PDF no longer shows the page behind it"
+    "Fixed: a store could end up the wrong size after opening and closing the sidebar quickly"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ECXSIVQY7qMSG/cxoJP4tHU+PE9FaY5eRQtsjENh3IZbXG3VZKmwG+IQOUwzVcs/nlb+sxBmEhvMD1u5pts9Ag==",
+  "sig": "wkzgI5GJwvkmhVBHKg+t0BjoBwYFqJHlY779fvClSCFNq/TQG3DJdPiuPefp+TytoCmWVwi8Sn8CTz6Wybo+AA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -247,8 +246,14 @@
         "The app stays smoother with a store open, and switching back to a tab with a store is quicker (with AnyItem 1.42.4)",
         "Opening or closing the sidebar while reading a PDF no longer shows the page behind it"
       ]
+    },
+    {
+      "version": "2026.12.22.16",
+      "notes": [
+        "Fixed: a store could end up the wrong size after opening and closing the sidebar quickly"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T03:55:04.391Z"
+  "published": "2026-12-23T04:13:42.713Z"
 }

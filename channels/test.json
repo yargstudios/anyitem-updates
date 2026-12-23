@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.22.10",
-  "page": "pages/2026.12.22.10.html",
-  "sha256": "45a5d0813bb5d022ebbf9e0d4bee8f5a858f644006019c08c6bd420f81bda706",
+  "version": "2026.12.22.12",
+  "page": "pages/2026.12.22.12.html",
+  "sha256": "00a3aa60b8b7bf0405bf893ab6b99d11d97880d53e530837c9314037b771a3cd",
   "notes": [
-    "Go to another page while reading a PDF, and it's waiting right where you left off when you come back"
+    "Folders in Documents can be folded up: tap the arrow or the folder's name",
+    "On Mac, the PDF reader stays below your tabs, so you can still switch tabs"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "fVr4+VvdZSbVKpCt/7bJaTvNJt0Vt+UOQc/Wge2fWalfPaSkKQs66sgE/EFBhZp+CBn6YN5CFMjbQ7eFESuXAQ==",
+  "sig": "5ezHgRTvhAx4HBMI1oNc99nSZiimDFq4zBPoDSGc6m0Hxc8YWkYV5i7540jDB1vF9dKJ3jwo6i3kiUuIlgfxAA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -220,8 +221,15 @@
       "notes": [
         "Go to another page while reading a PDF, and it's waiting right where you left off when you come back"
       ]
+    },
+    {
+      "version": "2026.12.22.12",
+      "notes": [
+        "Folders in Documents can be folded up: tap the arrow or the folder's name",
+        "On Mac, the PDF reader stays below your tabs, so you can still switch tabs"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T03:00:48.373Z"
+  "published": "2026-12-23T03:18:22.056Z"
 }

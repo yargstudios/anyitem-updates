@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.23.2",
-  "page": "pages/2026.12.23.2.html",
-  "sha256": "fffb32b2863ea49c325e9684672f3d7707abed6b5855822cdaa93157cdd74a41",
+  "version": "2026.12.23.3",
+  "page": "pages/2026.12.23.3.html",
+  "sha256": "fdef1cd010590249f0d196e641a41142d285d7ceaf194daf0b260c590f4acc7e",
   "notes": [
-    "On Mac, stores now fill the whole page next to the sidebar, edge to edge",
-    "A store you opened stays open while you visit other pages, and is right there when you come back"
+    "Adding a product from a store fills all 3 photo spots with its pictures"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "B4JWxbswcPT4gwac05W3LjwHilRsJE3XA2T4Grevmjf0nCMsIUI+pak9bmCsRXdnkAiDUhPYtEmElG5Po+wFAQ==",
+  "sig": "F4+ZPUf4tkw0A6iPuMyQXc3SMkGCSJ8MnwNJlSQ5H+LTsggMnGeuz0NwM0oXbWTpPW7OdWerI1YEvu9ZbgWPAQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -278,8 +277,14 @@
         "On Mac, stores now fill the whole page next to the sidebar, edge to edge",
         "A store you opened stays open while you visit other pages, and is right there when you come back"
       ]
+    },
+    {
+      "version": "2026.12.23.3",
+      "notes": [
+        "Adding a product from a store fills all 3 photo spots with its pictures"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T05:33:45.514Z"
+  "published": "2026-12-23T05:50:46.285Z"
 }

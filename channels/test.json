@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.18",
-  "page": "pages/2026.12.22.18.html",
-  "sha256": "8bf495083e248999cbbe1670b038afd48948a5a23d874b6d23b3b841de322fb8",
+  "version": "2026.12.23.1",
+  "page": "pages/2026.12.23.1.html",
+  "sha256": "7ed15a1e0b3f5fa980a6cafe2fe205517e3e3037ae458626fc420bdf2706b3d2",
   "notes": [
-    "Fixed: a store could end up in the wrong place, over the sidebar"
+    "The store window is back to how it worked before today's changes"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "2gVYTYBXim75kTRMPg9voAXUzDrNYMS9Ymk9xwMTxvJZAgA/iTgWgrOahGPJMhauaZcXqloG1JkdqT2uc42xCw==",
+  "sig": "cR2/LGjSeTkM9kd+nfqpp2vD8MrY/Jj5Ti9XgG3wnPyx7cx7XY5nhYRDjZRmfZO9jR1qW3FvQ+v3ibIg+ni2Cw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -264,8 +264,14 @@
       "notes": [
         "Fixed: a store could end up in the wrong place, over the sidebar"
       ]
+    },
+    {
+      "version": "2026.12.23.1",
+      "notes": [
+        "The store window is back to how it worked before today's changes"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T05:00:11.630Z"
+  "published": "2026-12-23T05:13:45.159Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.13",
-  "page": "pages/2026.12.22.13.html",
-  "sha256": "36f070b2fed389e6fbd1e480731c71c8cf1dc19439dd3b16e618477ca4d88337",
+  "version": "2026.12.22.14",
+  "page": "pages/2026.12.22.14.html",
+  "sha256": "7fef2cafebd57efcd3475e20bdee9142fe7700bd1f0bacf4e81394904c8f1a7e",
   "notes": [
-    "On Mac, stores fit properly when you have tabs open, and after you close them"
+    "Drag an item to an empty spot in a box to make a new category for it, any time"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "jJiyZ/nJB5ymJ0rA/fJ9QoH1LnxrtFr8emB9CcqQdzBhY12g0M2l8OK/bOAv85s6d6QptJcR50pImjC90mPUCg==",
+  "sig": "jGMlPMRHxtQeKyCJFzGN+3ZzAsljDBSziC+MwdD/QewPn0x22Z2ExBKjy8DyBai8vl4QeWbe1nFY/7A6BRTOAQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -233,8 +233,14 @@
       "notes": [
         "On Mac, stores fit properly when you have tabs open, and after you close them"
       ]
+    },
+    {
+      "version": "2026.12.22.14",
+      "notes": [
+        "Drag an item to an empty spot in a box to make a new category for it, any time"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T03:26:24.809Z"
+  "published": "2026-12-23T03:36:20.429Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.3",
-  "page": "pages/2026.12.23.3.html",
-  "sha256": "fdef1cd010590249f0d196e641a41142d285d7ceaf194daf0b260c590f4acc7e",
+  "version": "2026.12.23.4",
+  "page": "pages/2026.12.23.4.html",
+  "sha256": "1681fe20b7bfc227db84cae76d471d2727c653ba600b8a26bcdfb52c76899b16",
   "notes": [
-    "Adding a product from a store fills all 3 photo spots with its pictures"
+    "Drag tabs to put them in any order"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "F4+ZPUf4tkw0A6iPuMyQXc3SMkGCSJ8MnwNJlSQ5H+LTsggMnGeuz0NwM0oXbWTpPW7OdWerI1YEvu9ZbgWPAQ==",
+  "sig": "SVjyYjCWLEqIeRdjd0ubG/rFnVpEW3Yg6ZBhlY4ByxyNSRsBhI+qRO+mPS/SaJ9a4XsDFYM9OLkA0p7YwpAJCA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -283,8 +283,14 @@
       "notes": [
         "Adding a product from a store fills all 3 photo spots with its pictures"
       ]
+    },
+    {
+      "version": "2026.12.23.4",
+      "notes": [
+        "Drag tabs to put them in any order"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T05:50:46.285Z"
+  "published": "2026-12-23T06:49:20.161Z"
 }

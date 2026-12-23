@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.22.4",
-  "page": "pages/2026.12.22.4.html",
-  "sha256": "471f9b6ca9eebe0742952c3c3f3af9974915a19b5a3fda24b67ad5a30feca817",
+  "version": "2026.12.22.5",
+  "page": "pages/2026.12.22.5.html",
+  "sha256": "aa9c93da06b2259113db8b4126f21e3db228634c078deb77ae27ea2d42dcc7d9",
   "notes": [
-    "Documents: the buttons stay dim until you point at them, and ⌘= / ⌘- change the picture size.",
-    "A group's name is centered, and sheets show your boxes' pictures."
+    "Shop: paste a store link into Find a store to open that page right where you left off."
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "BWWoCcx5y1C+onpuyrTobXDsvwcWjP6czmvjKoGGVBdlzZlvlq2uaLjqH3g18j8E+JLuVz/DOB1WN+v3qBIMCQ==",
+  "sig": "ZtPd6rogzqO7kX/ByvfpXe/oXJ0VQai1IgpvGctZdjiOM91309lUlJDJZGCXV1rwUDwjl1GCf4YBwfdolzxNBg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -185,8 +184,14 @@
         "Documents: the buttons stay dim until you point at them, and ⌘= / ⌘- change the picture size.",
         "A group's name is centered, and sheets show your boxes' pictures."
       ]
+    },
+    {
+      "version": "2026.12.22.5",
+      "notes": [
+        "Shop: paste a store link into Find a store to open that page right where you left off."
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-22T22:44:45.671Z"
+  "published": "2026-12-23T01:44:32.100Z"
 }

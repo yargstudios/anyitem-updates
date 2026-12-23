@@ -1,17 +1,16 @@
 {
-  "version": "2026.12.22.12",
-  "page": "pages/2026.12.22.12.html",
-  "sha256": "00a3aa60b8b7bf0405bf893ab6b99d11d97880d53e530837c9314037b771a3cd",
+  "version": "2026.12.22.13",
+  "page": "pages/2026.12.22.13.html",
+  "sha256": "36f070b2fed389e6fbd1e480731c71c8cf1dc19439dd3b16e618477ca4d88337",
   "notes": [
-    "Folders in Documents can be folded up: tap the arrow or the folder's name",
-    "On Mac, the PDF reader stays below your tabs, so you can still switch tabs"
+    "On Mac, stores fit properly when you have tabs open, and after you close them"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "5ezHgRTvhAx4HBMI1oNc99nSZiimDFq4zBPoDSGc6m0Hxc8YWkYV5i7540jDB1vF9dKJ3jwo6i3kiUuIlgfxAA==",
+  "sig": "jJiyZ/nJB5ymJ0rA/fJ9QoH1LnxrtFr8emB9CcqQdzBhY12g0M2l8OK/bOAv85s6d6QptJcR50pImjC90mPUCg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -228,8 +227,14 @@
         "Folders in Documents can be folded up: tap the arrow or the folder's name",
         "On Mac, the PDF reader stays below your tabs, so you can still switch tabs"
       ]
+    },
+    {
+      "version": "2026.12.22.13",
+      "notes": [
+        "On Mac, stores fit properly when you have tabs open, and after you close them"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T03:18:22.056Z"
+  "published": "2026-12-23T03:26:24.809Z"
 }

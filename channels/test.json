@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.17",
-  "page": "pages/2026.12.22.17.html",
-  "sha256": "81d212d913559cd06d087ad4e34d3956685f7bbb467e5652a409b97a882b527f",
+  "version": "2026.12.22.18",
+  "page": "pages/2026.12.22.18.html",
+  "sha256": "8bf495083e248999cbbe1670b038afd48948a5a23d874b6d23b3b841de322fb8",
   "notes": [
-    "Fixed: a store could go blank after switching tabs or opening and closing the sidebar"
+    "Fixed: a store could end up in the wrong place, over the sidebar"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ZyiTH58LjHgRiqog+Fo0QdaCh2KAq3UpOfeeJeWaJjBcFC2RvievzN7IHJUJtalGQC9Qp4mPcBxTlaQvSUauCQ==",
+  "sig": "2gVYTYBXim75kTRMPg9voAXUzDrNYMS9Ymk9xwMTxvJZAgA/iTgWgrOahGPJMhauaZcXqloG1JkdqT2uc42xCw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -258,8 +258,14 @@
       "notes": [
         "Fixed: a store could go blank after switching tabs or opening and closing the sidebar"
       ]
+    },
+    {
+      "version": "2026.12.22.18",
+      "notes": [
+        "Fixed: a store could end up in the wrong place, over the sidebar"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T04:31:12.962Z"
+  "published": "2026-12-23T05:00:11.630Z"
 }

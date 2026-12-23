@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.7",
-  "page": "pages/2026.12.22.7.html",
-  "sha256": "2ff9f621a64772de81c38e45f2b2e427d037902fd2a7369b79a160608fdf685a",
+  "version": "2026.12.22.8",
+  "page": "pages/2026.12.22.8.html",
+  "sha256": "c0371426c892770271aa8cd520a45af7c790507ae77df05fbfeda78e29296c56",
   "notes": [
-    "PDFs like manuals and books now open right inside AnyItem, and it remembers the page you were on"
+    "On phones, PDFs open full screen"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "XGQqWhe3hqzPdHRbX3QdQEkRBafGGsLzJXBS2PiME+IK+VKTnm/dyg7puTykEMqLoaxdNlAR6s7eFW/N2xtXDQ==",
+  "sig": "HWVSMJCZjgMxoB+hzAKMypVynxWd3k27PEFIZm7qSX2Gcks6fPDciH+Era795gjLersVVa5GK3jWaddpKTykDw==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -202,8 +202,14 @@
       "notes": [
         "PDFs like manuals and books now open right inside AnyItem, and it remembers the page you were on"
       ]
+    },
+    {
+      "version": "2026.12.22.8",
+      "notes": [
+        "On phones, PDFs open full screen"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T02:39:02.844Z"
+  "published": "2026-12-23T02:44:39.250Z"
 }

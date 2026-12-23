@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.16",
-  "page": "pages/2026.12.22.16.html",
-  "sha256": "4a26139bcb8b25ebad7730d073333e91358427b1109e626dcc19c953d52247ad",
+  "version": "2026.12.22.17",
+  "page": "pages/2026.12.22.17.html",
+  "sha256": "81d212d913559cd06d087ad4e34d3956685f7bbb467e5652a409b97a882b527f",
   "notes": [
-    "Fixed: a store could end up the wrong size after opening and closing the sidebar quickly"
+    "Fixed: a store could go blank after switching tabs or opening and closing the sidebar"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "wkzgI5GJwvkmhVBHKg+t0BjoBwYFqJHlY779fvClSCFNq/TQG3DJdPiuPefp+TytoCmWVwi8Sn8CTz6Wybo+AA==",
+  "sig": "ZyiTH58LjHgRiqog+Fo0QdaCh2KAq3UpOfeeJeWaJjBcFC2RvievzN7IHJUJtalGQC9Qp4mPcBxTlaQvSUauCQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -252,8 +252,14 @@
       "notes": [
         "Fixed: a store could end up the wrong size after opening and closing the sidebar quickly"
       ]
+    },
+    {
+      "version": "2026.12.22.17",
+      "notes": [
+        "Fixed: a store could go blank after switching tabs or opening and closing the sidebar"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T04:13:42.713Z"
+  "published": "2026-12-23T04:31:12.962Z"
 }

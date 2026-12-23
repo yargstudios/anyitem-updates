@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.6",
-  "page": "pages/2026.12.23.6.html",
-  "sha256": "b215c799355a67df079aff16620d76f12f04cefdb8c672c5718b1f4e247d5d78",
+  "version": "2026.12.23.7",
+  "page": "pages/2026.12.23.7.html",
+  "sha256": "5acfa6a86068d492706883399ddc1593e1a76d27d6f607efd7ef3a31a4db732f",
   "notes": [
-    "The tip above a store page now fits right against it"
+    "The New sheet card stays the same size as your sheets"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "hYsIlTkvFdPR9gCRFKaxaZIpuLuQbUloCPPn9AotfDGDYyDokudBO1WUf0iX7dJ5MyWUigiX1lgw3E79jkOjDw==",
+  "sig": "jq9ngqwIAd2OMDWReKN+hDLiuoa0v29meci6402AT0SK7MndBaEuTLiZi70twfQwQ2b5+UDC7igTTiCTajSkBg==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -301,8 +301,14 @@
       "notes": [
         "The tip above a store page now fits right against it"
       ]
+    },
+    {
+      "version": "2026.12.23.7",
+      "notes": [
+        "The New sheet card stays the same size as your sheets"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T09:43:00.073Z"
+  "published": "2026-12-23T10:06:32.355Z"
 }

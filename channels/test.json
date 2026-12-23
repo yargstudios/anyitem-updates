@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.10",
-  "page": "pages/2026.12.23.10.html",
-  "sha256": "0c44d689390d91166639ba8d5f57062345b0dc04903a1d80ef712668aaf40d08",
+  "version": "2026.12.23.11",
+  "page": "pages/2026.12.23.11.html",
+  "sha256": "9cbe7bd343276a426967f3bac90e60e4b01e24c897729dfc00276e9bb14261cc",
   "notes": [
-    "Copy to and Move to for categories now use AnyItem's own picker"
+    "Highlight, draw and write notes on your PDFs, and save a copy with your marks in it (with AnyItem 1.43.0)"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "a0bG3xXBawQXSkCPxtGc+fiToxlGnSXSj67/c332jgtA8N9R7aoC+4Mg8XUBTDid2/PO2OAPtI5HftCW1AxIAw==",
+  "sig": "KsKBCbw76V5WM14e2HS2ZKl8mfOk0U7TNz39C+L9RumRDZZGF01YiOKuJmZeUQGDzvhFcjlyeFTM1vhdbTS6BA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -325,8 +325,14 @@
       "notes": [
         "Copy to and Move to for categories now use AnyItem's own picker"
       ]
+    },
+    {
+      "version": "2026.12.23.11",
+      "notes": [
+        "Highlight, draw and write notes on your PDFs, and save a copy with your marks in it (with AnyItem 1.43.0)"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T18:58:01.983Z"
+  "published": "2026-12-23T19:47:58.123Z"
 }

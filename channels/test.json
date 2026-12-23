@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.5",
-  "page": "pages/2026.12.22.5.html",
-  "sha256": "aa9c93da06b2259113db8b4126f21e3db228634c078deb77ae27ea2d42dcc7d9",
+  "version": "2026.12.22.6",
+  "page": "pages/2026.12.22.6.html",
+  "sha256": "79f55913224a69b90fc4143e068cd89eddac03018531a6f455f355b807d728b7",
   "notes": [
-    "Shop: paste a store link into Find a store to open that page right where you left off."
+    "Opening or closing the sidebar while you shop no longer flickers, and the product bar stays put (needs AnyItem 1.42.3)"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ZtPd6rogzqO7kX/ByvfpXe/oXJ0VQai1IgpvGctZdjiOM91309lUlJDJZGCXV1rwUDwjl1GCf4YBwfdolzxNBg==",
+  "sig": "Z5Zn+R6e8UAnh5ZbURsGhWcD8rD3EYpJhoNHNK5SLLrlRezRy5EFCJsZcI6CMHfgSn8j/QHFUl8W/GfCJ0KhCA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -190,8 +190,14 @@
       "notes": [
         "Shop: paste a store link into Find a store to open that page right where you left off."
       ]
+    },
+    {
+      "version": "2026.12.22.6",
+      "notes": [
+        "Opening or closing the sidebar while you shop no longer flickers, and the product bar stays put (needs AnyItem 1.42.3)"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T01:44:32.100Z"
+  "published": "2026-12-23T02:11:44.029Z"
 }

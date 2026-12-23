@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.23.1",
-  "page": "pages/2026.12.23.1.html",
-  "sha256": "7ed15a1e0b3f5fa980a6cafe2fe205517e3e3037ae458626fc420bdf2706b3d2",
+  "version": "2026.12.23.2",
+  "page": "pages/2026.12.23.2.html",
+  "sha256": "fffb32b2863ea49c325e9684672f3d7707abed6b5855822cdaa93157cdd74a41",
   "notes": [
-    "The store window is back to how it worked before today's changes"
+    "On Mac, stores now fill the whole page next to the sidebar, edge to edge",
+    "A store you opened stays open while you visit other pages, and is right there when you come back"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "cR2/LGjSeTkM9kd+nfqpp2vD8MrY/Jj5Ti9XgG3wnPyx7cx7XY5nhYRDjZRmfZO9jR1qW3FvQ+v3ibIg+ni2Cw==",
+  "sig": "B4JWxbswcPT4gwac05W3LjwHilRsJE3XA2T4Grevmjf0nCMsIUI+pak9bmCsRXdnkAiDUhPYtEmElG5Po+wFAQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -270,8 +271,15 @@
       "notes": [
         "The store window is back to how it worked before today's changes"
       ]
+    },
+    {
+      "version": "2026.12.23.2",
+      "notes": [
+        "On Mac, stores now fill the whole page next to the sidebar, edge to edge",
+        "A store you opened stays open while you visit other pages, and is right there when you come back"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T05:13:45.159Z"
+  "published": "2026-12-23T05:33:45.514Z"
 }

@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.22.9",
-  "page": "pages/2026.12.22.9.html",
-  "sha256": "503f69851186b63a3b76c2e2840423f6d1c3a761f8833b0ed75448b404b0240c",
+  "version": "2026.12.22.10",
+  "page": "pages/2026.12.22.10.html",
+  "sha256": "45a5d0813bb5d022ebbf9e0d4bee8f5a858f644006019c08c6bd420f81bda706",
   "notes": [
-    "On phones, the PDF reader now uses the whole screen under the top bar"
+    "Go to another page while reading a PDF, and it's waiting right where you left off when you come back"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "ExGGjzgL8Zod0J8pJ9S2NIfN0rFVT4Uk04F7MQItxc+UT8IXGIWApH4bnKxsjDD5zgFzlp7WbmLXl2ZHv5JVCw==",
+  "sig": "fVr4+VvdZSbVKpCt/7bJaTvNJt0Vt+UOQc/Wge2fWalfPaSkKQs66sgE/EFBhZp+CBn6YN5CFMjbQ7eFESuXAQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -214,8 +214,14 @@
       "notes": [
         "On phones, the PDF reader now uses the whole screen under the top bar"
       ]
+    },
+    {
+      "version": "2026.12.22.10",
+      "notes": [
+        "Go to another page while reading a PDF, and it's waiting right where you left off when you come back"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T02:51:49.312Z"
+  "published": "2026-12-23T03:00:48.373Z"
 }

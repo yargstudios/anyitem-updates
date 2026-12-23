@@ -1,16 +1,17 @@
 {
-  "version": "2026.12.22.14",
-  "page": "pages/2026.12.22.14.html",
-  "sha256": "7fef2cafebd57efcd3475e20bdee9142fe7700bd1f0bacf4e81394904c8f1a7e",
+  "version": "2026.12.22.15",
+  "page": "pages/2026.12.22.15.html",
+  "sha256": "212bc8a4616639225b19ba2118a3cab001744be90cf146b8d89b663ac9c82a7e",
   "notes": [
-    "Drag an item to an empty spot in a box to make a new category for it, any time"
+    "The app stays smoother with a store open, and switching back to a tab with a store is quicker (with AnyItem 1.42.4)",
+    "Opening or closing the sidebar while reading a PDF no longer shows the page behind it"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "jGMlPMRHxtQeKyCJFzGN+3ZzAsljDBSziC+MwdD/QewPn0x22Z2ExBKjy8DyBai8vl4QeWbe1nFY/7A6BRTOAQ==",
+  "sig": "ECXSIVQY7qMSG/cxoJP4tHU+PE9FaY5eRQtsjENh3IZbXG3VZKmwG+IQOUwzVcs/nlb+sxBmEhvMD1u5pts9Ag==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -239,8 +240,15 @@
       "notes": [
         "Drag an item to an empty spot in a box to make a new category for it, any time"
       ]
+    },
+    {
+      "version": "2026.12.22.15",
+      "notes": [
+        "The app stays smoother with a store open, and switching back to a tab with a store is quicker (with AnyItem 1.42.4)",
+        "Opening or closing the sidebar while reading a PDF no longer shows the page behind it"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T03:36:20.429Z"
+  "published": "2026-12-23T03:55:04.391Z"
 }

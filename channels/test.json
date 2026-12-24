@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.14",
-  "page": "pages/2026.12.23.14.html",
-  "sha256": "5969bf3ad64d4e0ed07e889f4e5cfcddbf07d8c6d93c3e5a95c3e4965f019ace",
+  "version": "2026.12.23.15",
+  "page": "pages/2026.12.23.15.html",
+  "sha256": "c3ea0f865c410f574a65fbb69dba4982d0ac8c00a791e0e93f96b3a89b54009a",
   "notes": [
-    "Renting? Settings › Plan & license now has Manage or cancel"
+    "Backing up to Google Drive or Dropbox shows how far along it is"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "GXM/76oB+T2ZW5PymsALsupYB6wwcSpBdDaJqCQg/Yn+FYlDax8imnoNiiQtAE9Zzcnfkdt7pOL5SapAhRDGCQ==",
+  "sig": "hvpO16ZSNioFOmG0CXS7UQ9CjDlcNlx14Ixw23Gz8M0NEc+hRNnL9OPvyb8BLAKOizlTgQLjdb05ThtwzowaBQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -351,8 +351,14 @@
       "notes": [
         "Renting? Settings › Plan & license now has Manage or cancel"
       ]
+    },
+    {
+      "version": "2026.12.23.15",
+      "notes": [
+        "Backing up to Google Drive or Dropbox shows how far along it is"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T01:12:02.355Z"
+  "published": "2026-12-24T02:38:49.186Z"
 }

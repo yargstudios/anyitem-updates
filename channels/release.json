@@ -1,26 +1,26 @@
 {
-  "version": "2026.12.19.6",
-  "page": "pages/2026.12.19.6.html",
-  "sha256": "0912c49a0518c21db585ea6f0f49ed1f7b2a46bac25e25e3a96db9a66d838919",
+  "version": "2026.12.24.3",
+  "page": "pages/2026.12.24.3.html",
+  "sha256": "1202cf833fda3ea6014b966a2d7e363061920810807445f33f52aa14209004be",
   "notes": [
-    "Documents has folders, a tool bar, and a preview of each PDF's first page. Select several to move them at once.",
-    "Drop PDFs or photos onto AnyItem to add them as items, up to 100 at a time.",
-    "Item fields and alerts are much simpler: each one reads like a sentence, and you tap any part to change it.",
-    "Alerts can go off when an item gets low, or when it's down to a number you pick.",
-    "Automatic changes read like a sentence too, like Take away 1 bag every 2 weeks at 8:00 AM.",
-    "Settings has a cleaner look, a Notifications section, and a live camera preview. Press ⌘, to open it.",
-    "The numbers at the top and each page title have small pictures that match your color theme.",
-    "Boxes, sheets and the restock list are one solid color in every theme, a little brighter in Night and Black.",
-    "AnyItem opens on your colors with the logo in the middle, then fades in once it's ready.",
-    "In full screen, Undo and Redo no longer cover the numbers at the top, your windows or your tabs.",
-    "Plus many smaller fixes."
+    "PDFs like manuals and books open right inside AnyItem. Highlight, draw and write notes on them, and save a copy with your marks",
+    "Rent or buy AnyItem right from Settings › Plan & license. Renters can manage or cancel there any time, and you can copy your license key to use on your other devices",
+    "Back up straight to Google Drive or Dropbox and see how far along it is. Only the 5 newest backups are kept, so they don't fill up your storage",
+    "On Mac, stores fill the whole page next to the sidebar and stay open while you visit other pages. Adding a product fills all 3 photo spots",
+    "Drag tabs to put them in any order",
+    "Save a copy of any document or photo, and fold up folders in Documents",
+    "Pick several items with Select to give them all the same alert or automatic change",
+    "Drag an item to an empty spot in a box to make a new category for it",
+    "Open an item's photo big, then use the arrows or swipe through the other items in the box",
+    "Solid colors everywhere, plus clearer Night and Black themes",
+    "Lots of smaller fixes"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "WDR7WBvCqG+hfeURQVNMDeASg95loqHXwq1czOTlNl+NZKHYel/PSu6FIX40LCqNRaec4zySX6MrNs/pSH9WAg==",
+  "sig": "YStIQxW6oayyEJPc44sjeG2ugBQnZzSpNT8HsH1YS1MWX2kgbeJR3Ijme1vW03AWhwa7TAidPSt2h2HN5K9LCQ==",
   "channel": "release",
-  "published": "2026-12-19T22:16:40.793Z"
+  "published": "2026-12-24T07:33:31.121Z"
 }

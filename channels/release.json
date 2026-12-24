@@ -16,11 +16,15 @@
     "Lots of smaller fixes"
   ],
   "app": {
-    "version": "1.41.0",
-    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
-    "notes": []
+    "version": "1.43.1",
+    "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.43.1",
+    "notes": [
+      "Highlight and draw on PDFs and save your marks",
+      "Stores fill the page smoothly next to the sidebar",
+      "Backups to your folder keep only the 5 newest"
+    ]
   },
-  "sig": "YStIQxW6oayyEJPc44sjeG2ugBQnZzSpNT8HsH1YS1MWX2kgbeJR3Ijme1vW03AWhwa7TAidPSt2h2HN5K9LCQ==",
+  "sig": "IbU0Vhn8X2r0iGgpNntfTvS3YsW45hZ6WbQScroDQ8tmw3mWU4o68/jSaQNTX7XF4imcoqBUSHpB7rbmtrGeDA==",
   "channel": "release",
-  "published": "2026-12-24T07:33:31.121Z"
+  "published": "2026-12-24T07:38:44.925Z"
 }

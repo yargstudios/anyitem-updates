@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.13",
-  "page": "pages/2026.12.23.13.html",
-  "sha256": "7848550682fbee8c6afe3a0849059364d526ba044053bb931a7f2c251581e34b",
+  "version": "2026.12.23.14",
+  "page": "pages/2026.12.23.14.html",
+  "sha256": "5969bf3ad64d4e0ed07e889f4e5cfcddbf07d8c6d93c3e5a95c3e4965f019ace",
   "notes": [
-    "Backups to Google Drive, Dropbox or your backup folder keep the 5 newest, so they don't fill up your storage"
+    "Renting? Settings › Plan & license now has Manage or cancel"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "BnXJde8xx+glnB9VlLzCJ7xnXZVSJsqznukJ8QpZHE+bc/+qoVWFfiyTQaa9XBj7Jpok5q9fJfRq4h2QUpSfDA==",
+  "sig": "GXM/76oB+T2ZW5PymsALsupYB6wwcSpBdDaJqCQg/Yn+FYlDax8imnoNiiQtAE9Zzcnfkdt7pOL5SapAhRDGCQ==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -345,8 +345,14 @@
       "notes": [
         "Backups to Google Drive, Dropbox or your backup folder keep the 5 newest, so they don't fill up your storage"
       ]
+    },
+    {
+      "version": "2026.12.23.14",
+      "notes": [
+        "Renting? Settings › Plan & license now has Manage or cancel"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-23T20:45:17.380Z"
+  "published": "2026-12-24T01:12:02.355Z"
 }

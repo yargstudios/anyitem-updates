@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.24.1",
-  "page": "pages/2026.12.24.1.html",
-  "sha256": "09f136f10d26cdde67abe0a25c18f1181e70d5ed285996b15d4be1aaf0f37b78",
+  "version": "2026.12.24.2",
+  "page": "pages/2026.12.24.2.html",
+  "sha256": "fb55b11f6277264baa99e7386b84f2be91216bd46703964e1e926368de3257e8",
   "notes": [
-    "Rent and Buy now use real payments"
+    "Copy your license key from Settings to paste it on your other devices"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "J1FekgPTmRGyW4BUmJG7aBy5jJtM51ta7CPj4h5Bl38AeWBxw0qBxxg46p8y+kJM2j/WLISAUSCuxih4jVmHCA==",
+  "sig": "bQg3W3+deVNeahlL2EMFqfJmBVq/kEYsPcwMxUHf6aaE10ylr58jtWHaF4jWEk8swCB8h4wliMPcoRC3BN9ODA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -363,8 +363,14 @@
       "notes": [
         "Rent and Buy now use real payments"
       ]
+    },
+    {
+      "version": "2026.12.24.2",
+      "notes": [
+        "Copy your license key from Settings to paste it on your other devices"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T05:24:18.748Z"
+  "published": "2026-12-24T06:47:47.328Z"
 }

@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.3",
-  "page": "pages/2026.12.24.3.html",
-  "sha256": "1202cf833fda3ea6014b966a2d7e363061920810807445f33f52aa14209004be",
+  "version": "2026.12.24.4",
+  "page": "pages/2026.12.24.4.html",
+  "sha256": "2d04c5d5e9f86e3ec3ec477b3dc6db121e76c34d8eed073a139529446a64769e",
   "notes": [
-    "Manage or cancel opens your subscription page again"
+    "Boxes without a picture show an empty photo spot, so every box's name lines up. Tap it to add a picture"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,15 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "KB1wTKRLMVvFxxpWW0vhoLKMYp5EyAPKii5aUzOYEQZrF6QuG0Evt741Rjpb2yUjmowPSTVKTypMKI55kzS+Bg==",
+  "sig": "5yUlqUYoBjhSr7YOVnDckv5mavWExMk4g7r6dqxtvwxZ3FWRhNo5v3sMewQum2byWJm8IvRz5a1ZDTNbZjXsAQ==",
+  "history": [
+    {
+      "version": "2026.12.24.4",
+      "notes": [
+        "Boxes without a picture show an empty photo spot, so every box's name lines up. Tap it to add a picture"
+      ]
+    }
+  ],
   "channel": "test",
-  "published": "2026-12-24T07:38:44.922Z"
+  "published": "2026-12-24T23:05:07.561Z"
 }

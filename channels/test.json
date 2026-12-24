@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.23.15",
-  "page": "pages/2026.12.23.15.html",
-  "sha256": "c3ea0f865c410f574a65fbb69dba4982d0ac8c00a791e0e93f96b3a89b54009a",
+  "version": "2026.12.24.1",
+  "page": "pages/2026.12.24.1.html",
+  "sha256": "09f136f10d26cdde67abe0a25c18f1181e70d5ed285996b15d4be1aaf0f37b78",
   "notes": [
-    "Backing up to Google Drive or Dropbox shows how far along it is"
+    "Rent and Buy now use real payments"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "hvpO16ZSNioFOmG0CXS7UQ9CjDlcNlx14Ixw23Gz8M0NEc+hRNnL9OPvyb8BLAKOizlTgQLjdb05ThtwzowaBQ==",
+  "sig": "J1FekgPTmRGyW4BUmJG7aBy5jJtM51ta7CPj4h5Bl38AeWBxw0qBxxg46p8y+kJM2j/WLISAUSCuxih4jVmHCA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -357,8 +357,14 @@
       "notes": [
         "Backing up to Google Drive or Dropbox shows how far along it is"
       ]
+    },
+    {
+      "version": "2026.12.24.1",
+      "notes": [
+        "Rent and Buy now use real payments"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T02:38:49.186Z"
+  "published": "2026-12-24T05:24:18.748Z"
 }

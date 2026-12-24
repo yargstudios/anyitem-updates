@@ -1,16 +1,16 @@
 {
-  "version": "2026.12.24.2",
-  "page": "pages/2026.12.24.2.html",
-  "sha256": "fb55b11f6277264baa99e7386b84f2be91216bd46703964e1e926368de3257e8",
+  "version": "2026.12.24.3",
+  "page": "pages/2026.12.24.3.html",
+  "sha256": "1202cf833fda3ea6014b966a2d7e363061920810807445f33f52aa14209004be",
   "notes": [
-    "Copy your license key from Settings to paste it on your other devices"
+    "Manage or cancel opens your subscription page again"
   ],
   "app": {
     "version": "1.41.0",
     "url": "https://github.com/yargstudios/anyitem-updates/releases/tag/v1.41.0",
     "notes": []
   },
-  "sig": "bQg3W3+deVNeahlL2EMFqfJmBVq/kEYsPcwMxUHf6aaE10ylr58jtWHaF4jWEk8swCB8h4wliMPcoRC3BN9ODA==",
+  "sig": "ly4fez6vygOCm+OK9E3FzcYP/COEic5XalIywczgDo1qrW45iA+03wsEGBYYi15lHpW17ce6j5jHp8HSkV0eBA==",
   "history": [
     {
       "version": "2026.12.19.7",
@@ -369,8 +369,14 @@
       "notes": [
         "Copy your license key from Settings to paste it on your other devices"
       ]
+    },
+    {
+      "version": "2026.12.24.3",
+      "notes": [
+        "Manage or cancel opens your subscription page again"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T06:47:47.328Z"
+  "published": "2026-12-24T06:59:29.507Z"
 }

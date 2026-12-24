@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.5",
-  "page": "pages/2026.12.24.5.html",
-  "sha256": "b80d01258439e25d0ca25b0db89342dcb75307f57c97666b2435fb37278c6e91",
+  "version": "2026.12.24.6",
+  "page": "pages/2026.12.24.6.html",
+  "sha256": "d3fbf2549f8c947b09cbca80c2935bcdb61ec25baf0700613ca83478fe77503c",
   "notes": [
-    "The empty picture spot on a box is now a clean space with a line under it"
+    "Bigger photo icon on boxes without a picture"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "uvgiGnZT0cek7kPG+dEnGQMAlBQJ8g1p/EBIX2s9ljprQnfBztZcdAZWNLO82T1tsgEEQ+43ps/e+9Fjr7t+Aw==",
+  "sig": "eQiKLFUQ8aLqKN2TsBNhtB8CG5zF6zAhcukDNHWXDdoXY5lU3n0UhA32hafCKhqk/waHTtcohVLO1GYwaz3SDw==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -27,8 +27,14 @@
       "notes": [
         "The empty picture spot on a box is now a clean space with a line under it"
       ]
+    },
+    {
+      "version": "2026.12.24.6",
+      "notes": [
+        "Bigger photo icon on boxes without a picture"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T23:12:37.959Z"
+  "published": "2026-12-24T23:19:06.575Z"
 }

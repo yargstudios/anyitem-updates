@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.4",
-  "page": "pages/2026.12.24.4.html",
-  "sha256": "2d04c5d5e9f86e3ec3ec477b3dc6db121e76c34d8eed073a139529446a64769e",
+  "version": "2026.12.24.5",
+  "page": "pages/2026.12.24.5.html",
+  "sha256": "b80d01258439e25d0ca25b0db89342dcb75307f57c97666b2435fb37278c6e91",
   "notes": [
-    "Boxes without a picture show an empty photo spot, so every box's name lines up. Tap it to add a picture"
+    "The empty picture spot on a box is now a clean space with a line under it"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,15 +14,21 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "5yUlqUYoBjhSr7YOVnDckv5mavWExMk4g7r6dqxtvwxZ3FWRhNo5v3sMewQum2byWJm8IvRz5a1ZDTNbZjXsAQ==",
+  "sig": "uvgiGnZT0cek7kPG+dEnGQMAlBQJ8g1p/EBIX2s9ljprQnfBztZcdAZWNLO82T1tsgEEQ+43ps/e+9Fjr7t+Aw==",
   "history": [
     {
       "version": "2026.12.24.4",
       "notes": [
         "Boxes without a picture show an empty photo spot, so every box's name lines up. Tap it to add a picture"
       ]
+    },
+    {
+      "version": "2026.12.24.5",
+      "notes": [
+        "The empty picture spot on a box is now a clean space with a line under it"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T23:05:07.561Z"
+  "published": "2026-12-24T23:12:37.959Z"
 }

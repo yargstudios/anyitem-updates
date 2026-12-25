@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.7",
-  "page": "pages/2026.12.24.7.html",
-  "sha256": "289a3f4748ecb212ce874c637218a058cdb060afeffabab48def28c879d91c91",
+  "version": "2026.12.25.1",
+  "page": "pages/2026.12.25.1.html",
+  "sha256": "93de602606d1b7b7e788bae6e14f6f403794e8ad8facc747e0974df3320bd87f",
   "notes": [
-    "Night and Black: a box you're dragging keeps its text easy to read"
+    "Clearer wording when AnyItem names your photos"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "g7niJKOTjnS84HLtwb+Gv/85VpLa7izdSwxkHNpqCJEHJEOckBZesyX4fiTxTNOX6dIRkwF66x4z2rwTXWaqBw==",
+  "sig": "lb/4BX84ACRkF+rx9s1xN0YukXJlsKGMx5OxdQpDxywPd039LmYg7NMFU1LQrBWIH2dT2HNHRJ1jzQvh8de6Bg==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -39,8 +39,14 @@
       "notes": [
         "Night and Black: a box you're dragging keeps its text easy to read"
       ]
+    },
+    {
+      "version": "2026.12.25.1",
+      "notes": [
+        "Clearer wording when AnyItem names your photos"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-24T23:25:18.089Z"
+  "published": "2026-12-25T05:06:30.699Z"
 }

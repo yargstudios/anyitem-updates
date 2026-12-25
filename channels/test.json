@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.3",
-  "page": "pages/2026.12.25.3.html",
-  "sha256": "76157666f0f250b9b2caa827575a46dd18ba8307ee0623e3bca832b84d0d697c",
+  "version": "2026.12.25.4",
+  "page": "pages/2026.12.25.4.html",
+  "sha256": "c2ad93c8ee000608007fe3307e004f919af5ea32c539881791a027d83ceabebe",
   "notes": [
-    "On phones, the start screen stays until everything has loaded"
+    "A tidier window for choosing a box's picture"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "Vxp4eW2ae0o9/dvWpFkLkz1XpGwLbM+k2CAxypawbiVoUEUfEk7AIr+wrS+1Vgm/JHvtszxmnEaQrNssGpG7AQ==",
+  "sig": "RugECyc8K+qNknC5ORdGxzqpT+VfoARn+BwmJJwXQHgzddpppf9pWamf8gDqg5D3tDu60xFU8Hp7KJ4FSlBvAQ==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -57,8 +57,14 @@
       "notes": [
         "On phones, the start screen stays until everything has loaded"
       ]
+    },
+    {
+      "version": "2026.12.25.4",
+      "notes": [
+        "A tidier window for choosing a box's picture"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-25T05:25:51.961Z"
+  "published": "2026-12-25T06:08:45.561Z"
 }

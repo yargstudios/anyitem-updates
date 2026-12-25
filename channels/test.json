@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.2",
-  "page": "pages/2026.12.25.2.html",
-  "sha256": "668483d84b18ba7df77b98efb6f2cdc20808eb766bc4296d7d524a5c2bea8029",
+  "version": "2026.12.25.3",
+  "page": "pages/2026.12.25.3.html",
+  "sha256": "76157666f0f250b9b2caa827575a46dd18ba8307ee0623e3bca832b84d0d697c",
   "notes": [
-    "Searching stores by photo is now called Photo search"
+    "On phones, the start screen stays until everything has loaded"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "cGTmYWr4oktOYD9xcEsIR940Y4JkPXx1MMtHcOc1kHPHjfE8cgzeZw6+E0RsqvaRm/e6/cKCVL5mRQHAB79kDA==",
+  "sig": "Vxp4eW2ae0o9/dvWpFkLkz1XpGwLbM+k2CAxypawbiVoUEUfEk7AIr+wrS+1Vgm/JHvtszxmnEaQrNssGpG7AQ==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -51,8 +51,14 @@
       "notes": [
         "Searching stores by photo is now called Photo search"
       ]
+    },
+    {
+      "version": "2026.12.25.3",
+      "notes": [
+        "On phones, the start screen stays until everything has loaded"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-25T05:15:48.972Z"
+  "published": "2026-12-25T05:25:51.961Z"
 }

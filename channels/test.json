@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.1",
-  "page": "pages/2026.12.25.1.html",
-  "sha256": "93de602606d1b7b7e788bae6e14f6f403794e8ad8facc747e0974df3320bd87f",
+  "version": "2026.12.25.2",
+  "page": "pages/2026.12.25.2.html",
+  "sha256": "668483d84b18ba7df77b98efb6f2cdc20808eb766bc4296d7d524a5c2bea8029",
   "notes": [
-    "Clearer wording when AnyItem names your photos"
+    "Searching stores by photo is now called Photo search"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "lb/4BX84ACRkF+rx9s1xN0YukXJlsKGMx5OxdQpDxywPd039LmYg7NMFU1LQrBWIH2dT2HNHRJ1jzQvh8de6Bg==",
+  "sig": "cGTmYWr4oktOYD9xcEsIR940Y4JkPXx1MMtHcOc1kHPHjfE8cgzeZw6+E0RsqvaRm/e6/cKCVL5mRQHAB79kDA==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -45,8 +45,14 @@
       "notes": [
         "Clearer wording when AnyItem names your photos"
       ]
+    },
+    {
+      "version": "2026.12.25.2",
+      "notes": [
+        "Searching stores by photo is now called Photo search"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-25T05:06:30.699Z"
+  "published": "2026-12-25T05:15:48.972Z"
 }

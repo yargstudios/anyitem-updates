@@ -1,19 +1,13 @@
 {
-  "version": "2026.12.24.3",
-  "page": "pages/2026.12.24.3.html",
-  "sha256": "1202cf833fda3ea6014b966a2d7e363061920810807445f33f52aa14209004be",
+  "version": "2026.12.25.6",
+  "page": "pages/2026.12.25.6.html",
+  "sha256": "91e7911ed9d430249e3397d2c94105ecaefd344d2184e85c7c342831517c6588",
   "notes": [
-    "PDFs like manuals and books open right inside AnyItem. Highlight, draw and write notes on them, and save a copy with your marks",
-    "Rent or buy AnyItem right from Settings › Plan & license. Renters can manage or cancel there any time, and you can copy your license key to use on your other devices",
-    "Back up straight to Google Drive or Dropbox and see how far along it is. Only the 5 newest backups are kept, so they don't fill up your storage",
-    "On Mac, stores fill the whole page next to the sidebar and stay open while you visit other pages. Adding a product fills all 3 photo spots",
-    "Drag tabs to put them in any order",
-    "Save a copy of any document or photo, and fold up folders in Documents",
-    "Pick several items with Select to give them all the same alert or automatic change",
-    "Drag an item to an empty spot in a box to make a new category for it",
-    "Open an item's photo big, then use the arrows or swipe through the other items in the box",
-    "Solid colors everywhere, plus clearer Night and Black themes",
-    "Lots of smaller fixes"
+    "Boxes without a picture keep a spot for one, so every box's name lines up. Tap the photo icon to add a picture",
+    "On phones, the logo stays up until AnyItem has fully loaded, then fades away",
+    "Searching stores with a photo is now called Photo search",
+    "In Night and Black, a box you're dragging keeps its text easy to read",
+    "A tidier window for choosing a box's picture"
   ],
   "app": {
     "version": "1.43.1",
@@ -24,7 +18,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "IbU0Vhn8X2r0iGgpNntfTvS3YsW45hZ6WbQScroDQ8tmw3mWU4o68/jSaQNTX7XF4imcoqBUSHpB7rbmtrGeDA==",
+  "sig": "p6ZEtaM8CC92PT1mqOViqSsKdW6978pZWGOg7BjOZmBmfbCBrnqOxu4UwrkuebEWjM5JH3FNosjyVV6FuLTiDg==",
   "channel": "release",
-  "published": "2026-12-24T07:38:44.925Z"
+  "published": "2026-12-26T00:48:46.808Z"
 }

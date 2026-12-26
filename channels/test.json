@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.4",
-  "page": "pages/2026.12.25.4.html",
-  "sha256": "c2ad93c8ee000608007fe3307e004f919af5ea32c539881791a027d83ceabebe",
+  "version": "2026.12.25.5",
+  "page": "pages/2026.12.25.5.html",
+  "sha256": "c7751ddda4e10f671bd09f5bd925d2b7783143740c1fb88aadcef4f0736041fe",
   "notes": [
-    "A tidier window for choosing a box's picture"
+    "On phones, the logo shows on the start screen while AnyItem loads"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "RugECyc8K+qNknC5ORdGxzqpT+VfoARn+BwmJJwXQHgzddpppf9pWamf8gDqg5D3tDu60xFU8Hp7KJ4FSlBvAQ==",
+  "sig": "BcwriRqiGvCayBuYQcYhUI79d563YupnglOA2HYmlod+ah7tt8ZlFngZLhExtEPzReoQflnXorEP57wD0z4kAQ==",
   "history": [
     {
       "version": "2026.12.24.4",
@@ -63,8 +63,14 @@
       "notes": [
         "A tidier window for choosing a box's picture"
       ]
+    },
+    {
+      "version": "2026.12.25.5",
+      "notes": [
+        "On phones, the logo shows on the start screen while AnyItem loads"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-25T06:08:45.561Z"
+  "published": "2026-12-26T00:05:45.522Z"
 }

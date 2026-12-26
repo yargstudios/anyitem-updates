@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.6",
-  "page": "pages/2026.12.25.6.html",
-  "sha256": "91e7911ed9d430249e3397d2c94105ecaefd344d2184e85c7c342831517c6588",
+  "version": "2026.12.25.7",
+  "page": "pages/2026.12.25.7.html",
+  "sha256": "f7af2dd35a21a406bfd9dc30e00adfb4c07f6686fa12d32b8ad6a309b88de71e",
   "notes": [
-    "On phones, the start screen fades away smoothly once AnyItem is ready"
+    "Backups and sync to Google Drive or Dropbox only send new photos and documents, so they're much faster after the first time"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,69 +14,15 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "YUqVaFAP61rC/Pr3x49JBl6FyAMlh8P5yjtMw90v6FA9zOuVfxkIgxmsCa8j24d3WJCsTcVzM1Xgj8O1zCjtBg==",
+  "sig": "nm6s+5/voBKHgYqilIGH2C6YmWwEAjrpraFMlTIz+Jvmz0Ptsy9ETOHiUrD6i9LN6h7L/Bzz4ymfqlPzgLX/Bw==",
   "history": [
     {
-      "version": "2026.12.24.4",
+      "version": "2026.12.25.7",
       "notes": [
-        "Boxes without a picture show an empty photo spot, so every box's name lines up. Tap it to add a picture"
-      ]
-    },
-    {
-      "version": "2026.12.24.5",
-      "notes": [
-        "The empty picture spot on a box is now a clean space with a line under it"
-      ]
-    },
-    {
-      "version": "2026.12.24.6",
-      "notes": [
-        "Bigger photo icon on boxes without a picture"
-      ]
-    },
-    {
-      "version": "2026.12.24.7",
-      "notes": [
-        "Night and Black: a box you're dragging keeps its text easy to read"
-      ]
-    },
-    {
-      "version": "2026.12.25.1",
-      "notes": [
-        "Clearer wording when AnyItem names your photos"
-      ]
-    },
-    {
-      "version": "2026.12.25.2",
-      "notes": [
-        "Searching stores by photo is now called Photo search"
-      ]
-    },
-    {
-      "version": "2026.12.25.3",
-      "notes": [
-        "On phones, the start screen stays until everything has loaded"
-      ]
-    },
-    {
-      "version": "2026.12.25.4",
-      "notes": [
-        "A tidier window for choosing a box's picture"
-      ]
-    },
-    {
-      "version": "2026.12.25.5",
-      "notes": [
-        "On phones, the logo shows on the start screen while AnyItem loads"
-      ]
-    },
-    {
-      "version": "2026.12.25.6",
-      "notes": [
-        "On phones, the start screen fades away smoothly once AnyItem is ready"
+        "Backups and sync to Google Drive or Dropbox only send new photos and documents, so they're much faster after the first time"
       ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-26T00:29:49.775Z"
+  "published": "2026-12-26T03:55:20.188Z"
 }

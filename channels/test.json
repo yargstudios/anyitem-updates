@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.25.7",
-  "page": "pages/2026.12.25.7.html",
-  "sha256": "f7af2dd35a21a406bfd9dc30e00adfb4c07f6686fa12d32b8ad6a309b88de71e",
+  "version": "2026.12.26.1",
+  "page": "pages/2026.12.26.1.html",
+  "sha256": "10b996c9941b892e429e88e99938ae1abaad75fabe2697862bd3efe99b9ad01b",
   "notes": [
-    "Backups and sync to Google Drive or Dropbox only send new photos and documents, so they're much faster after the first time"
+    "After you scan a barcode, AnyItem suggests a price when it can find one. Tap Use it to fill it in"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,15 +14,21 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "nm6s+5/voBKHgYqilIGH2C6YmWwEAjrpraFMlTIz+Jvmz0Ptsy9ETOHiUrD6i9LN6h7L/Bzz4ymfqlPzgLX/Bw==",
+  "sig": "bhIEE8lv3MBfWnmixV+7MzITXTZQ9yegmtxwWtOJFsccPp0WRofuICl+xPf7d8cNghj7YmoX2oAQ0s32hH0xAQ==",
   "history": [
     {
       "version": "2026.12.25.7",
       "notes": [
         "Backups and sync to Google Drive or Dropbox only send new photos and documents, so they're much faster after the first time"
       ]
+    },
+    {
+      "version": "2026.12.26.1",
+      "notes": [
+        "After you scan a barcode, AnyItem suggests a price when it can find one. Tap Use it to fill it in"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-26T03:55:20.188Z"
+  "published": "2026-12-26T20:10:25.681Z"
 }

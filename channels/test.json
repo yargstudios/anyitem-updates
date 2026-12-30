@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.29.1",
-  "page": "pages/2026.12.29.1.html",
-  "sha256": "6dcdb50e718ac5b2a8b516cae1de822ce32aa8698944900ffd1f09bbc31f7277",
+  "version": "2026.12.29.2",
+  "page": "pages/2026.12.29.2.html",
+  "sha256": "a5be0c57a07bd207d0060fdd6f8e97020a0af68f5aceee8a7b11e0c71bbc0760",
   "notes": [
-    "Items without a photo can find one online from Photo & barcode"
+    "In an item's fields, × now clears what's filled in and keeps the field. On an empty field, × takes it off"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "zWIYUVn9mGZe3dZCH2ojhdZh43oqEhZcOJPsAPtD5A4pGe2b+4Qq6L/B6dWl6wpmA8mBbvjHE/OXz49RUdZ7DQ==",
+  "sig": "uNzJoH72ML9GP1sHyyz+S/WKBsHAgSU8oxM3mYPZ9GQy3v1sWgfBn8lFX7M8RY5DRqyfE7SS/s6xZA0urVGjAQ==",
   "history": [
     {
       "version": "2026.12.25.7",
@@ -39,8 +39,14 @@
       "notes": [
         "Items without a photo can find one online from Photo & barcode"
       ]
+    },
+    {
+      "version": "2026.12.29.2",
+      "notes": [
+        "In an item's fields, × now clears what's filled in and keeps the field. On an empty field, × takes it off"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-30T04:19:37.969Z"
+  "published": "2026-12-30T04:42:41.854Z"
 }

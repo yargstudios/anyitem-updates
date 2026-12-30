@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.26.2",
-  "page": "pages/2026.12.26.2.html",
-  "sha256": "39bab5b5ee8d58ceb0a8c74059a891deca18ede373b3c03fe289aea81f652446",
+  "version": "2026.12.29.1",
+  "page": "pages/2026.12.29.1.html",
+  "sha256": "6dcdb50e718ac5b2a8b516cae1de822ce32aa8698944900ffd1f09bbc31f7277",
   "notes": [
-    "On phones: Settings › Stores fits the screen, the sidebar opens in front of an open document, and closes in front of a store"
+    "Items without a photo can find one online from Photo & barcode"
   ],
   "app": {
     "version": "1.43.1",
@@ -14,7 +14,7 @@
       "Backups to your folder keep only the 5 newest"
     ]
   },
-  "sig": "rtWD2vchTgo9MX343UNnc1UJ++QPr/P6xjahZX3O8wa9wfSfAjjwaLP2Msz7SJ9t6+Q4foLWxyiZN3pgUE0YCw==",
+  "sig": "zWIYUVn9mGZe3dZCH2ojhdZh43oqEhZcOJPsAPtD5A4pGe2b+4Qq6L/B6dWl6wpmA8mBbvjHE/OXz49RUdZ7DQ==",
   "history": [
     {
       "version": "2026.12.25.7",
@@ -33,8 +33,14 @@
       "notes": [
         "On phones: Settings › Stores fits the screen, the sidebar opens in front of an open document, and closes in front of a store"
       ]
+    },
+    {
+      "version": "2026.12.29.1",
+      "notes": [
+        "Items without a photo can find one online from Photo & barcode"
+      ]
     }
   ],
   "channel": "test",
-  "published": "2026-12-26T21:59:43.976Z"
+  "published": "2026-12-30T04:19:37.969Z"
 }
